@@ -130,13 +130,28 @@
         .luxury-nav-link:hover::after {
             width: 100%;
         }
+    
+        /* Mobile responsiveness */
+        html { overflow-x: hidden; }
+        body { overflow-x: hidden; }
+        .mobile-nav-scroll {
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+        }
+        .mobile-nav-scroll::-webkit-scrollbar { display: none; }
+        @media (max-width: 767px) {
+            .hide-mobile { display: none !important; }
+            .hero-promo-badges { display: none !important; }
+            .hero-arrows { display: none !important; }
+        }
+
     </style>
 </head>
 <body class="bg-surface font-body-md text-on-surface antialiased">
 <header class="bg-surface-container-lowest sticky top-0 z-50 border-b border-outline-variant/10">
-<div class="max-w-screen-2xl mx-auto px-margin-desktop">
+<div class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop">
 <!-- Top Utility Bar -->
-<div class="flex items-center justify-between py-2 text-[10px] font-label-caps uppercase tracking-wider text-on-surface-variant/60">
+<div class="hidden sm:flex items-center justify-between py-2 text-[10px] font-label-caps uppercase tracking-wider text-on-surface-variant/60">
 <div class="flex items-center gap-1">
 <span class="material-symbols-outlined text-sm">location_on</span>
         Deliver to <span class="font-bold text-on-surface">Mumbai 400001</span>
@@ -144,35 +159,35 @@
 </div>
 </div>
 <!-- Main Header -->
-<div class="flex items-center justify-between py-4 gap-8">
+<div class="flex items-center justify-between py-3 md:py-4 gap-3 md:gap-8">
 <a class="shrink-0" href="index.html">
-<img alt="DDGRAB" class="h-10 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFUjx2YIkp89AmJuhaAh8Z4hMCXcZOLVermx9QI1_TvLLZC-HWRnUO2ucUF6f0pWus5ThhCylCfQxU74DxX4IIDK9bmEjJJQpD0zlWZ1mpa6ZHtpc-nwhsvEmxajtx3r6zCIMJEIprmzW0HJ3BC6IDr04Ah56yW2rFa_iCuBthz1L_ivfXKxZtoyIStQqQ3ZFeL-fpF-cBIaI8HXPjXVXV4cah6cHCa5BkrvXHU41tGM9UPRLp1NmAQqFKxY9dk7UuqA">
+<img alt="DDGRAB" class="h-8 md:h-10 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFUjx2YIkp89AmJuhaAh8Z4hMCXcZOLVermx9QI1_TvLLZC-HWRnUO2ucUF6f0pWus5ThhCylCfQxU74DxX4IIDK9bmEjJJQpD0zlWZ1mpa6ZHtpc-nwhsvEmxajtx3r6zCIMJEIprmzW0HJ3BC6IDr04Ah56yW2rFa_iCuBthz1L_ivfXKxZtoyIStQqQ3ZFeL-fpF-cBIaI8HXPjXVXV4cah6cHCa5BkrvXHU41tGM9UPRLp1NmAQqFKxY9dk7UuqA">
 </a>
-<div class="flex-1 max-w-2xl relative">
-<input class="w-full bg-surface-container-low border-none rounded-full py-3 px-6 text-sm focus:ring-1 focus:ring-primary/20" placeholder="Search products, brands and categories" type="text">
-<button class="absolute right-1 top-1 bottom-1 bg-primary-container text-white w-12 rounded-full flex items-center justify-center">
+<div class="flex-1 min-w-0 max-w-2xl relative">
+<input class="w-full bg-surface-container-low border-none rounded-full py-2.5 md:py-3 px-4 md:px-6 text-sm focus:ring-1 focus:ring-primary/20" placeholder="Search products, brands and categories" type="text">
+<button class="absolute right-1 top-1 bottom-1 bg-primary-container text-white w-10 md:w-12 rounded-full flex items-center justify-center">
 <span class="material-symbols-outlined">search</span>
 </button>
 </div>
-<div class="flex items-center gap-6 text-[11px] font-bold uppercase tracking-wider">
-<a class="flex items-center gap-2 hover:text-primary transition-colors" href="#">
+<div class="flex items-center gap-3 md:gap-6 text-[11px] font-bold uppercase tracking-wider shrink-0">
+<a class="hidden lg:flex items-center gap-2 hover:text-primary transition-colors" href="#">
           Help &amp; Support <span class="material-symbols-outlined text-lg">headset_mic</span>
 </a>
-<a class="flex items-center gap-2 hover:text-primary transition-colors" href="#">
-          Wishlist <span class="material-symbols-outlined text-lg">favorite</span>
+<a class="flex items-center gap-2 hover:text-primary transition-colors" href="#" aria-label="Wishlist">
+<span class="hidden md:inline">Wishlist</span> <span class="material-symbols-outlined text-lg">favorite</span>
 </a>
-<a class="flex items-center gap-2 hover:text-primary transition-colors" href="#">
-          Account <span class="material-symbols-outlined text-lg">expand_more</span>
+<a class="hidden sm:flex items-center gap-2 hover:text-primary transition-colors" href="#" aria-label="Account">
+<span class="hidden md:inline">Account</span> <span class="material-symbols-outlined text-lg">expand_more</span>
 </a>
-<a class="flex items-center gap-2 hover:text-primary transition-colors relative" href="#">
-<span class="material-symbols-outlined text-lg">shopping_cart</span> Cart
+<a class="flex items-center gap-2 hover:text-primary transition-colors relative" href="#" aria-label="Cart">
+<span class="material-symbols-outlined text-lg">shopping_cart</span><span class="hidden md:inline">Cart</span>
           <span class="absolute -top-2 -right-2 bg-error text-white text-[8px] w-4 h-4 flex items-center justify-center rounded-full">2</span>
 </a>
 </div>
 </div>
 <!-- Secondary Nav -->
-<nav class="flex items-center justify-between py-4 border-t border-outline-variant/5">
-<div class="flex gap-8 text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+<nav class="flex items-center justify-between py-3 md:py-4 border-t border-outline-variant/5 gap-4">
+<div class="flex gap-5 md:gap-8 text-[11px] font-bold uppercase tracking-widest text-on-surface-variant overflow-x-auto mobile-nav-scroll whitespace-nowrap flex-1 min-w-0 pb-1">
 <a class="hover:text-primary transition-colors" href="product-listing.html">Electronics</a>
 <a class="hover:text-primary transition-colors" href="product-listing.html">Home Appliances</a>
 <a class="hover:text-primary transition-colors" href="product-listing.html">Kitchen Appliances</a>
@@ -182,7 +197,7 @@
 <a class="hover:text-primary transition-colors" href="product-listing.html">Kids</a>
 <a class="hover:text-primary transition-colors" href="product-listing.html">Offers Zone</a>
 </div>
-<div class="flex items-center gap-2">
+<div class="hidden md:flex items-center gap-2 shrink-0">
 <a class="text-[11px] font-bold uppercase tracking-widest text-primary-container" href="#">Smart Purchase Plan</a>
 <span class="bg-error text-white text-[8px] px-1.5 py-0.5 rounded-sm font-bold">NEW</span>
 </div>
@@ -191,8 +206,8 @@
 </header>
 <main>
 <!-- Hero Section: Editorial & Asymmetrical -->
-<section class="max-w-screen-2xl mx-auto px-margin-desktop py-4">
-<div class="relative h-[420px] md:h-[520px] overflow-hidden bg-[#EFE6DA] rounded-3xl">
+<section class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop py-4">
+<div class="relative h-[380px] sm:h-[420px] md:h-[520px] overflow-hidden bg-[#EFE6DA] rounded-3xl">
 <!-- Background Image: full-resolution, embedded, no external dependency -->
 <img alt="Premium home appliances in a modern living room"
      class="absolute inset-0 w-full h-full object-cover object-[68%_center] md:object-[60%_center] rounded-3xl"
@@ -204,64 +219,64 @@
 <div class="absolute inset-0 z-[5] rounded-3xl pointer-events-none"
      style="background:linear-gradient(90deg,#EFE6DA 0%,rgba(239,230,218,0.92) 26%,rgba(239,230,218,0.55) 45%,rgba(239,230,218,0) 62%);"></div>
 <!-- Content Overlay -->
-<div class="relative z-10 h-full flex flex-col justify-center pl-10 md:pl-16">
-<div class="space-y-2 max-w-md"><p class="text-[10px] font-bold uppercase tracking-[0.3em] text-primary">Crafted Excellence</p><h1 class="text-4xl font-headline-md tracking-tight leading-[1.05] text-primary-container font-bold md:text-5xl mt-3">Upgrade to<br>Better Living</h1><p class="text-lg text-on-surface font-medium mt-5 max-w-xs">Top brands. Best prices.<br>Amazing offers.</p><div class="pt-8"><a href="product-listing.html" class="bg-primary-container text-white px-10 py-4 rounded-lg font-bold uppercase tracking-widest text-xs hover:bg-black transition-all flex items-center gap-2 shadow-lg shadow-black/10 inline-flex">Shop Now <span class="material-symbols-outlined text-sm">arrow_forward</span></a></div></div>
+<div class="relative z-10 h-full flex flex-col justify-center pl-5 pr-5 sm:pl-10 md:pl-16 md:pr-0">
+<div class="space-y-2 max-w-md"><p class="text-[10px] font-bold uppercase tracking-[0.3em] text-primary">Crafted Excellence</p><h1 class="text-3xl sm:text-4xl font-headline-md tracking-tight leading-[1.05] text-primary-container font-bold md:text-5xl mt-3">Upgrade to<br>Better Living</h1><p class="text-lg text-on-surface font-medium mt-5 max-w-xs">Top brands. Best prices.<br>Amazing offers.</p><div class="pt-6 md:pt-8"><a href="product-listing.html" class="bg-primary-container text-white px-8 md:px-10 py-3.5 md:py-4 rounded-lg font-bold uppercase tracking-widest text-xs hover:bg-black transition-all flex items-center gap-2 shadow-lg shadow-black/10 inline-flex">Shop Now <span class="material-symbols-outlined text-sm">arrow_forward</span></a></div></div>
 </div>
 <!-- Navigation Arrows -->
 <!-- Pagination Dots -->
-<div class="absolute right-8 top-8 z-20 flex flex-col items-end gap-2">
+<div class="hero-promo-badges absolute right-8 top-8 z-20 flex flex-col items-end gap-2">
     <div class="bg-white/90 backdrop-blur-sm border border-primary/20 px-4 py-2 rounded-sm flex flex-col items-center shadow-sm">
         <span class="text-primary font-bold text-lg leading-none">40% OFF</span>
         <span class="text-[8px] font-bold uppercase tracking-[0.2em] text-on-surface-variant/60 mt-1">Premium Selection</span>
     </div>
     <div class="bg-white/90 backdrop-blur-sm border border-primary/20 px-4 py-1 rounded-sm text-[9px] font-bold uppercase tracking-[0.3em] text-primary shadow-sm">Limited Edition</div>
-</div><button class="absolute left-4 top-1/2 -translate-y-1/2 z-20 w-12 h-12 flex items-center justify-center rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white hover:bg-white/20 transition-all"><span class="material-symbols-outlined">chevron_left</span></button><button class="absolute right-4 top-1/2 -translate-y-1/2 z-20 w-12 h-12 flex items-center justify-center rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white hover:bg-white/20 transition-all"><span class="material-symbols-outlined">chevron_right</span></button></div>
+</div><button class="hero-arrows absolute left-4 top-1/2 -translate-y-1/2 z-20 w-12 h-12 flex items-center justify-center rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white hover:bg-white/20 transition-all"><span class="material-symbols-outlined">chevron_left</span></button><button class="hero-arrows absolute right-4 top-1/2 -translate-y-1/2 z-20 w-12 h-12 flex items-center justify-center rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white hover:bg-white/20 transition-all"><span class="material-symbols-outlined">chevron_right</span></button></div>
 </section>
 <!-- Shop by Category -->
-<section class="max-w-screen-2xl mx-auto px-margin-desktop py-8">
+<section class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop py-8">
 <div class="flex justify-between items-baseline mb-8">
 <h2 class="font-bold text-2xl text-primary tracking-tight">Shop by Category</h2>
 <a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider" href="product-listing.html">View All <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
 </div>
-<div class="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-6">
+<div class="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-3 sm:gap-4 md:gap-6">
 <a class="group text-center" href="product-listing.html">
-<div class="category-square-wrapper mb-3 rounded-lg bg-surface-container-low p-6 flex items-center justify-center border border-outline-variant/10 group-hover:shadow-sm transition-all group-hover:-translate-y-1">
+<div class="category-square-wrapper mb-2 md:mb-3 rounded-lg bg-surface-container-low p-3 sm:p-4 md:p-6 flex items-center justify-center border border-outline-variant/10 group-hover:shadow-sm transition-all group-hover:-translate-y-1">
 <img alt="Electronics" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLuwmG1yPgPEN-sHhPvm8KTZpeYn9mjOp_rXtG_oSXHzCdTBEI9ejLqC6QSuhlPQZOfAoPdZW0a-85CnQulGhESf8v3tGNWPVjgszUnJwDXWqVLbzqQT9_xzIvrkL_9PeadJflF9dHfqplwdsW35Qw1bdcg5j4XQELu4M3z6TnKu7ls3iU-jaM7dKNMklQVyHL_LjBdb4a1G6BjJyCOYBlwmZWh_9rRiBJ46Ihm92Hr45bEhuo6Xwoetyzs">
 </div>
 <span class="font-bold text-[10px] uppercase tracking-[0.15em] text-on-surface-variant group-hover:text-primary">Electronics</span>
 </a>
 <a class="group text-center" href="product-listing.html">
-<div class="category-square-wrapper mb-3 rounded-lg bg-surface-container-low p-6 flex items-center justify-center border border-outline-variant/10 group-hover:shadow-sm transition-all group-hover:-translate-y-1">
+<div class="category-square-wrapper mb-2 md:mb-3 rounded-lg bg-surface-container-low p-3 sm:p-4 md:p-6 flex items-center justify-center border border-outline-variant/10 group-hover:shadow-sm transition-all group-hover:-translate-y-1">
 <img alt="Appliances" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLseE-5zzfdsxAvpNeDWXKoYP2crRKVLpBCFII94b-FFXbxbQK-wOcZVMHwuNLu7u5oYmCOyv50yuEbNZYDzWtXfQ9EatrHq2YHTilMFz3IZ71upftD7upUU5H7kDtCX2t0SLkChBVXauNcWUsRUcAzzN7pvW7zGR2kCtnf3ujX5K3HZEk-BBTxM2jcHFXqI_LwbKKKCu0tKQRM_AWm7NTUfm4hNn11VNU1-hYZh2MVdEA7AjYh9JZ8xamw">
 </div>
 <span class="font-bold text-[10px] uppercase tracking-[0.15em] text-on-surface-variant group-hover:text-primary">Appliances</span>
 </a>
 <a class="group text-center" href="product-listing.html">
-<div class="category-square-wrapper mb-3 rounded-lg bg-surface-container-low p-6 flex items-center justify-center border border-outline-variant/10 group-hover:shadow-sm transition-all group-hover:-translate-y-1">
+<div class="category-square-wrapper mb-2 md:mb-3 rounded-lg bg-surface-container-low p-3 sm:p-4 md:p-6 flex items-center justify-center border border-outline-variant/10 group-hover:shadow-sm transition-all group-hover:-translate-y-1">
 <img alt="Kitchen" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLuVW0TugMFCQ_cKBPLRDZ2eYbDMynHUkilQ2zTHmut8ZXMN0yMrd6kpzo2PFioPp37vywlzPOjTLYpRFwWakVv_yuV_IVK9Lm2huEG9WjiqqNhSZvW6hVDIzrkl6nVTEo6jn1v8slE0673jpLeldy3ZTvpxUsJU183c955XA8RXW3-dja_fcIuaiI7zVAd5i8C9NHIaBEYpjUCOQTBJEJs0TZHmVzuci5Ub4sdmLoEDXQlhIX3wTzImlKg">
 </div>
 <span class="font-bold text-[10px] uppercase tracking-[0.15em] text-on-surface-variant group-hover:text-primary">Kitchen</span>
 </a>
 <a class="group text-center" href="product-listing.html">
-<div class="category-square-wrapper mb-3 rounded-lg bg-surface-container-low p-6 flex items-center justify-center border border-outline-variant/10 group-hover:shadow-sm transition-all group-hover:-translate-y-1">
+<div class="category-square-wrapper mb-2 md:mb-3 rounded-lg bg-surface-container-low p-3 sm:p-4 md:p-6 flex items-center justify-center border border-outline-variant/10 group-hover:shadow-sm transition-all group-hover:-translate-y-1">
 <img alt="Furniture" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLsFPqxSM4WHCo6MBzAW-3osY4ocqBKRhHSsFLIcGp1ZZSFv90bQhef2cNDaCq8dXoDXxH4rz48XMPTIhaYZ3QXVNqJ71_u2r9fb3sPpeCeASztB7102C6xQAn10lPFhBaZXSchahfUwtAGNmkyKRoT1QzBWGrT8LaIrjRJKAqCSCZAQL-x0AY4Exe_NLANQQXh183QmENeKvjApsevdBj82EC1pSPPqVGHqJQvZsZWkOyjJw54dCdIduz8">
 </div>
 <span class="font-bold text-[10px] uppercase tracking-[0.15em] text-on-surface-variant group-hover:text-primary">Furniture</span>
 </a>
 <a class="group text-center" href="product-listing.html">
-<div class="category-square-wrapper mb-3 rounded-lg bg-surface-container-low p-6 flex items-center justify-center border border-outline-variant/10 group-hover:shadow-sm transition-all group-hover:-translate-y-1">
+<div class="category-square-wrapper mb-2 md:mb-3 rounded-lg bg-surface-container-low p-3 sm:p-4 md:p-6 flex items-center justify-center border border-outline-variant/10 group-hover:shadow-sm transition-all group-hover:-translate-y-1">
 <img alt="Beauty" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLvBVxnxMTpHoOtJKYp_iZ2UzIStbVVQ-UAtlAXfdUkOiQ1jLFzo65ITlDqjjHAaoJNEXiQ4wVPiAEt32DUbMeZma4DibuAHwn41DCDH5iAxoDsr0Oc9kq-SxQ-V2i5WaPeO0hiuIUI8psXg5L80Le6v5tg8AvuJl3msuJ-A-iFdF5DFZpr7cW2_FoWkBObEwdrQYDxY1UDhver3E5s-dxUlBh9RgLqheRuBsiQy2y6Mi7J7lgx-5DzarmI">
 </div>
 <span class="font-bold text-[10px] uppercase tracking-[0.15em] text-on-surface-variant group-hover:text-primary">Beauty</span>
 </a>
 <a class="group text-center" href="product-listing.html">
-<div class="category-square-wrapper mb-3 rounded-lg bg-surface-container-low p-6 flex items-center justify-center border border-outline-variant/10 group-hover:shadow-sm transition-all group-hover:-translate-y-1">
+<div class="category-square-wrapper mb-2 md:mb-3 rounded-lg bg-surface-container-low p-3 sm:p-4 md:p-6 flex items-center justify-center border border-outline-variant/10 group-hover:shadow-sm transition-all group-hover:-translate-y-1">
 <img alt="Fashion" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLu4q8dK-FesS55Xf1MalrgkubH9Q9wQNsQMQixCOOnzgdy9Tf4vmZiv5fzAdmFhnrtXmTl3Bl4CmGAoChv7WinVuK4eC5mt_uvRu02Zwfu9J6PhXLRf53Iz767gJ0zIf9uWzrQjsfWqkXmYr_RlTIYRvl0QxzShiu-5UNnStfQjJvOpY-CqT3dWhwOTQyJV1VvC_32iXQADCtNNfwGZePy8SApn6ckOA2gtqxe0l59oQF3bJiSJCKy-MFU">
 </div>
 <span class="font-bold text-[10px] uppercase tracking-[0.15em] text-on-surface-variant group-hover:text-primary">Fashion</span>
 </a>
 <a class="group text-center" href="product-listing.html">
-<div class="category-square-wrapper mb-3 rounded-lg bg-surface-container-low p-6 flex items-center justify-center border border-outline-variant/10 group-hover:shadow-sm transition-all group-hover:-translate-y-1">
+<div class="category-square-wrapper mb-2 md:mb-3 rounded-lg bg-surface-container-low p-3 sm:p-4 md:p-6 flex items-center justify-center border border-outline-variant/10 group-hover:shadow-sm transition-all group-hover:-translate-y-1">
 <img alt="Kids" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDU6fdMmONGWtNWhahYa2Df4X9U9fHS2s5blUEYd-dr7XhcPiQEhefIbhQ1IXXuoUcOhXAtCsuO58RqV900m747npm_r0qMT1Xj7H_bpOYlnZk-Np4z4s28RiEtgF_w89vlJPmYfc7tKHZ9v5agSBMxT7ZvicMMGu9AjV9EpvGvm1YumzQOkz2xFw8rYURxv_VfLG-24c40jMjj_SSInMbUZSqGKeDMB7qzDo3Z8Tny_ZBD15D54kMC">
 </div>
 <span class="font-bold text-[10px] uppercase tracking-[0.15em] text-on-surface-variant group-hover:text-primary">Kids</span>
@@ -269,47 +284,47 @@
 </div>
 </section>
 <!-- Offers Zone: Quiet Luxury Style -->
-<section class="max-w-screen-2xl mx-auto px-margin-desktop py-8">
-<div class="bg-surface-container-lowest rounded-xl p-10 flex items-center justify-between border border-outline-variant/10 relative overflow-hidden">
-<div class="flex items-center gap-12 z-10">
-<div class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center text-primary/40 border border-primary/5">
-<span class="material-symbols-outlined text-3xl">campaign</span>
+<section class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop py-8">
+<div class="bg-surface-container-lowest rounded-xl p-5 sm:p-8 md:p-10 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-8 border border-outline-variant/10 relative overflow-hidden">
+<div class="flex items-center gap-4 sm:gap-8 md:gap-12 z-10">
+<div class="w-12 h-12 sm:w-16 sm:h-16 bg-surface-container-low rounded-full flex items-center justify-center text-primary/40 border border-primary/5 shrink-0">
+<span class="material-symbols-outlined text-2xl sm:text-3xl">campaign</span>
 </div>
 <div>
-<h4 class="font-bold text-2xl text-primary tracking-tight">Offers Zone</h4>
+<h4 class="font-bold text-xl sm:text-2xl text-primary tracking-tight">Offers Zone</h4>
 <p class="text-on-surface-variant text-xs mt-1 uppercase tracking-widest opacity-60 font-medium">Curated deals for the discerning collector</p>
-<a href="product-listing.html" class="mt-6 inline-block border border-primary text-primary px-8 py-2.5 rounded-sm font-bold text-[9px] uppercase tracking-[0.2em] hover:bg-primary hover:text-white transition-all">Explore Access</a>
+<a href="product-listing.html" class="mt-4 sm:mt-6 inline-block border border-primary text-primary px-6 sm:px-8 py-2.5 rounded-sm font-bold text-[9px] uppercase tracking-[0.2em] hover:bg-primary hover:text-white transition-all">Explore Access</a>
 </div>
 </div>
-<div class="flex flex-1 justify-center gap-20 z-10">
-<div class="text-center border-l border-outline-variant/20 pl-20">
-<div class="text-primary font-headline-md text-3xl">60% <span class="text-sm uppercase tracking-widest opacity-40">Off</span></div>
+<div class="flex flex-1 justify-between sm:justify-center gap-4 sm:gap-10 md:gap-20 z-10">
+<div class="text-center border-l border-outline-variant/20 pl-4 sm:pl-10 md:pl-20">
+<div class="text-primary font-headline-md text-2xl sm:text-3xl">60% <span class="text-sm uppercase tracking-widest opacity-40">Off</span></div>
 <p class="text-[9px] font-bold uppercase tracking-[0.2em] text-on-surface-variant/60 mt-1">Electronics</p>
 </div>
-<div class="text-center border-l border-outline-variant/20 pl-20">
-<div class="text-primary font-headline-md text-3xl">50% <span class="text-sm uppercase tracking-widest opacity-40">Off</span></div>
+<div class="text-center border-l border-outline-variant/20 pl-4 sm:pl-10 md:pl-20">
+<div class="text-primary font-headline-md text-2xl sm:text-3xl">50% <span class="text-sm uppercase tracking-widest opacity-40">Off</span></div>
 <p class="text-[9px] font-bold uppercase tracking-[0.2em] text-on-surface-variant/60 mt-1">Appliances</p>
 </div>
-<div class="text-center border-l border-outline-variant/20 pl-20">
-<div class="text-primary font-headline-md text-3xl">10% <span class="text-sm uppercase tracking-widest opacity-40">Off</span></div>
+<div class="text-center border-l border-outline-variant/20 pl-4 sm:pl-10 md:pl-20">
+<div class="text-primary font-headline-md text-2xl sm:text-3xl">10% <span class="text-sm uppercase tracking-widest opacity-40">Off</span></div>
 <p class="text-[9px] font-bold uppercase tracking-[0.2em] text-on-surface-variant/60 mt-1">ICICI Cards</p>
 </div>
 </div>
 </div>
 </section>
 <!-- Best Sellers -->
-<section class="max-w-screen-2xl mx-auto px-margin-desktop py-12"><div class="flex justify-between items-center mb-8"><h2 class="font-bold text-2xl text-primary tracking-tight">Best Sellers</h2><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider" href="product-listing.html">VIEW ALL <span class="material-symbols-outlined text-sm">arrow_forward</span></a></div><div class="grid grid-cols-2 md:grid-cols-5 gap-6"><!-- Product 1 --><a href="product-detail.html" class="group flex flex-col bg-white rounded-lg border border-outline-variant/20 relative transition-all hover:shadow-md p-3 no-underline text-inherit"><span class="absolute top-4 left-4 bg-black text-white text-[8px] font-bold px-2 py-1 rounded-sm uppercase tracking-widest z-10">NEW</span><span class="absolute top-4 left-4 bg-black text-white text-[8px] font-bold px-2 py-1 rounded-sm uppercase tracking-widest">NEW</span><span class="absolute top-4 right-4 text-on-surface-variant/30 hover:text-error transition-colors"><span class="material-symbols-outlined">favorite</span></span><div class="overflow-hidden w-full bg-white rounded-lg flex items-center justify-center aspect-square mb-3"><img alt="Aura Smart Hub" class="w-full h-full object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZ3qa_qMAf6_CVa36yBAwxx-OuWHwSMJSqihIRA1GAL4JnE-gD2H5U5OEO6djV3i1KTzTh0QFW2Kklfhvr9Smc2tc23A3aKh6NSEBBhuk84SCsO5T4Cc-KmcnIf6adHpxcw1n_u-ZG5zcmuZtyAWVtjmGGsE5bbNVGQgCiT_CS5tUuBoxsSTn9K3BFSmy2gYwQdVDES6myRbP5GC8zD1W2z6HndjlH5xlBGV4P1tyhSkLXaiCJYXVl"></div><div class="flex items-center gap-1 text-[10px] text-yellow-500 font-bold mb-2">4.9 <span class="material-symbols-outlined text-[12px] fill-current">star</span> <span class="text-on-surface-variant/40 ml-1">(42)</span></div><h3 class="text-[10px] font-bold text-primary line-clamp-2 mb-3 h-8 uppercase tracking-wide">AURA SMART HOME HUB - GLASS EDITION</h3><div class="flex items-baseline gap-2 mt-auto"><span class="text-lg font-bold text-primary">₹24,990</span></div><span class="w-full mt-5 py-2.5 border border-outline-variant/30 text-primary font-bold text-[9px] uppercase tracking-[0.2em] hover:bg-primary hover:text-white transition-all rounded-sm flex items-center justify-center gap-2"><span class="material-symbols-outlined text-[14px]">shopping_bag</span> ADD TO BAG</span></a><!-- Product 2 --><a href="product-detail.html" class="group flex flex-col bg-white rounded-lg border border-outline-variant/20 relative transition-all hover:shadow-md p-3 no-underline text-inherit"><span class="absolute top-4 left-4 bg-[#b91c1c] text-white text-[8px] font-bold px-2 py-1 rounded-sm uppercase tracking-widest">18% OFF</span><span class="absolute top-4 right-4 text-on-surface-variant/30 hover:text-error transition-colors"><span class="material-symbols-outlined">favorite</span></span><div class="overflow-hidden w-full bg-white rounded-lg flex items-center justify-center aspect-square mb-3"><img alt="Samsung TV" class="w-full h-full object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh_WzgomCNC_4d0BCTibp9bhiLXxw8V9cu8MCeMZZdq4V8S3qDuB2FM-43HQJezhiZcv0ezoktqQFfd_zJFf60SLy4E0Xdg7CkZS7s3Q9TqaHYmGzBcjth49l-TwegKUEqaTaiPRju04KazIv4aztX0O-v84WkkuAW4WN-N8PruYhdTi0xAvKPY5trtghG5Zb_OdMWViFtmL2TBAdm8RcVaDg64ipsCfbBCXQR8GvDcUsdLXKHbSOe"></div><div class="flex items-center gap-1 text-[10px] text-yellow-500 font-bold mb-2">4.5 <span class="material-symbols-outlined text-[12px] fill-current">star</span> <span class="text-on-surface-variant/40 ml-1">(890)</span></div><h3 class="text-[10px] font-bold text-primary line-clamp-2 mb-3 h-8 uppercase tracking-wide">SAMSUNG 55" CRYSTAL 4K ULTRA HD SMART TV</h3><div class="flex items-baseline gap-2 mt-auto"><span class="text-lg font-bold text-primary">₹41,990</span><span class="text-[9px] text-on-surface-variant/40 line-through">₹51,990</span></div><span class="w-full mt-5 py-2.5 border border-outline-variant/30 text-primary font-bold text-[9px] uppercase tracking-[0.2em] hover:bg-primary hover:text-white transition-all rounded-sm flex items-center justify-center gap-2"><span class="material-symbols-outlined text-[14px]">shopping_bag</span> ADD TO BAG</span></a><!-- Product 3 --><a href="product-detail.html" class="group flex flex-col bg-white rounded-lg border border-outline-variant/20 relative transition-all hover:shadow-md p-3 no-underline text-inherit"><span class="absolute top-4 left-4 bg-[#b91c1c] text-white text-[8px] font-bold px-2 py-1 rounded-sm uppercase tracking-widest">20% OFF</span><span class="absolute top-4 right-4 text-on-surface-variant/30 hover:text-error transition-colors"><span class="material-symbols-outlined">favorite</span></span><div class="overflow-hidden w-full bg-white rounded-lg flex items-center justify-center aspect-square mb-3"><img alt="HP Laptop" class="w-full h-full object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACDC95dNFg7ivST70-Kp6X7B_EJ6P9DksuLKJCgfLdMfu7TWM7RZdd51rSNbVirV99jb9sH7D7knUzo7JbFHNfCa3pwMMHCQiMOJ7jPoQBo5gfPxK3eIbj3kHJQmSzS_-0q9zosovKvye_T9TE2_QyQUoLM-xURDK-au6WkoFXQzRxnHSnz5Ap7GbYZkEqh5_LmAe355WCBga_Y_cgjGSNRFgBHLLDXQ-RDFS5WFJVegnY4m1QeGjr"></div><div class="flex items-center gap-1 text-[10px] text-yellow-500 font-bold mb-2">4.3 <span class="material-symbols-outlined text-[12px] fill-current">star</span> <span class="text-on-surface-variant/40 ml-1">(1.1K)</span></div><h3 class="text-[10px] font-bold text-primary line-clamp-2 mb-3 h-8 uppercase tracking-wide">HP PAVILION 15, 12TH GEN INTEL CORE I5 LAPTOP</h3><div class="flex items-baseline gap-2 mt-auto"><span class="text-lg font-bold text-primary">₹56,990</span><span class="text-[9px] text-on-surface-variant/40 line-through">₹70,990</span></div><span class="w-full mt-5 py-2.5 border border-outline-variant/30 text-primary font-bold text-[9px] uppercase tracking-[0.2em] hover:bg-primary hover:text-white transition-all rounded-sm flex items-center justify-center gap-2"><span class="material-symbols-outlined text-[14px]">shopping_bag</span> ADD TO BAG</span></a><!-- Product 4 --><a href="product-detail.html" class="group flex flex-col bg-white rounded-lg border border-outline-variant/20 relative transition-all hover:shadow-md p-3 no-underline text-inherit"><span class="absolute top-4 left-4 bg-[#b91c1c] text-white text-[8px] font-bold px-2 py-1 rounded-sm uppercase tracking-widest">22% OFF</span><span class="absolute top-4 right-4 text-on-surface-variant/30 hover:text-error transition-colors"><span class="material-symbols-outlined">favorite</span></span><div class="overflow-hidden w-full bg-white rounded-lg flex items-center justify-center aspect-square mb-3"><img alt="LG Fridge" class="w-full h-full object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1fELBKR00HbOgvsL37re7iZzMAkAhqZmRa3MiXP9qaq-HJjuu6E2u1kLUdiaXpnOCiuVoOleBYuFH_9O37LXkoVvsY_S04ySyqqgJdLanoaN35RLRsrFb-l1r1DbdlC81WgKD5YKI7yZ53_mk8L4RoxBPeEQelTWrp0P8YnQoNEv6ET9lioiFzB7kwqCJL9m_S_kSVSSKWlVdX6hHg2lUgQv-t7Hts8HJVHjJZ8qWci_eFG0Q08OZ"></div><div class="flex items-center gap-1 text-[10px] text-yellow-500 font-bold mb-2">4.6 <span class="material-symbols-outlined text-[12px] fill-current">star</span> <span class="text-on-surface-variant/40 ml-1">(730)</span></div><h3 class="text-[10px] font-bold text-primary line-clamp-2 mb-3 h-8 uppercase tracking-wide">LG 240L 3 STAR DOUBLE DOOR REFRIGERATOR</h3><div class="flex items-baseline gap-2 mt-auto"><span class="text-lg font-bold text-primary">₹21,990</span><span class="text-[9px] text-on-surface-variant/40 line-through">₹27,990</span></div><span class="w-full mt-5 py-2.5 border border-outline-variant/30 text-primary font-bold text-[9px] uppercase tracking-[0.2em] hover:bg-primary hover:text-white transition-all rounded-sm flex items-center justify-center gap-2"><span class="material-symbols-outlined text-[14px]">shopping_bag</span> ADD TO BAG</span></a><!-- Product 5 --><a href="product-detail.html" class="group flex flex-col bg-white rounded-lg border border-outline-variant/20 relative transition-all hover:shadow-md p-3 no-underline text-inherit"><span class="absolute top-4 left-4 bg-black text-white text-[8px] font-bold px-2 py-1 rounded-sm uppercase tracking-widest">ELITE</span><span class="absolute top-4 right-4 text-on-surface-variant/30 hover:text-error transition-colors"><span class="material-symbols-outlined">favorite</span></span><div class="overflow-hidden w-full bg-white rounded-lg flex items-center justify-center aspect-square mb-3"><img alt="Premium Headphones" class="w-full h-full object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAB0cM68_LZR1nPekhPBPP5uRm8q8UZRSkCOR9nubB5T24j8Q31SI9dNeB_gW-xdE0NJ-0TiBlGaj8tdT0HQqxIHeD7NMMScn-fyYc0tucGp7XAOC6tsv5f8BDejW4B81cTAeB07lTlug2NteTqoAkMjG1F3oPYBQUgASIhh8U48kNIkKixsv-rkJJ7jWKmCqdWcIvK7_sRuMZUEqVgbO2KnyfcjlUpUyDaTuCke_9T6AbasT_Hzkkf"></div><div class="flex items-center gap-1 text-[10px] text-yellow-500 font-bold mb-2">4.8 <span class="material-symbols-outlined text-[12px] fill-current">star</span> <span class="text-on-surface-variant/40 ml-1">(156)</span></div><h3 class="text-[10px] font-bold text-primary line-clamp-2 mb-3 h-8 uppercase tracking-wide">ZENITH OVER-EAR HIGH-FIDELITY HEADPHONES</h3><div class="flex items-baseline gap-2 mt-auto"><span class="text-lg font-bold text-primary">₹32,500</span></div><span class="w-full mt-5 py-2.5 border border-outline-variant/30 text-primary font-bold text-[9px] uppercase tracking-[0.2em] hover:bg-primary hover:text-white transition-all rounded-sm flex items-center justify-center gap-2"><span class="material-symbols-outlined text-[14px]">shopping_bag</span> ADD TO BAG</span></a></div></section>
+<section class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop py-12"><div class="flex justify-between items-center mb-8"><h2 class="font-bold text-2xl text-primary tracking-tight">Best Sellers</h2><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider" href="product-listing.html">VIEW ALL <span class="material-symbols-outlined text-sm">arrow_forward</span></a></div><div class="grid grid-cols-2 md:grid-cols-5 gap-6"><!-- Product 1 --><a href="product-detail.html" class="group flex flex-col bg-white rounded-lg border border-outline-variant/20 relative transition-all hover:shadow-md p-3 no-underline text-inherit"><span class="absolute top-4 left-4 bg-black text-white text-[8px] font-bold px-2 py-1 rounded-sm uppercase tracking-widest z-10">NEW</span><span class="absolute top-4 left-4 bg-black text-white text-[8px] font-bold px-2 py-1 rounded-sm uppercase tracking-widest">NEW</span><span class="absolute top-4 right-4 text-on-surface-variant/30 hover:text-error transition-colors"><span class="material-symbols-outlined">favorite</span></span><div class="overflow-hidden w-full bg-white rounded-lg flex items-center justify-center aspect-square mb-3"><img alt="Aura Smart Hub" class="w-full h-full object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZ3qa_qMAf6_CVa36yBAwxx-OuWHwSMJSqihIRA1GAL4JnE-gD2H5U5OEO6djV3i1KTzTh0QFW2Kklfhvr9Smc2tc23A3aKh6NSEBBhuk84SCsO5T4Cc-KmcnIf6adHpxcw1n_u-ZG5zcmuZtyAWVtjmGGsE5bbNVGQgCiT_CS5tUuBoxsSTn9K3BFSmy2gYwQdVDES6myRbP5GC8zD1W2z6HndjlH5xlBGV4P1tyhSkLXaiCJYXVl"></div><div class="flex items-center gap-1 text-[10px] text-yellow-500 font-bold mb-2">4.9 <span class="material-symbols-outlined text-[12px] fill-current">star</span> <span class="text-on-surface-variant/40 ml-1">(42)</span></div><h3 class="text-[10px] font-bold text-primary line-clamp-2 mb-3 h-8 uppercase tracking-wide">AURA SMART HOME HUB - GLASS EDITION</h3><div class="flex items-baseline gap-2 mt-auto"><span class="text-lg font-bold text-primary">₹24,990</span></div><span class="w-full mt-5 py-2.5 border border-outline-variant/30 text-primary font-bold text-[9px] uppercase tracking-[0.2em] hover:bg-primary hover:text-white transition-all rounded-sm flex items-center justify-center gap-2"><span class="material-symbols-outlined text-[14px]">shopping_bag</span> ADD TO BAG</span></a><!-- Product 2 --><a href="product-detail.html" class="group flex flex-col bg-white rounded-lg border border-outline-variant/20 relative transition-all hover:shadow-md p-3 no-underline text-inherit"><span class="absolute top-4 left-4 bg-[#b91c1c] text-white text-[8px] font-bold px-2 py-1 rounded-sm uppercase tracking-widest">18% OFF</span><span class="absolute top-4 right-4 text-on-surface-variant/30 hover:text-error transition-colors"><span class="material-symbols-outlined">favorite</span></span><div class="overflow-hidden w-full bg-white rounded-lg flex items-center justify-center aspect-square mb-3"><img alt="Samsung TV" class="w-full h-full object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh_WzgomCNC_4d0BCTibp9bhiLXxw8V9cu8MCeMZZdq4V8S3qDuB2FM-43HQJezhiZcv0ezoktqQFfd_zJFf60SLy4E0Xdg7CkZS7s3Q9TqaHYmGzBcjth49l-TwegKUEqaTaiPRju04KazIv4aztX0O-v84WkkuAW4WN-N8PruYhdTi0xAvKPY5trtghG5Zb_OdMWViFtmL2TBAdm8RcVaDg64ipsCfbBCXQR8GvDcUsdLXKHbSOe"></div><div class="flex items-center gap-1 text-[10px] text-yellow-500 font-bold mb-2">4.5 <span class="material-symbols-outlined text-[12px] fill-current">star</span> <span class="text-on-surface-variant/40 ml-1">(890)</span></div><h3 class="text-[10px] font-bold text-primary line-clamp-2 mb-3 h-8 uppercase tracking-wide">SAMSUNG 55" CRYSTAL 4K ULTRA HD SMART TV</h3><div class="flex items-baseline gap-2 mt-auto"><span class="text-lg font-bold text-primary">₹41,990</span><span class="text-[9px] text-on-surface-variant/40 line-through">₹51,990</span></div><span class="w-full mt-5 py-2.5 border border-outline-variant/30 text-primary font-bold text-[9px] uppercase tracking-[0.2em] hover:bg-primary hover:text-white transition-all rounded-sm flex items-center justify-center gap-2"><span class="material-symbols-outlined text-[14px]">shopping_bag</span> ADD TO BAG</span></a><!-- Product 3 --><a href="product-detail.html" class="group flex flex-col bg-white rounded-lg border border-outline-variant/20 relative transition-all hover:shadow-md p-3 no-underline text-inherit"><span class="absolute top-4 left-4 bg-[#b91c1c] text-white text-[8px] font-bold px-2 py-1 rounded-sm uppercase tracking-widest">20% OFF</span><span class="absolute top-4 right-4 text-on-surface-variant/30 hover:text-error transition-colors"><span class="material-symbols-outlined">favorite</span></span><div class="overflow-hidden w-full bg-white rounded-lg flex items-center justify-center aspect-square mb-3"><img alt="HP Laptop" class="w-full h-full object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACDC95dNFg7ivST70-Kp6X7B_EJ6P9DksuLKJCgfLdMfu7TWM7RZdd51rSNbVirV99jb9sH7D7knUzo7JbFHNfCa3pwMMHCQiMOJ7jPoQBo5gfPxK3eIbj3kHJQmSzS_-0q9zosovKvye_T9TE2_QyQUoLM-xURDK-au6WkoFXQzRxnHSnz5Ap7GbYZkEqh5_LmAe355WCBga_Y_cgjGSNRFgBHLLDXQ-RDFS5WFJVegnY4m1QeGjr"></div><div class="flex items-center gap-1 text-[10px] text-yellow-500 font-bold mb-2">4.3 <span class="material-symbols-outlined text-[12px] fill-current">star</span> <span class="text-on-surface-variant/40 ml-1">(1.1K)</span></div><h3 class="text-[10px] font-bold text-primary line-clamp-2 mb-3 h-8 uppercase tracking-wide">HP PAVILION 15, 12TH GEN INTEL CORE I5 LAPTOP</h3><div class="flex items-baseline gap-2 mt-auto"><span class="text-lg font-bold text-primary">₹56,990</span><span class="text-[9px] text-on-surface-variant/40 line-through">₹70,990</span></div><span class="w-full mt-5 py-2.5 border border-outline-variant/30 text-primary font-bold text-[9px] uppercase tracking-[0.2em] hover:bg-primary hover:text-white transition-all rounded-sm flex items-center justify-center gap-2"><span class="material-symbols-outlined text-[14px]">shopping_bag</span> ADD TO BAG</span></a><!-- Product 4 --><a href="product-detail.html" class="group flex flex-col bg-white rounded-lg border border-outline-variant/20 relative transition-all hover:shadow-md p-3 no-underline text-inherit"><span class="absolute top-4 left-4 bg-[#b91c1c] text-white text-[8px] font-bold px-2 py-1 rounded-sm uppercase tracking-widest">22% OFF</span><span class="absolute top-4 right-4 text-on-surface-variant/30 hover:text-error transition-colors"><span class="material-symbols-outlined">favorite</span></span><div class="overflow-hidden w-full bg-white rounded-lg flex items-center justify-center aspect-square mb-3"><img alt="LG Fridge" class="w-full h-full object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1fELBKR00HbOgvsL37re7iZzMAkAhqZmRa3MiXP9qaq-HJjuu6E2u1kLUdiaXpnOCiuVoOleBYuFH_9O37LXkoVvsY_S04ySyqqgJdLanoaN35RLRsrFb-l1r1DbdlC81WgKD5YKI7yZ53_mk8L4RoxBPeEQelTWrp0P8YnQoNEv6ET9lioiFzB7kwqCJL9m_S_kSVSSKWlVdX6hHg2lUgQv-t7Hts8HJVHjJZ8qWci_eFG0Q08OZ"></div><div class="flex items-center gap-1 text-[10px] text-yellow-500 font-bold mb-2">4.6 <span class="material-symbols-outlined text-[12px] fill-current">star</span> <span class="text-on-surface-variant/40 ml-1">(730)</span></div><h3 class="text-[10px] font-bold text-primary line-clamp-2 mb-3 h-8 uppercase tracking-wide">LG 240L 3 STAR DOUBLE DOOR REFRIGERATOR</h3><div class="flex items-baseline gap-2 mt-auto"><span class="text-lg font-bold text-primary">₹21,990</span><span class="text-[9px] text-on-surface-variant/40 line-through">₹27,990</span></div><span class="w-full mt-5 py-2.5 border border-outline-variant/30 text-primary font-bold text-[9px] uppercase tracking-[0.2em] hover:bg-primary hover:text-white transition-all rounded-sm flex items-center justify-center gap-2"><span class="material-symbols-outlined text-[14px]">shopping_bag</span> ADD TO BAG</span></a><!-- Product 5 --><a href="product-detail.html" class="group flex flex-col bg-white rounded-lg border border-outline-variant/20 relative transition-all hover:shadow-md p-3 no-underline text-inherit"><span class="absolute top-4 left-4 bg-black text-white text-[8px] font-bold px-2 py-1 rounded-sm uppercase tracking-widest">ELITE</span><span class="absolute top-4 right-4 text-on-surface-variant/30 hover:text-error transition-colors"><span class="material-symbols-outlined">favorite</span></span><div class="overflow-hidden w-full bg-white rounded-lg flex items-center justify-center aspect-square mb-3"><img alt="Premium Headphones" class="w-full h-full object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAB0cM68_LZR1nPekhPBPP5uRm8q8UZRSkCOR9nubB5T24j8Q31SI9dNeB_gW-xdE0NJ-0TiBlGaj8tdT0HQqxIHeD7NMMScn-fyYc0tucGp7XAOC6tsv5f8BDejW4B81cTAeB07lTlug2NteTqoAkMjG1F3oPYBQUgASIhh8U48kNIkKixsv-rkJJ7jWKmCqdWcIvK7_sRuMZUEqVgbO2KnyfcjlUpUyDaTuCke_9T6AbasT_Hzkkf"></div><div class="flex items-center gap-1 text-[10px] text-yellow-500 font-bold mb-2">4.8 <span class="material-symbols-outlined text-[12px] fill-current">star</span> <span class="text-on-surface-variant/40 ml-1">(156)</span></div><h3 class="text-[10px] font-bold text-primary line-clamp-2 mb-3 h-8 uppercase tracking-wide">ZENITH OVER-EAR HIGH-FIDELITY HEADPHONES</h3><div class="flex items-baseline gap-2 mt-auto"><span class="text-lg font-bold text-primary">₹32,500</span></div><span class="w-full mt-5 py-2.5 border border-outline-variant/30 text-primary font-bold text-[9px] uppercase tracking-[0.2em] hover:bg-primary hover:text-white transition-all rounded-sm flex items-center justify-center gap-2"><span class="material-symbols-outlined text-[14px]">shopping_bag</span> ADD TO BAG</span></a></div></section>
 <!-- Smart Purchase Plan -->
-<section class="max-w-screen-2xl mx-auto px-margin-desktop py-8">
-<div class="bg-primary/5 rounded-xl p-12 flex items-center gap-16 border border-primary/5">
-<div class="w-24 h-24 bg-primary text-white rounded-lg flex items-center justify-center shrink-0 shadow-lg">
-<span class="material-symbols-outlined text-5xl font-light">account_balance_wallet</span>
+<section class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop py-8">
+<div class="bg-primary/5 rounded-xl p-6 sm:p-8 md:p-12 flex flex-col lg:flex-row items-start lg:items-center gap-8 lg:gap-16 border border-primary/5">
+<div class="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 bg-primary text-white rounded-lg flex items-center justify-center shrink-0 shadow-lg">
+<span class="material-symbols-outlined text-3xl sm:text-4xl md:text-5xl font-light">account_balance_wallet</span>
 </div>
 <div class="flex-1">
-<h2 class="font-bold text-3xl text-primary mb-3 tracking-tight">Smart Purchase Plan</h2>
-<p class="text-on-surface-variant text-base max-w-md leading-relaxed opacity-80">Exclusive membership benefits. Buy monthly coupons and receive up to 100% of your value back while you shop.</p>
+<h2 class="font-bold text-2xl sm:text-3xl text-primary mb-3 tracking-tight">Smart Purchase Plan</h2>
+<p class="text-on-surface-variant text-sm sm:text-base max-w-md leading-relaxed opacity-80">Exclusive membership benefits. Buy monthly coupons and receive up to 100% of your value back while you shop.</p>
 </div>
-<div class="flex-1 grid grid-cols-2 gap-x-12 gap-y-5">
+<div class="flex-1 grid grid-cols-2 gap-x-6 sm:gap-x-12 gap-y-4 sm:gap-y-5 w-full">
 <div class="flex items-center gap-3 text-xs font-bold uppercase tracking-widest text-primary/70">
 <span class="material-symbols-outlined text-primary/40 text-xl">calendar_month</span> Monthly Coupons
                 </div>
@@ -329,7 +344,7 @@
 </div>
 </section>
 <!-- Trending & Recommended -->
-<section class="max-w-screen-2xl mx-auto px-margin-desktop py-12 grid grid-cols-1 lg:grid-cols-2 gap-16">
+<section class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop py-8 md:py-12 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
 <!-- Trending -->
 <div>
 <div class="flex justify-between items-baseline mb-8">
@@ -337,7 +352,7 @@
 <a class="text-on-surface-variant hover:text-primary transition-all text-[10px] font-bold uppercase tracking-widest" href="product-listing.html">Explore All</a>
 </div>
 <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
-<a href="product-detail.html" class="bg-white p-5 rounded-lg border border-outline-variant/10 group cursor-pointer hover:shadow-md transition-all block no-underline text-inherit">
+<a href="product-detail.html" class="bg-white p-3 sm:p-5 rounded-lg border border-outline-variant/10 group cursor-pointer hover:shadow-md transition-all block no-underline text-inherit">
 <div class="aspect-square mb-4 overflow-hidden">
 <img alt="Zenith Headphones" class="w-full h-full object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida/AP1WRLt5xpGk8CaQWtYq_d0P3I-FB0fGbtsDrTMrCvqyl6QagqKZfRXpxJ4w6eCyzscORwvV5VI57yrw2eOaCnyptyXZJBd-pNs5V0yLXies7Y5tR95HI5Yz_vkueYZj39Zk5YnW4u-poHwIW40GpUXdQoXLWwqz-iI76ovEs-l9HmDeV9rS-Jw9ovMHwxgIpeFNM4p7MdPzl2QoFiFLvXCZyTAR4xcrseIv1XFSxlbT7ojcSgxa3OMjgFxKcw">
 </div>
@@ -347,7 +362,7 @@
 <span class="text-[10px] text-yellow-500 font-bold flex items-center">4.8 <span class="material-symbols-outlined text-[11px] fill-current ml-0.5">star</span></span>
 </div>
 </a>
-<a href="product-detail.html" class="bg-white p-5 rounded-lg border border-outline-variant/10 group cursor-pointer hover:shadow-md transition-all block no-underline text-inherit">
+<a href="product-detail.html" class="bg-white p-3 sm:p-5 rounded-lg border border-outline-variant/10 group cursor-pointer hover:shadow-md transition-all block no-underline text-inherit">
 <div class="aspect-square mb-4 overflow-hidden">
 <img alt="Aura Smart Hub" class="w-full h-full object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida/AP1WRLuuoDl9_WF6OmWn5EDe2aatTcIJT9-RjEjJnnfT-Mj19NqWsAm3JT7bEJq-X31GUhuf1SFmPYCLj87E0I35IWlfNZVY1fU1f0l98V5GNTa-pMIv2vVJxGOMLTtZg4Cd7zTsQVYtOsFAi9oFqvlA0s4j7rGszvSYpMF07eq_nuLRUU5yQ-UTEoMosdS9B4xtsdQQPp7g8CDzIVICi_MERday4oeyeV8rAFzw3RmB2SEf6vUj96-H_XZCkkA">
 </div>
@@ -357,7 +372,7 @@
 <span class="text-[10px] text-yellow-500 font-bold flex items-center">4.9 <span class="material-symbols-outlined text-[11px] fill-current ml-0.5">star</span></span>
 </div>
 </a>
-<a href="product-detail.html" class="bg-white p-5 rounded-lg border border-outline-variant/10 group cursor-pointer hover:shadow-md transition-all block no-underline text-inherit">
+<a href="product-detail.html" class="bg-white p-3 sm:p-5 rounded-lg border border-outline-variant/10 group cursor-pointer hover:shadow-md transition-all block no-underline text-inherit">
 <div class="aspect-square mb-4 overflow-hidden">
 <img alt="Designer Lamp" class="w-full h-full object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_zTkf5He0o14pPYBa5L8sd8OlBlyr7WYqeniMnhMRfRWUkKYjOom8MR7ZUKnNGyDDrzow2AaEAkANe_pubR1iU5i5M9z_0mSh6oP_Pzd9Pj5uivsJpWTYOneeCe8t0_RPKKRlkWyJLLivXTVfyiHGx5Ox26b78ufUW93LVenT8QMFyfDOJ5DlazlJ3bPB1rHT8sGpa7OfoETgLQMhpu7ueF1TsKmeb7HWe0pe9pOoCcFf5uWLQ90h">
 </div>
@@ -376,7 +391,7 @@
 <a class="text-on-surface-variant hover:text-primary transition-all text-[10px] font-bold uppercase tracking-widest" href="product-listing.html">View All</a>
 </div>
 <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
-<a href="product-detail.html" class="bg-white p-5 rounded-lg border border-outline-variant/10 group cursor-pointer hover:shadow-md transition-all block no-underline text-inherit">
+<a href="product-detail.html" class="bg-white p-3 sm:p-5 rounded-lg border border-outline-variant/10 group cursor-pointer hover:shadow-md transition-all block no-underline text-inherit">
 <div class="aspect-square mb-4 overflow-hidden">
 <img alt="Sculptural Stone Lamp" class="w-full h-full object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida/AP1WRLv5_JvS5CWKutolsWLfW4RYa8ptqidUP4rHG9Sf34NehLwbofM7eZ4ddGh1FLtQglY2xdEz0-pXnFYMKQPakfVVlpn4I08U70N2GIPvER_7JV6ncMlcaQNCVAUCmqn5xa2rgzy6oeh6UiPxC3-WTlRx5fGg5nuts4v0JnHmHiZq24_LpFG-IfJNl4SEydcuGyDmrXt86KRnOAQiEQjPkYR9hK3WF_5N43wEFwjjpnjeQG1AJ3HLaZLnYlQ">
 </div>
@@ -386,7 +401,7 @@
 <span class="text-[10px] text-yellow-500 font-bold flex items-center">4.7 <span class="material-symbols-outlined text-[11px] fill-current ml-0.5">star</span></span>
 </div>
 </a>
-<a href="product-detail.html" class="bg-white p-5 rounded-lg border border-outline-variant/10 group cursor-pointer hover:shadow-md transition-all block no-underline text-inherit">
+<a href="product-detail.html" class="bg-white p-3 sm:p-5 rounded-lg border border-outline-variant/10 group cursor-pointer hover:shadow-md transition-all block no-underline text-inherit">
 <div class="aspect-square mb-4 overflow-hidden">
 <img alt="Electric Kettle" class="w-full h-full object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtqEYeQ1SOUgSyqp8wJEFaemNzWMO-anoZ-pdnA5mOv2SPriFxZjgo0q7xj7989NbWFUBFs0bbCqISc1tBkC2bpja5Rg6XVG3AbyvA7CZTv7YAFoGj8AntYlXbVC69Fv1SNHFjaKyiYbsNyXMbdxqkzXgn6MNYfocv55Mnrs2Y9D_5oUexbFHV_ereSXh_OhVQrqyI7PiZWL6ttNIXU-SHetxwkMer4SwD59BS3xpJEBFzQtudIRM_">
 </div>
@@ -399,7 +414,7 @@
 <span class="text-[10px] text-yellow-500 font-bold flex items-center">4.2 <span class="material-symbols-outlined text-[11px] fill-current ml-0.5">star</span></span>
 </div>
 </a>
-<a href="product-detail.html" class="bg-white p-5 rounded-lg border border-outline-variant/10 group cursor-pointer hover:shadow-md transition-all block no-underline text-inherit">
+<a href="product-detail.html" class="bg-white p-3 sm:p-5 rounded-lg border border-outline-variant/10 group cursor-pointer hover:shadow-md transition-all block no-underline text-inherit">
 <div class="aspect-square mb-4 overflow-hidden">
 <img alt="Coffee Table" class="w-full h-full object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida/AP1WRLvJFJtKATNwdAbmM9_nUMUtPkZU8i5o_Lo9yNBEvGk1TG1a4vT9po_uXQ1qWp4f2mp8ynonEd79mjfSSgeH3CV2gpaJ0bsEeiUhuPW8vuQ10B9QFTZnQEMvBx05HQtPtw-fAW7wV_3XH5Sqs7N4vgJjbJ1l7vPoF1afHyP7fADfCOGgOhQIMIhwcXRS11iPuNvcM9uo_oXOydRM-mDm9PjZk1txVSbBDpe9l6DSm9Ik0dXw36fjhde3E00">
 </div>
@@ -414,7 +429,7 @@
 </section>
 <!-- Trust Features -->
 <section class="border-y border-outline-variant/10 bg-surface-container-lowest py-12 mt-12">
-<div class="max-w-screen-2xl mx-auto px-margin-desktop grid grid-cols-2 md:grid-cols-5 gap-10">
+<div class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-2 md:grid-cols-5 gap-6 md:gap-10">
 <div class="flex flex-col items-center text-center gap-3">
 <span class="material-symbols-outlined text-primary/60 text-4xl font-light">verified</span>
 <div>
@@ -454,8 +469,8 @@
 </section>
 </main>
 <footer class="bg-surface-container-lowest border-t border-outline-variant/10">
-<div class="max-w-screen-2xl mx-auto px-margin-desktop py-16">
-<div class="grid grid-cols-1 md:grid-cols-4 gap-16 mb-16">
+<div class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop py-16">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-10 md:gap-16 mb-12 md:mb-16">
 <div class="space-y-8">
 <img alt="DDGRAB" class="h-9 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFUjx2YIkp89AmJuhaAh8Z4hMCXcZOLVermx9QI1_TvLLZC-HWRnUO2ucUF6f0pWus5ThhCylCfQxU74DxX4IIDK9bmEjJJQpD0zlWZ1mpa6ZHtpc-nwhsvEmxajtx3r6zCIMJEIprmzW0HJ3BC6IDr04Ah56yW2rFa_iCuBthz1L_ivfXKxZtoyIStQqQ3ZFeL-fpF-cBIaI8HXPjXVXV4cah6cHCa5BkrvXHU41tGM9UPRLp1NmAQqFKxY9dk7UuqA">
 <p class="text-sm text-on-surface-variant/80 leading-relaxed max-w-xs">

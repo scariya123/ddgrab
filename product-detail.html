@@ -115,18 +115,33 @@
         .image-zoom:hover img {
             transform: scale(1.05);
         }
+    
+        /* Mobile responsiveness */
+        html { overflow-x: hidden; }
+        body { overflow-x: hidden; }
+        .mobile-nav-scroll {
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+        }
+        .mobile-nav-scroll::-webkit-scrollbar { display: none; }
+        @media (max-width: 767px) {
+            .hide-mobile { display: none !important; }
+            .hero-promo-badges { display: none !important; }
+            .hero-arrows { display: none !important; }
+        }
+
     </style>
 </head>
 <body class="bg-surface text-on-surface font-body-md antialiased">
 <!-- TopNavBar -->
-<header class="bg-surface border-b border-secondary-fixed sticky top-0 z-50"><div class="max-w-[1440px] mx-auto px-margin-desktop">
+<header class="bg-surface border-b border-secondary-fixed sticky top-0 z-50"><div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop">
   <!-- Row 1 -->
-  <div class="flex items-center justify-between py-4 gap-8">
+  <div class="flex items-center justify-between py-3 md:py-4 gap-3 md:gap-8 flex-wrap md:flex-nowrap">
     <div class="h-10 w-auto flex-shrink-0">
       <a href="index.html" class="block h-full"><img alt="DDGrab Elite Logo" class="h-full w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIDNbFHOeEh7JmU8Umalb5OkE80SlhI9WqGIVkt1KJgQaKYnwygcRZlCDeMnwQF7sMn06VtMQ9otUKnBJPgr8uFb8uesspjSvcf8RfCVtZvlvbKRYqxnVAABp3Pl_-VVneZJJwmpKqEPwkJLz89IZGBKrlaoDhkQaxA9kKs36yLhXu-emZy4z1MEKWQsHybfTMEBm5I-nWdD1Zi2nA-91zfvb-GcpKYjAOsTB_KtwjZc37Tx8v6uapon4C8s3qvyxbcg"></a>
     </div>
-    <div class="flex-1 relative"><div class="flex items-center bg-surface-container-low rounded-full h-12 transition-all focus-within:bg-white focus-within:drop-shadow-md border border-transparent focus-within:border-primary/20 px-2">
-  <div class="flex items-center px-4 gap-2 cursor-pointer hover:opacity-70">
+    <div class="flex-1 min-w-[180px] order-3 md:order-none basis-full md:basis-auto relative"><div class="flex items-center bg-surface-container-low rounded-full h-11 md:h-12 transition-all focus-within:bg-white focus-within:drop-shadow-md border border-transparent focus-within:border-primary/20 px-2">
+  <div class="hidden sm:flex items-center px-4 gap-2 cursor-pointer hover:opacity-70">
     <span class="text-label-md text-on-surface-variant whitespace-nowrap">All Categories</span>
     <span class="material-symbols-outlined text-[18px]">expand_more</span>
   </div>
@@ -136,7 +151,7 @@
     <span class="material-symbols-outlined">search</span>
   </button>
 </div></div>
-    <div class="flex items-center gap-6 flex-shrink-0">
+    <div class="flex items-center gap-3 md:gap-6 flex-shrink-0">
       <button class="cursor-pointer hover:opacity-70 transition-opacity flex items-center gap-1">
         <span class="material-symbols-outlined">person</span>
         <span class="hidden lg:block text-label-md">Account</span>
@@ -157,11 +172,11 @@
   <!-- Row 2 -->
   
 </div></header>
-<main class="max-w-[1440px] mx-auto px-margin-desktop py-8">
+<main class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-4 md:py-8">
 <!-- Breadcrumbs -->
-<nav class="mb-8 flex items-center gap-2 font-label-caps text-label-caps text-secondary"><a class="hover:text-primary" href="index.html">Home</a><span class="material-symbols-outlined text-[12px]">chevron_right</span><a class="hover:text-primary" href="product-listing.html">Furniture</a><span class="material-symbols-outlined text-[12px]">chevron_right</span><a class="hover:text-primary" href="product-listing.html">Lighting</a><span class="material-symbols-outlined text-[12px]">chevron_right</span><a class="hover:text-primary" href="product-listing.html">Floor Lamps</a><span class="material-symbols-outlined text-[12px]">chevron_right</span><span class="text-on-surface">Philips Spherical Floor Lamp</span></nav>
+<nav class="mb-4 md:mb-8 flex items-center gap-2 font-label-caps text-label-caps text-secondary overflow-x-auto mobile-nav-scroll whitespace-nowrap"><a class="hover:text-primary" href="index.html">Home</a><span class="material-symbols-outlined text-[12px]">chevron_right</span><a class="hover:text-primary" href="product-listing.html">Furniture</a><span class="material-symbols-outlined text-[12px]">chevron_right</span><a class="hover:text-primary" href="product-listing.html">Lighting</a><span class="material-symbols-outlined text-[12px]">chevron_right</span><a class="hover:text-primary" href="product-listing.html">Floor Lamps</a><span class="material-symbols-outlined text-[12px]">chevron_right</span><span class="text-on-surface">Philips Spherical Floor Lamp</span></nav>
 <!-- Main Product Section -->
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
 <!-- Left Gallery (Bento Style Layout) -->
 <div class="lg:col-span-7 space-y-4">
 <div class="grid grid-cols-2 gap-4">
@@ -175,12 +190,12 @@
 </div>
 <div class="col-span-2 relative aspect-[16/9] overflow-hidden image-zoom border border-secondary-fixed bg-white">
 <img class="w-full h-full object-cover transition-transform duration-700" data-alt="A wide lifestyle shot of the FIG floor lamp placed in an elegant office space. A high-net-worth individual is seen in the background, out of focus, working at a minimalist desk. The room features architectural details, deep charcoal accents, and expensive stationery. The lamp provides a sophisticated focal point." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAInkpC_b-6kvV2GR5QIXzDBPJXBJML-7TnPlLfGXV2ySKCSqwaFinmw4NfMi7Q7_QYWzgakhHaq8tnPqaqEi-HNknKVIr9O4qUATeqNI4UB2ectVLJG-Mrsl6UMnkGTrgelJXHIguxGfhBU2Uy_ioZORJAXNsnl3tWuehc_CTSCMc4zEZoKba3KrUmraLo-4lDlrOUzBpffXgR50VvByVUev_aKWUNX2B4PfrNPxZTrSnbls9tM-0R">
-<div class="absolute inset-0 flex flex-col items-center justify-center text-center p-8 bg-black/5">
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center p-4 sm:p-8 bg-black/5">
 <h3 class="font-headline-md text-headline-md text-white drop-shadow-md">DESIGNED TO BELONG ANYWHERE</h3>
 <p class="font-label-caps text-label-caps text-white mt-2 drop-shadow-sm">Form that adapts to your space - effortlessly.</p>
 </div>
 </div>
-<div class="relative aspect-square overflow-hidden border border-secondary-fixed bg-white p-12">
+<div class="relative aspect-square overflow-hidden border border-secondary-fixed bg-white p-6 sm:p-12">
 <img class="w-full h-full object-contain" data-alt="An architectural technical drawing showing the dimensions of the spherical floor lamp. Height is marked as 123cm and base width as 40cm. The illustration is a clean black line drawing on a white background, following the digital austerity of the design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9-j326XIA4eVCYyoxlyh0qbZ0bYvJ31KZFvGO9kM5-9vpTZo6jgyYC8UvnVXE-sQ92SK9PnDXkcvXHczn1Vi6Ggu1vt9H5lj-VOR8-48R8b3u3Yp22kPyMXPM89wIsY0zbSXP9AU-zFpukGsAS8MPXN4Ku_EGJhvEmKdc8ZHuTOeAoXRE54FCpYWtWs-GQPQnKqlSz-dEzNNShjeSr7lnpxo0vsqFOSOrklfwgIUAeKV9VMoHVyj0">
 </div>
 <div class="relative aspect-square overflow-hidden border border-secondary-fixed bg-white">
@@ -189,7 +204,7 @@
 </div>
 </div>
 <!-- Right Configuration Panel -->
-<div class="lg:col-span-5 flex flex-col gap-8 sticky top-32 h-fit">
+<div class="lg:col-span-5 flex flex-col gap-6 md:gap-8 lg:sticky lg:top-32 h-fit">
 <div class="border-b border-secondary-fixed pb-6"><p class="font-label-caps text-label-md text-primary mb-1 tracking-widest">PHILIPS</p><h1 class="font-headline-md text-headline-md mb-2 font-bold tracking-tight leading-tight">Spherical Metal Tripod Floor Lamp — White &amp; Black</h1><div class="flex items-center gap-2 mb-6"><span class="text-label-md font-bold text-on-surface">4.7 ★</span><span class="text-label-md text-secondary">(56 ratings)</span></div><div class="flex items-center gap-4"><span class="font-headline-md text-headline-md font-bold">₹3,499</span><span class="text-secondary line-through font-body-md">MRP ₹5,199</span><span class="text-error font-bold font-label-caps text-label-md">(33% OFF)</span></div><p class="text-[11px] text-on-tertiary-container mt-1 font-label-caps uppercase">inclusive of all taxes</p></div><div class="py-4 space-y-2 border-b border-secondary-fixed"><div class="flex items-center gap-2 text-label-md text-on-surface"><span class="material-symbols-outlined text-[18px] text-primary">payments</span><span class="">10% instant discount on HDFC Bank Credit Cards, up to ₹1,000</span></div><div class="flex items-center gap-2 text-label-md text-on-surface"><span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span><span class="">No Cost EMI available from ₹583/month</span></div></div>
 <div class="space-y-4">
 <h4 class="font-label-caps text-label-caps text-primary">MORE COLORS</h4>
@@ -205,13 +220,13 @@
 </div>
 </div>
 </div>
-<div class="space-y-4"><h4 class="font-label-caps text-label-caps text-primary">SELECT HEIGHT</h4><div class="flex gap-3"><button class="border border-primary px-8 py-3 font-label-caps text-label-caps bg-primary text-on-primary rounded-full">123 cm</button><button class="border border-secondary-fixed px-8 py-3 font-label-caps text-label-caps text-primary rounded-full hover:border-primary transition-colors">145 cm</button></div></div>
-<div class="flex gap-4 pt-4">
-<button class="flex-1 bg-primary text-on-primary py-5 font-label-caps text-label-caps flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+<div class="space-y-4"><h4 class="font-label-caps text-label-caps text-primary">SELECT HEIGHT</h4><div class="flex flex-wrap gap-3"><button class="border border-primary px-6 sm:px-8 py-3 font-label-caps text-label-caps bg-primary text-on-primary rounded-full">123 cm</button><button class="border border-secondary-fixed px-8 py-3 font-label-caps text-label-caps text-primary rounded-full hover:border-primary transition-colors">145 cm</button></div></div>
+<div class="flex flex-col sm:flex-row gap-3 sm:gap-4 pt-4">
+<button class="flex-1 bg-primary text-on-primary py-4 sm:py-5 font-label-caps text-label-caps flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
 <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
                         ADD TO BAG
                     </button>
-<button class="flex-1 border border-secondary text-primary py-5 font-label-caps text-label-caps flex items-center justify-center gap-2 hover:bg-surface-container transition-colors">
+<button class="flex-1 border border-secondary text-primary py-4 sm:py-5 font-label-caps text-label-caps flex items-center justify-center gap-2 hover:bg-surface-container transition-colors">
 <span class="material-symbols-outlined text-[20px]">favorite</span>
                         WISHLIST
                     </button>
@@ -230,7 +245,7 @@
 </div>
 </div>
 <!-- Details Section -->
-<div class="mt-24 grid grid-cols-1 lg:grid-cols-2 gap-24 border-t border-secondary-fixed pt-12">
+<div class="mt-12 md:mt-24 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-24 border-t border-secondary-fixed pt-12">
 <div>
 <h3 class="font-headline-md text-headline-md mb-8">Material &amp; Care</h3>
 <div class="space-y-4">
@@ -250,7 +265,7 @@
 </div>
 <div>
 <h3 class="font-headline-md text-headline-md mb-8">Specifications</h3>
-<div class="grid grid-cols-2 gap-x-12 gap-y-8">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 sm:gap-x-12 gap-y-6 sm:gap-y-8">
 <div class="border-b border-secondary-fixed pb-4">
 <span class="font-label-caps text-[10px] text-secondary block mb-1">ADD-ONS</span>
 <span class="font-body-md">E27 Warm Bulb Included</span>
@@ -277,16 +292,16 @@
 </div>
 </div>
 </div>
-</div><section class="mt-24 border-t border-secondary-fixed pt-12"><h3 class="font-headline-md text-headline-md mb-12">Ratings &amp; Reviews</h3><div class="grid grid-cols-1 md:grid-cols-3 gap-12"><div class="space-y-2"><div class="flex items-center gap-2"><span class="font-bold">Ananya S.</span><span class="text-label-caps text-secondary">12 Oct 2023</span></div><div class="text-primary">★★★★★</div><p class="text-body-md text-secondary">Absolutely stunning lamp. The paper shade gives such a warm glow. Perfect for my reading nook.</p></div><div class="space-y-2"><div class="flex items-center gap-2"><span class="font-bold">Vikram M.</span><span class="text-label-caps text-secondary">05 Sep 2023</span></div><div class="text-primary">★★★★☆</div><p class="text-body-md text-secondary">Great design and build quality. Assembly was straightforward. Wish the cord was a bit longer.</p></div><div class="space-y-2"><div class="flex items-center gap-2"><span class="font-bold">Priya K.</span><span class="text-label-caps text-secondary">28 Aug 2023</span></div><div class="text-primary">★★★★★</div><p class="text-body-md text-secondary">Elegant and minimalist. It's a statement piece that doesn't overwhelm the room. Highly recommend.</p></div></div></section>
+</div><section class="mt-12 md:mt-24 border-t border-secondary-fixed pt-8 md:pt-12"><h3 class="font-headline-md text-headline-md mb-12">Ratings &amp; Reviews</h3><div class="grid grid-cols-1 md:grid-cols-3 gap-12"><div class="space-y-2"><div class="flex items-center gap-2"><span class="font-bold">Ananya S.</span><span class="text-label-caps text-secondary">12 Oct 2023</span></div><div class="text-primary">★★★★★</div><p class="text-body-md text-secondary">Absolutely stunning lamp. The paper shade gives such a warm glow. Perfect for my reading nook.</p></div><div class="space-y-2"><div class="flex items-center gap-2"><span class="font-bold">Vikram M.</span><span class="text-label-caps text-secondary">05 Sep 2023</span></div><div class="text-primary">★★★★☆</div><p class="text-body-md text-secondary">Great design and build quality. Assembly was straightforward. Wish the cord was a bit longer.</p></div><div class="space-y-2"><div class="flex items-center gap-2"><span class="font-bold">Priya K.</span><span class="text-label-caps text-secondary">28 Aug 2023</span></div><div class="text-primary">★★★★★</div><p class="text-body-md text-secondary">Elegant and minimalist. It's a statement piece that doesn't overwhelm the room. Highly recommend.</p></div></div></section>
 <!-- Similar Products -->
 <section class="mt-24">
 <h3 class="font-headline-md text-headline-md mb-12 border-b border-secondary-fixed pb-4">Similar Products</h3>
-<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6"><div class="group cursor-pointer"><div class="aspect-[3/4] overflow-hidden mb-3 border border-secondary-fixed bg-white"><img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY21JTgzD5EZtWmKWdnOCJSimFLkE7E2OPAFlqOP88aHI_bsUjb6EXKqp5-rOa69QwFSV3mMOC-w1DQF7BuNOR-Aqcx7tkGJjXOefwHD0_qCpInCEO9bZ3IT96z0zS5WQV1HhiKvllMdmsCPliabL6Q21t3rz6WlinhDkIxKU9FWV629ft7iF7wBWVSg085FhPbdbcRqspbBuBI7CWo0Yqp6RXT7KfoBIvU0Z4kDbEHUbDS6jCi5vn"></div><h4 class="font-label-caps text-[11px] font-bold text-primary">PHILIPS</h4><p class="text-secondary text-[12px] truncate">Nordic Oak Floor Lamp</p><div class="flex items-center gap-2 mt-1"><span class="font-bold text-[13px]">₹3,299</span><span class="text-secondary line-through text-[11px]">₹4,999</span></div></div><div class="group cursor-pointer"><div class="aspect-[3/4] overflow-hidden mb-3 border border-secondary-fixed bg-white"><img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtIl5p4bjFgdnbaFkGdWEIcZhxNXu6LeJaVHW6xI7ZaYmyTJs9sSEMeMmYnIRhPcDpArn9-j4hgz7JZsGy6TxoLzqmLDdDbvr3N8GcI-KIQZiIvSlXlyP1GFvwQKRYhPOqslRo3bp1T49NtiQKzFFGMfEjKqZ-SCG87TEfjdYOjgzxmSwCBC6SQnv9I2Yy6aa9E4PAH5cc3iwX-roz2XJwEh9cOzVk-OGwm8GpOzXa0t_G3-Qjo_Ep"></div><h4 class="font-label-caps text-[11px] font-bold text-primary">HAVELLS</h4><p class="text-secondary text-[12px] truncate">Arc Metal Floor Lamp</p><div class="flex items-center gap-2 mt-1"><span class="font-bold text-[13px]">₹4,150</span><span class="text-secondary line-through text-[11px]">₹5,899</span></div></div><div class="group cursor-pointer"><div class="aspect-[3/4] overflow-hidden mb-3 border border-secondary-fixed bg-white"><img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVnAc4Vy8IwMOdigq6plieHjlXYzZbzICscV_DSC6qBBoZRzsY-S4V3f60HyDmvTqIHpp8vXCG4NEuAkgBYlh_xO3bpljvFWfxQKYq6uzHPgTN_HkZa-Lm-pA6Qrrfiq0sal44d8YXJnw7hO5yCfbv3NDz9Eo_GkLofxa3oVwP78tssvEPqtbuhG4PmiXbL5VWAWYmWSD-kWtJs7zzSCiQLYJlJ1ahfZEy4yzImNLpH5GIxVHs1dkp"></div><h4 class="font-label-caps text-[11px] font-bold text-primary">BAJAJ</h4><p class="text-secondary text-[12px] truncate">Minimal Tripod Lamp</p><div class="flex items-center gap-2 mt-1"><span class="font-bold text-[13px]">₹2,499</span><span class="text-secondary line-through text-[11px]">₹3,799</span></div></div><div class="group cursor-pointer"><div class="aspect-[3/4] overflow-hidden mb-3 border border-secondary-fixed bg-white"><img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvD3fgf3alPGiTHbn9a_1m7Rs1YeXVXYN3aPeUSHVE09yQCVzy48hFkGTTiaWq6knancJTMZIsBL_VCJm3hUtAjj6T3Vm0W6mdFpqMO79CeJ4Jc8xnF5Ugl4U0YtX1gt1vAtjt9vn7wcU06poHCF7bPSZi0W-C6HHx3hE6RU-ESk31xfElfLXrhtYiT408S_ND5vq0smFjZojwZzLQrt7exyqq4JboMMnHRPJZfW5KU0o-lbzLmlrO"></div><h4 class="font-label-caps text-[11px] font-bold text-primary">WIPRO</h4><p class="text-secondary text-[12px] truncate">Brass Sphere Floor Lamp</p><div class="flex items-center gap-2 mt-1"><span class="font-bold text-[13px]">₹5,750</span><span class="text-secondary line-through text-[11px]">₹7,999</span></div></div><div class="group cursor-pointer"><div class="aspect-[3/4] overflow-hidden mb-3 border border-secondary-fixed bg-white"><img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3NjTSraRmbiZYxAkHPT5f1AdhQDg86D4hT2izgR-sEL4vXsM5ipV-3pMB8rFySzSdWVo7QHefMZ13YEMRuDJWCiXc_cctGC4XyM_2JkfehvH7bDBKd_cZuZgdHnRzBweFVAPgebDQFiq5ZCs7dbDKRoZK3GNPBasG2L7Blgr6pXUWMENttiYSVAQSJV8jCEGv8Pw1PTw_7GpVWdMYeuKfmnHv-Q8eRQot-9mdJspg1Le8rYPUr4nQ"></div><h4 class="font-label-caps text-[11px] font-bold text-primary">SYSKA</h4><p class="text-secondary text-[12px] truncate">Washi Pleat Tripod Lamp</p><div class="flex items-center gap-2 mt-1"><span class="font-bold text-[13px]">₹2,899</span><span class="text-secondary line-through text-[11px]">₹4,299</span></div></div><div class="group cursor-pointer"><div class="aspect-[3/4] overflow-hidden mb-3 border border-secondary-fixed bg-white"><img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmH_-Fiec98vRg0FOVZHrfX1DghYEBQC0PgrXtB4rY8cpaAZOjvG9I4W0kn0g3QudK-iRgKT626JOakq4RGWFGFD0dl547HOe_A7075K-1ax4C6E5FaUrn87lb6Oi_NBcDGe2awUyiG73FIVAzl8Jy7zNdwSc9qOLqqmx4_ouYqm1BUscXmMfb1CtIKLdZgo1zCzR84sF3EoAol865kbn7oW8TOFfWAK1owGJsVItEh32PIOKvcRCh"></div><h4 class="font-label-caps text-[11px] font-bold text-primary">PHILIPS</h4><p class="text-secondary text-[12px] truncate">Industrial Task Floor Lamp</p><div class="flex items-center gap-2 mt-1"><span class="font-bold text-[13px]">₹3,999</span><span class="text-secondary line-through text-[11px]">₹5,499</span></div></div></div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3 sm:gap-6"><div class="group cursor-pointer"><div class="aspect-[3/4] overflow-hidden mb-3 border border-secondary-fixed bg-white"><img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY21JTgzD5EZtWmKWdnOCJSimFLkE7E2OPAFlqOP88aHI_bsUjb6EXKqp5-rOa69QwFSV3mMOC-w1DQF7BuNOR-Aqcx7tkGJjXOefwHD0_qCpInCEO9bZ3IT96z0zS5WQV1HhiKvllMdmsCPliabL6Q21t3rz6WlinhDkIxKU9FWV629ft7iF7wBWVSg085FhPbdbcRqspbBuBI7CWo0Yqp6RXT7KfoBIvU0Z4kDbEHUbDS6jCi5vn"></div><h4 class="font-label-caps text-[11px] font-bold text-primary">PHILIPS</h4><p class="text-secondary text-[12px] truncate">Nordic Oak Floor Lamp</p><div class="flex items-center gap-2 mt-1"><span class="font-bold text-[13px]">₹3,299</span><span class="text-secondary line-through text-[11px]">₹4,999</span></div></div><div class="group cursor-pointer"><div class="aspect-[3/4] overflow-hidden mb-3 border border-secondary-fixed bg-white"><img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtIl5p4bjFgdnbaFkGdWEIcZhxNXu6LeJaVHW6xI7ZaYmyTJs9sSEMeMmYnIRhPcDpArn9-j4hgz7JZsGy6TxoLzqmLDdDbvr3N8GcI-KIQZiIvSlXlyP1GFvwQKRYhPOqslRo3bp1T49NtiQKzFFGMfEjKqZ-SCG87TEfjdYOjgzxmSwCBC6SQnv9I2Yy6aa9E4PAH5cc3iwX-roz2XJwEh9cOzVk-OGwm8GpOzXa0t_G3-Qjo_Ep"></div><h4 class="font-label-caps text-[11px] font-bold text-primary">HAVELLS</h4><p class="text-secondary text-[12px] truncate">Arc Metal Floor Lamp</p><div class="flex items-center gap-2 mt-1"><span class="font-bold text-[13px]">₹4,150</span><span class="text-secondary line-through text-[11px]">₹5,899</span></div></div><div class="group cursor-pointer"><div class="aspect-[3/4] overflow-hidden mb-3 border border-secondary-fixed bg-white"><img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVnAc4Vy8IwMOdigq6plieHjlXYzZbzICscV_DSC6qBBoZRzsY-S4V3f60HyDmvTqIHpp8vXCG4NEuAkgBYlh_xO3bpljvFWfxQKYq6uzHPgTN_HkZa-Lm-pA6Qrrfiq0sal44d8YXJnw7hO5yCfbv3NDz9Eo_GkLofxa3oVwP78tssvEPqtbuhG4PmiXbL5VWAWYmWSD-kWtJs7zzSCiQLYJlJ1ahfZEy4yzImNLpH5GIxVHs1dkp"></div><h4 class="font-label-caps text-[11px] font-bold text-primary">BAJAJ</h4><p class="text-secondary text-[12px] truncate">Minimal Tripod Lamp</p><div class="flex items-center gap-2 mt-1"><span class="font-bold text-[13px]">₹2,499</span><span class="text-secondary line-through text-[11px]">₹3,799</span></div></div><div class="group cursor-pointer"><div class="aspect-[3/4] overflow-hidden mb-3 border border-secondary-fixed bg-white"><img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvD3fgf3alPGiTHbn9a_1m7Rs1YeXVXYN3aPeUSHVE09yQCVzy48hFkGTTiaWq6knancJTMZIsBL_VCJm3hUtAjj6T3Vm0W6mdFpqMO79CeJ4Jc8xnF5Ugl4U0YtX1gt1vAtjt9vn7wcU06poHCF7bPSZi0W-C6HHx3hE6RU-ESk31xfElfLXrhtYiT408S_ND5vq0smFjZojwZzLQrt7exyqq4JboMMnHRPJZfW5KU0o-lbzLmlrO"></div><h4 class="font-label-caps text-[11px] font-bold text-primary">WIPRO</h4><p class="text-secondary text-[12px] truncate">Brass Sphere Floor Lamp</p><div class="flex items-center gap-2 mt-1"><span class="font-bold text-[13px]">₹5,750</span><span class="text-secondary line-through text-[11px]">₹7,999</span></div></div><div class="group cursor-pointer"><div class="aspect-[3/4] overflow-hidden mb-3 border border-secondary-fixed bg-white"><img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3NjTSraRmbiZYxAkHPT5f1AdhQDg86D4hT2izgR-sEL4vXsM5ipV-3pMB8rFySzSdWVo7QHefMZ13YEMRuDJWCiXc_cctGC4XyM_2JkfehvH7bDBKd_cZuZgdHnRzBweFVAPgebDQFiq5ZCs7dbDKRoZK3GNPBasG2L7Blgr6pXUWMENttiYSVAQSJV8jCEGv8Pw1PTw_7GpVWdMYeuKfmnHv-Q8eRQot-9mdJspg1Le8rYPUr4nQ"></div><h4 class="font-label-caps text-[11px] font-bold text-primary">SYSKA</h4><p class="text-secondary text-[12px] truncate">Washi Pleat Tripod Lamp</p><div class="flex items-center gap-2 mt-1"><span class="font-bold text-[13px]">₹2,899</span><span class="text-secondary line-through text-[11px]">₹4,299</span></div></div><div class="group cursor-pointer"><div class="aspect-[3/4] overflow-hidden mb-3 border border-secondary-fixed bg-white"><img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmH_-Fiec98vRg0FOVZHrfX1DghYEBQC0PgrXtB4rY8cpaAZOjvG9I4W0kn0g3QudK-iRgKT626JOakq4RGWFGFD0dl547HOe_A7075K-1ax4C6E5FaUrn87lb6Oi_NBcDGe2awUyiG73FIVAzl8Jy7zNdwSc9qOLqqmx4_ouYqm1BUscXmMfb1CtIKLdZgo1zCzR84sF3EoAol865kbn7oW8TOFfWAK1owGJsVItEh32PIOKvcRCh"></div><h4 class="font-label-caps text-[11px] font-bold text-primary">PHILIPS</h4><p class="text-secondary text-[12px] truncate">Industrial Task Floor Lamp</p><div class="flex items-center gap-2 mt-1"><span class="font-bold text-[13px]">₹3,999</span><span class="text-secondary line-through text-[11px]">₹5,499</span></div></div></div>
 </section>
 <!-- Complete the Look -->
 </main>
 <!-- Footer -->
-<footer class="bg-surface border-t border-secondary-fixed mt-24 pt-24 pb-12 px-margin-desktop">
+<footer class="bg-surface border-t border-secondary-fixed mt-12 md:mt-24 pt-12 md:pt-24 pb-8 md:pb-12 px-margin-mobile md:px-margin-desktop">
 <div class="max-w-[1440px] mx-auto">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-24">
 <!-- Brand Column -->
