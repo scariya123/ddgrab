@@ -1,0 +1,569 @@
+<!DOCTYPE html><html class="light" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>DDGRAB ELITE | Premium Shopping</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#626567",
+                        "surface-variant": "#d3e4fe",
+                        "secondary-container": "#e1e3e5",
+                        "on-tertiary-container": "#818486",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#dce9ff",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#565e74",
+                        "outline-variant": "#c6c6cd",
+                        "on-surface-variant": "#45464d",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#0b1c30",
+                        "surface-dim": "#cbdbf5",
+                        "tertiary-fixed": "#e0e3e5",
+                        "tertiary-fixed-dim": "#c4c7c9",
+                        "error": "#ba1a1a",
+                        "background": "#f8f9ff",
+                        "on-primary-container": "#7c839b",
+                        "inverse-on-surface": "#eaf1ff",
+                        "tertiary": "#000000",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#131b2e",
+                        "on-tertiary-fixed": "#191c1e",
+                        "secondary-fixed": "#e1e3e5",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "tertiary-container": "#191c1e",
+                        "primary-fixed": "#dae2fd",
+                        "primary-container": "#131b2e",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#444749",
+                        "surface-container-highest": "#d3e4fe",
+                        "surface-container-low": "#eff4ff",
+                        "surface": "#f8f9ff",
+                        "secondary-fixed-dim": "#c4c7c9",
+                        "inverse-surface": "#213145",
+                        "on-background": "#0b1c30",
+                        "inverse-primary": "#bec6e0",
+                        "surface-bright": "#f8f9ff",
+                        "outline": "#76777d",
+                        "on-tertiary-fixed-variant": "#444749",
+                        "primary": "#000000",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#e5eeff",
+                        "secondary": "#5c5f61",
+                        "on-secondary-fixed": "#191c1e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "bento-gap": "16px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "unit": "4px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["DM Sans"],
+                        "display-lg": ["Libre Caslon Text"],
+                        "label-md": ["DM Sans"],
+                        "headline-md": ["Libre Caslon Text"],
+                        "headline-lg": ["Libre Caslon Text"],
+                        "body-md": ["DM Sans"],
+                        "headline-lg-mobile": ["Libre Caslon Text"],
+                        "body-lg": ["DM Sans"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .editorial-card {
+            transition: transform 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+        }
+        .editorial-card:hover img {
+            transform: scale(1.05);
+        }
+        .silent-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03), 0 10px 15px -3px rgba(0, 0, 0, 0.01);
+        }
+        .silent-shadow-hover:hover {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+            transform: translateY(-2px);
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased">
+<header class="bg-surface-container-lowest border-b border-outline-variant docked full-width top-0 z-50 sticky"><div class="max-w-screen-2xl mx-auto px-margin-desktop">
+<!-- Top Utility Bar -->
+<div class="flex items-center justify-between py-2 border-b border-outline-variant/10">
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-1.5 bg-primary/5 px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-[14px] text-primary">stars</span>
+<span class="font-label-caps text-[9px] text-primary tracking-widest uppercase">Circle Member</span>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-[11px] uppercase tracking-wider" href="#">Help</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-[11px] uppercase tracking-wider" href="#">Track Order</a>
+</div>
+</div>
+<!-- Main Header Row -->
+<div class="flex items-center justify-between py-4 gap-12">
+<!-- Branding -->
+<div class="flex-shrink-0"><a class="block h-10" href="#"><img alt="DDGRAB" class="h-full w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAisiekzDT_CW_wBM1O-1prlPCwBVfZZY-mzOxVy-KoSQpmli_25Y5oMbG7cPSsgeAVFTdE47qbNGMn6W2Z8v16_Ny2OJvDxb3WNRE_7DYDfY1gvM2LtsnWuURdo7vDfpL4Bz83h-Q600xrX4JIF_kJkwSlfSIjeQYQonWO2kFUyBH_bPqe4xK93WyNIqJHgk1q9J_YG49DO16I7K_fKK4rsWJKEq5QY_iDvpBFggbLNZ_hitViMoyFp_DATEAvQscRHg"></a></div>
+<!-- Search Bar -->
+<div class="flex-1 max-w-xl">
+<div class="relative flex items-center bg-surface-container-low border border-outline-variant/20 rounded-sm px-4 py-2 focus-within:border-primary transition-all">
+<span class="material-symbols-outlined text-lg text-on-surface-variant/60">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-xs w-full pl-3 placeholder:text-on-surface-variant/40" placeholder="Search the collection..." type="text">
+</div>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-8">
+<div class="flex flex-col items-center cursor-pointer group">
+<span class="material-symbols-outlined text-xl text-on-surface-variant group-hover:text-primary transition-colors">person</span>
+<span class="text-[9px] uppercase tracking-tighter mt-1 font-medium">Account</span>
+</div>
+<div class="flex flex-col items-center cursor-pointer group">
+<span class="material-symbols-outlined text-xl text-on-surface-variant group-hover:text-primary transition-colors">favorite</span>
+<span class="text-[9px] uppercase tracking-tighter mt-1 font-medium">Wishlist</span>
+</div>
+<div class="flex flex-col items-center cursor-pointer group relative">
+<div class="relative">
+<span class="material-symbols-outlined text-xl text-primary">shopping_bag</span>
+<span class="absolute -top-1.5 -right-1.5 bg-primary text-white text-[8px] w-3.5 h-3.5 flex items-center justify-center rounded-full font-bold">2</span>
+</div>
+<span class="text-[9px] uppercase tracking-tighter mt-1 font-medium">Cart</span>
+</div>
+</div>
+</div>
+<!-- Navigation Bar -->
+<nav class="flex items-center justify-center gap-10 py-3 border-t border-outline-variant/10">
+<a class="text-primary font-bold border-b-2 border-primary pb-0.5 font-label-md text-xs uppercase tracking-widest" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-xs uppercase tracking-widest" href="#">Electronics</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-xs uppercase tracking-widest" href="#">Home Appliances</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-xs uppercase tracking-widest" href="#">Kitchen</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-xs uppercase tracking-widest" href="#">Furniture</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-xs uppercase tracking-widest" href="#">Beauty</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-xs uppercase tracking-widest" href="#">Fashion</a>
+</nav>
+</div></header>
+<main>
+<!-- New Hero Design -->
+<section class="px-margin-desktop py-6 max-w-screen-2xl mx-auto">
+<div class="relative h-[500px] overflow-hidden group rounded-sm">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-[2000ms] group-hover:scale-105" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuD7j6bgcRp3pm-n1WHOAnAPyxHqKFwfSBt5ciQfwTcGScU06L4yLANdeGNuiaVVopIpHX81hzeUqeh26W9Mz_SEVJcTNdz2MvjqMPrdvsmU4cOZIeQ47_XMDx4Jseh_NGbTjkmtcWZH6ykuKu_iPnp7DewH2XwRYPUjOT2IoVtuPQRqnXsK4ECZ07Vg9zadJcArlo3bVNf5w7fjWPQRO3Zo6bZjzkKOpc8cVAVFpm-_I0lPc_8WUE0q&quot;);"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/20 to-transparent flex flex-col justify-center p-20"><div class="max-w-2xl space-y-6">
+<span class="text-white font-label-caps text-label-caps uppercase tracking-[0.4em] drop-shadow-sm">Curated Excellence</span>
+<h1 class="font-headline-lg text-headline-lg lg:text-display-lg text-white leading-[1.05] font-bold drop-shadow-md">The Essence of <br><span class="italic font-normal">Refinement</span></h1>
+<p class="text-white/90 font-body-lg text-body-lg max-w-md leading-relaxed drop-shadow-sm">A sanctuary of objects defined by silent luxury and enduring quality.</p>
+<div class="flex gap-6 pt-4">
+<button class="bg-white text-primary px-10 py-3 font-label-md text-label-md uppercase tracking-widest hover:bg-primary hover:text-white transition-all">Discover More</button>
+</div>
+</div></div>
+</div>
+</section>
+<!-- Curated Categories Expansion (Increased density & more items) -->
+<section class="px-margin-desktop py-12 max-w-screen-2xl mx-auto">
+<div class="flex justify-between items-baseline mb-8">
+<div class="space-y-1">
+<h2 class="font-headline-lg text-headline-lg text-primary">Trending Collections</h2>
+<p class="text-on-surface-variant font-body-md">Refined selections for the modern connoisseur.</p>
+</div>
+<a class="font-label-caps text-label-caps text-primary border-b border-primary/20 pb-1 hover:border-primary transition-all tracking-widest uppercase" href="#">Browse All</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4 h-[600px]">
+<!-- Main Grid -->
+<div class="md:col-span-4 relative overflow-hidden group cursor-pointer editorial-card">
+<img class="w-full h-full object-cover transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGe7vwKF0UFsuJLmXxoQzzP8y2luA22WR0KvrFzogAF_qxEJ5DwzJ_s1AN8nAj7oLi4UiKV0pgryZcIC_6hJ9koxJ9PbikXTz4Ev2z2ieAsBTB_3aMHOCv1uK9Hqdv3pQncGxP0ypX-SQRmFxmU5dRW_rIcnqwMnsneG296UqCr2VdewjmJk-tgAihR6cEyQUJc-oy-hUbXqXMfCecgV8vauFxhwo9jTS5SEXwyB4P4O_uUL1Mf-1E">
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<h3 class="font-headline-md text-headline-md italic">The Tech Lab</h3>
+</div>
+</div>
+<div class="md:col-span-4 grid grid-rows-2 gap-4">
+<div class="relative overflow-hidden group cursor-pointer editorial-card">
+<img class="w-full h-full object-cover transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvqOqscv_u9vPTwZOTp5irccc0OadfgN59YwEAS-qXNn_8vtqABUBlB-zJKdA2TlziT_tHRj33a4z9UISS6dU6ikflTYesS8UqzANDGBtGBcvkA5e-stztvCFiv8LkCk8DeIteYONG2WX2eLYAJJaFJKf9AoZOtN0twC9CYVjMqkmn65EqZeu-EXhGevosOJjRUg_vQ8tKetSZpNNrdy3U2Ez6sqg_T7Rv9k_UR9cb0X2z6ut-j5Gf">
+<div class="absolute inset-0 bg-black/5 group-hover:bg-black/20 transition-colors"></div>
+<div class="absolute bottom-6 left-6 text-white"><h3 class="font-headline-md text-xl">Atelier Fashion</h3></div>
+</div>
+<div class="relative overflow-hidden group cursor-pointer editorial-card">
+<img class="w-full h-full object-cover transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDONOBIYOyZZ0xyA1muiFR0mebJyqs8jt9qcl8iObXR0rrfDVQh0u1B6vMZWZmTn2JEVF_8YbzXs9hrZzbA7E83oV0Qig3Niwyx-1euNiqma03-pwC_RT0FetpbuPo59tgBS8r8gco1bzCLbLUyhqRkochG32deP5qh0k5l-3tSgGTf6-rc-SRCnTJgjaNI_5m7vGjL4QA3fY3BvvY1ENhyQXT2KIL4cZc8UOLzgsSE9vBWSmYfdBnO">
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+<div class="absolute bottom-6 left-6 text-white"><h3 class="font-headline-md text-xl">High-Fidelity Audio</h3></div>
+</div>
+</div>
+<div class="md:col-span-4 grid grid-rows-3 gap-4">
+<div class="relative overflow-hidden group cursor-pointer editorial-card">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0rEWx5z3KQSI5ZatBfWEHdoNrTZbB_uN3tiiBhcH2-fB8CdJeYGQiJkh8PXgZEI62treZDTEuD5FIKSzOlNLuEPOxxiF8JAp-FaSfOszbrnoXCzSu_ZrGBrurQy2Mb3ctAmc6GCtseaTmjX6voUefD-db_BXy6LU7AR-62IjZg7Cn8xfPJibBu8UrHKmv2xo7D8UOkn2U2eUPHd8hRcH4UcXilWlCcDLxlGL05NSbhuIw8CoZ1mea">
+<div class="absolute bottom-4 left-4 text-white"><h3 class="font-label-md font-bold tracking-widest uppercase text-xs">Wellness &amp; Spa</h3></div>
+</div>
+<div class="relative overflow-hidden group cursor-pointer editorial-card">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaRESF_bAfbLYP6Rg_zYg0kbTYpHySjbH5IJYG9YuJcsTl3W4met_5y2BnJj0iSO6BdHh4bVbRFtGB8pnVOZRdPz1wMDD6FBrHhXZMi4ngcUS1q_M9ADvSFZq6GaAc0e26o1mJeDvegDiQeQNcyC1ec4G-qREZQpxYvKKB6DHHc1SI3_dnE0xCcYZI-k9T3nHEmySq8M_I06bR0be0fxm-n5ETB1AY5K9WmK7ot3vXs0s3_sgVYqra">
+<div class="absolute bottom-4 left-4 text-white"><h3 class="font-label-md font-bold tracking-widest uppercase text-xs">Home Objects</h3></div>
+</div>
+<div class="relative overflow-hidden group cursor-pointer editorial-card bg-surface-container-high flex items-center justify-center p-4">
+<div class="text-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-2">architecture</span>
+<h3 class="font-label-md font-bold tracking-widest uppercase text-xs text-primary">Architectural Decor</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Best Sellers Grid -->
+<section class="px-margin-desktop py-16 max-w-screen-2xl mx-auto bg-surface-container-lowest border-y border-outline-variant full-width">
+<div class="max-w-screen-2xl mx-auto px-margin-desktop">
+<div class="flex justify-between items-baseline mb-10">
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Best Sellers</h2>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary flex items-center gap-2 group transition-colors" href="#">
+                    VIEW FULL CATALOGUE <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Product Card 1 -->
+<div class="bg-white p-0 overflow-hidden silent-shadow silent-shadow-hover transition-all duration-500 group flex flex-col h-full border border-transparent hover:border-outline-variant">
+<div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-primary text-white font-label-caps text-[9px] px-3 py-1 uppercase tracking-widest">Elite Selection</span>
+</div>
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlnwsv3agmIuzZTkjoDGtwfqh6y_S4-D-5ETPWAJoA-Oa5ehFgwwd5KcXlb-Msuw3PnWPHSvj_4NeRQil6jkYsQisOlK0ZxLrlGE_Sbnx_zu3xtOPzA7d4qtplPHvsrQMpo37HcDyQb_iKbvnGVL6QoOLonzuDKwoqkjPGL5dWAfJxuzxF3Ls8yGRG-biw5lJeIEiqyVBy9gbEiiBt4xY-dRo7friZ-WbL_2IMyNeLLhOBToEc4CWe">
+</div>
+<div class="p-6 flex flex-col flex-1 space-y-3">
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant font-label-caps text-[10px] tracking-widest uppercase">Apple</span>
+</div>
+<h3 class="font-headline-md text-xl leading-tight text-primary">iPhone 15 Pro, 128GB Indigo</h3>
+<div class="pt-1 flex items-baseline gap-3">
+<span class="font-body-lg text-body-lg text-primary">₹69,900</span>
+<span class="text-on-surface-variant/40 line-through text-label-md">₹89,900</span>
+</div>
+<button class="w-full mt-auto py-3 text-primary font-label-caps text-label-caps border border-primary/10 group-hover:border-primary hover:bg-primary hover:text-white transition-all uppercase tracking-widest">Add to Cart</button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-white p-0 overflow-hidden silent-shadow silent-shadow-hover transition-all duration-500 group flex flex-col h-full border border-transparent hover:border-outline-variant">
+<div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-on-surface-variant text-white font-label-caps text-[9px] px-3 py-1 uppercase tracking-widest">Limited Edition</span>
+</div>
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh_WzgomCNC_4d0BCTibp9bhiLXxw8V9cu8MCeMZZdq4V8S3qDuB2FM-43HQJezhiZcv0ezoktqQFfd_zJFf60SLy4E0Xdg7CkZS7s3Q9TqaHYmGzBcjth49l-TwegKUEqaTaiPRju04KazIv4aztX0O-v84WkkuAW4WN-N8PruYhdTi0xAvKPY5trtghG5Zb_OdMWViFtmL2TBAdm8RcVaDg64ipsCfbBCXQR8GvDcUsdLXKHbSOe">
+</div>
+<div class="p-6 flex flex-col flex-1 space-y-3">
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant font-label-caps text-[10px] tracking-widest uppercase">Samsung</span>
+</div>
+<h3 class="font-headline-md text-xl leading-tight text-primary">55" Crystal 4K Master Display</h3>
+<div class="pt-1 flex items-baseline gap-3">
+<span class="font-body-lg text-body-lg text-primary">₹41,990</span>
+</div>
+<button class="w-full mt-auto py-3 text-primary font-label-caps text-label-caps border border-primary/10 group-hover:border-primary hover:bg-primary hover:text-white transition-all uppercase tracking-widest">Add to Cart</button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-white p-0 overflow-hidden silent-shadow silent-shadow-hover transition-all duration-500 group flex flex-col h-full border border-transparent hover:border-outline-variant">
+<div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACDC95dNFg7ivST70-Kp6X7B_EJ6P9DksuLKJCgfLdMfu7TWM7RZdd51rSNbVirV99jb9sH7D7knUzo7JbFHNfCa3pwMMHCQiMOJ7jPoQBo5gfPxK3eIbj3kHJQmSzS_-0q9zosovKvye_T9TE2_QyQUoLM-xURDK-au6WkoFXQzRxnHSnz5Ap7GbYZkEqh5_LmAe355WCBga_Y_cgjGSNRFgBHLLDXQ-RDFS5WFJVegnY4m1QeGjr">
+</div>
+<div class="p-6 flex flex-col flex-1 space-y-3">
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant font-label-caps text-[10px] tracking-widest uppercase">HP Elite</span>
+</div>
+<h3 class="font-headline-md text-xl leading-tight text-primary">Pavilion 15 Series, Silver Frost</h3>
+<div class="pt-1 flex items-baseline gap-3">
+<span class="font-body-lg text-body-lg text-primary">₹56,990</span>
+</div>
+<button class="w-full mt-auto py-3 text-primary font-label-caps text-label-caps border border-primary/10 group-hover:border-primary hover:bg-primary hover:text-white transition-all uppercase tracking-widest">Add to Cart</button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-white p-0 overflow-hidden silent-shadow silent-shadow-hover transition-all duration-500 group flex flex-col h-full border border-transparent hover:border-outline-variant">
+<div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-primary text-white font-label-caps text-[9px] px-3 py-1 uppercase tracking-widest">Elite Selection</span>
+</div>
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1fELBKR00HbOgvsL37re7iZzMAkAhqZmRa3MiXP9qaq-HJjuu6E2u1kLUdiaXpnOCiuVoOleBYuFH_9O37LXkoVvsY_S04ySyqqgJdLanoaN35RLRsrFb-l1r1DbdlC81WgKD5YKI7yZ53_mk8L4RoxBPeEQelTWrp0P8YnQoNEv6ET9lioiFzB7kwqCJL9m_S_kSVSSKWlVdX6hHg2lUgQv-t7Hts8HJVHjJZ8qWci_eFG0Q08OZ">
+</div>
+<div class="p-6 flex flex-col flex-1 space-y-3">
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant font-label-caps text-[10px] tracking-widest uppercase">LG Signature</span>
+</div>
+<h3 class="font-headline-md text-xl leading-tight text-primary">240L Frost-Free, Charcoal Metal</h3>
+<div class="pt-1 flex items-baseline gap-3">
+<span class="font-body-lg text-body-lg text-primary">₹21,990</span>
+</div>
+<button class="w-full mt-auto py-3 text-primary font-label-caps text-label-caps border border-primary/10 group-hover:border-primary hover:bg-primary hover:text-white transition-all uppercase tracking-widest">Add to Cart</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Flash Deals -->
+<section class="px-margin-desktop py-16 max-w-screen-2xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-10 gap-8">
+<div class="space-y-1">
+<span class="text-primary font-label-caps text-label-caps uppercase tracking-[0.3em] text-[10px]">Limited Time</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Flash Deals</h2>
+</div>
+<div class="flex gap-6 items-center bg-surface-container-low px-6 py-3 rounded-sm">
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase tracking-widest">Ends In</span>
+<div class="flex gap-3">
+<div class="text-center"><span class="block font-headline-md text-lg text-primary">04</span><span class="text-[8px] uppercase">Hrs</span></div>
+<div class="text-center"><span class="block font-headline-md text-lg text-primary">22</span><span class="text-[8px] uppercase">Min</span></div>
+<div class="text-center"><span class="block font-headline-md text-lg text-primary">15</span><span class="text-[8px] uppercase">Sec</span></div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group cursor-pointer">
+<div class="relative aspect-square bg-surface-container-low overflow-hidden mb-4">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGe7vwKF0UFsuJLmXxoQzzP8y2luA22WR0KvrFzogAF_qxEJ5DwzJ_s1AN8nAj7oLi4UiKV0pgryZcIC_6hJ9koxJ9PbikXTz4Ev2z2ieAsBTB_3aMHOCv1uK9Hqdv3pQncGxP0ypX-SQRmFxmU5dRW_rIcnqwMnsneG296UqCr2VdewjmJk-tgAihR6cEyQUJc-oy-hUbXqXMfCecgV8vauFxhwo9jTS5SEXwyB4P4O_uUL1Mf-1E">
+<div class="absolute top-4 left-4 bg-primary text-white px-3 py-1 font-label-caps text-[10px]">-40%</div>
+</div>
+<h3 class="font-headline-md text-lg mb-1">Studio Pro Headphones</h3>
+<p class="text-primary font-bold">₹24,900 <span class="text-on-surface-variant/40 line-through font-normal ml-2">₹41,500</span></p>
+</div>
+<div class="group cursor-pointer">
+<div class="relative aspect-square bg-surface-container-low overflow-hidden mb-4">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfh34KQujaPTZGV-bGMdoW6G6sNTzKDCicOSXzE4hkEGMK1xkat9iyE0hF0bijusZ4FhEMruVeXGD5QuiWppPXJ_-NP8AokJ7o8zDD_5671RKPZCyUtqN2IjQrJgS1awPCjoqf37cVkQfTTycpgDbM_5-kJXv2X5kKyPF8lYW4lhnOW90FwVYYF5sTElwBayCPjdlQpTicpIDtpNhgOpV8czO3iTVFFtrLYd-oLHfdN-azJ5XX7rYO">
+<div class="absolute top-4 left-4 bg-primary text-white px-3 py-1 font-label-caps text-[10px]">-25%</div>
+</div>
+<h3 class="font-headline-md text-lg mb-1">Titanium Series 9</h3>
+<p class="text-primary font-bold">₹59,900 <span class="text-on-surface-variant/40 line-through font-normal ml-2">₹79,900</span></p>
+</div>
+<div class="group cursor-pointer">
+<div class="relative aspect-square bg-surface-container-low overflow-hidden mb-4">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDONOBIYOyZZ0xyA1muiFR0mebJyqs8jt9qcl8iObXR0rrfDVQh0u1B6vMZWZmTn2JEVF_8YbzXs9hrZzbA7E83oV0Qig3Niwyx-1euNiqma03-pwC_RT0FetpbuPo59tgBS8r8gco1bzCLbLUyhqRkochG32deP5qh0k5l-3tSgGTf6-rc-SRCnTJgjaNI_5m7vGjL4QA3fY3BvvY1ENhyQXT2KIL4cZc8UOLzgsSE9vBWSmYfdBnO">
+<div class="absolute top-4 left-4 bg-primary text-white px-3 py-1 font-label-caps text-[10px]">-50%</div>
+</div>
+<h3 class="font-headline-md text-lg mb-1">Acoustic One Soundbar</h3>
+<p class="text-primary font-bold">₹12,450 <span class="text-on-surface-variant/40 line-through font-normal ml-2">₹24,900</span></p>
+</div>
+</div>
+</section>
+<!-- Offers Zone -->
+<section class="px-margin-desktop py-16 max-w-screen-2xl mx-auto bg-surface-container-low full-width"><div class="max-w-screen-2xl mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="relative h-40 bg-white flex items-center p-8 group cursor-pointer overflow-hidden border border-outline-variant">
+<div class="relative z-10">
+<span class="font-label-caps text-[10px] text-primary tracking-widest uppercase">Seasonal Archive</span>
+<h3 class="font-headline-md text-2xl mt-1">Up to 60% Off</h3>
+</div>
+<div class="absolute right-8 top-1/2 -translate-y-1/2">
+<span class="material-symbols-outlined text-primary/20 text-5xl group-hover:text-primary/40 transition-colors">arrow_forward</span>
+</div>
+</div>
+<div class="relative h-40 bg-primary text-white flex items-center p-8 group cursor-pointer overflow-hidden">
+<div class="relative z-10">
+<span class="font-label-caps text-[10px] text-white/60 tracking-widest uppercase">New Arrivals</span>
+<h3 class="font-headline-md text-2xl mt-1">Flat 50% Off</h3>
+</div>
+<div class="absolute right-8 top-1/2 -translate-y-1/2">
+<span class="material-symbols-outlined text-white/20 text-5xl group-hover:text-white/40 transition-colors">arrow_forward</span>
+</div>
+</div>
+</div>
+</div></section>
+<!-- Smart Purchase Plan -->
+<section class="px-margin-desktop py-16 max-w-screen-2xl mx-auto">
+<div class="border border-outline-variant p-10 flex flex-col md:flex-row items-center gap-12">
+<div class="flex-1 space-y-4">
+<span class="text-primary font-label-caps text-label-caps uppercase tracking-[0.3em] text-[10px]">Loyalty Redefined</span>
+<h2 class="font-headline-lg text-3xl">Smart Purchase Plan</h2>
+<p class="text-on-surface-variant font-body-md leading-relaxed">Experience a new standard of shopping. Tiered rewards and early access for the elite.</p>
+<button class="bg-primary text-white px-10 py-3 font-label-caps text-[10px] uppercase tracking-widest hover:bg-opacity-90 transition-all">Learn More</button>
+</div>
+<div class="flex-1 grid grid-cols-2 gap-4">
+<div class="p-6 bg-surface-container-low space-y-2">
+<span class="material-symbols-outlined text-primary">payments</span>
+<h4 class="font-bold uppercase text-[10px] tracking-widest">Cashback</h4>
+<p class="text-[11px] text-on-surface-variant">Earn 5% back on every purchase.</p>
+</div>
+<div class="p-6 bg-surface-container-low space-y-2">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<h4 class="font-bold uppercase text-[10px] tracking-widest">Early Access</h4>
+<p class="text-[11px] text-on-surface-variant">24-hour head start on sales.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Trending & Recommended -->
+<section class="px-margin-desktop py-16 max-w-screen-2xl mx-auto grid lg:grid-cols-2 gap-16">
+<div>
+<div class="flex justify-between items-baseline mb-8 border-b border-outline-variant pb-4">
+<h2 class="font-headline-md text-headline-md text-primary">Now Trending</h2>
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary transition-colors tracking-widest" href="#">ALL TRENDS</a>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-6 group cursor-pointer bg-white p-3 hover:shadow-md transition-all rounded-sm">
+<div class="w-24 h-24 bg-surface-container-low overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfh34KQujaPTZGV-bGMdoW6G6sNTzKDCicOSXzE4hkEGMK1xkat9iyE0hF0bijusZ4FhEMruVeXGD5QuiWppPXJ_-NP8AokJ7o8zDD_5671RKPZCyUtqN2IjQrJgS1awPCjoqf37cVkQfTTycpgDbM_5-kJXv2X5kKyPF8lYW4lhnOW90FwVYYF5sTElwBayCPjdlQpTicpIDtpNhgOpV8czO3iTVFFtrLYd-oLHfdN-azJ5XX7rYO">
+</div>
+<div class="flex-1 space-y-1">
+<span class="text-on-surface-variant/40 font-label-caps text-[9px] tracking-widest uppercase">Electronics</span>
+<h4 class="font-headline-md text-lg">Wave Call 2 Digital Watch</h4>
+<div class="flex items-center justify-between">
+<span class="font-bold text-primary">₹1,499</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-6 group cursor-pointer bg-white p-3 hover:shadow-md transition-all rounded-sm">
+<div class="w-24 h-24 bg-surface-container-low overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDONOBIYOyZZ0xyA1muiFR0mebJyqs8jt9qcl8iObXR0rrfDVQh0u1B6vMZWZmTn2JEVF_8YbzXs9hrZzbA7E83oV0Qig3Niwyx-1euNiqma03-pwC_RT0FetpbuPo59tgBS8r8gco1bzCLbLUyhqRkochG32deP5qh0k5l-3tSgGTf6-rc-SRCnTJgjaNI_5m7vGjL4QA3fY3BvvY1ENhyQXT2KIL4cZc8UOLzgsSE9vBWSmYfdBnO">
+</div>
+<div class="flex-1 space-y-1">
+<span class="text-on-surface-variant/40 font-label-caps text-[9px] tracking-widest uppercase">Audio</span>
+<h4 class="font-headline-md text-lg">T300 Active Noise Cancel Earbuds</h4>
+<div class="flex items-center justify-between">
+<span class="font-bold text-primary">₹1,299</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-baseline mb-8 border-b border-outline-variant pb-4">
+<h2 class="font-headline-md text-headline-md text-primary">Recommended</h2>
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary transition-colors tracking-widest" href="#">FOR YOU</a>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-6 group cursor-pointer bg-white p-3 hover:shadow-md transition-all rounded-sm">
+<div class="w-24 h-24 bg-surface-container-low overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzkQaV6plVG_niUf-IqnE8K64CZ1wjULVkyF0uh4rqRzAmHcTT_0QjHXlvUL0eEeK6yuOgxcyUCQB6vVM9v-__sT1N-IGTFF0o1tqZkg_7PPjNX3611tFMYFcqmwIJVHvTKWilIReFloTt6N9IWryOGyGpFj3jvsmGDqLLZtTrGSUJRIgAesXUeGKQ1u4w2PKbppBzW473Cy39gZG4iluxizL96rm85h65Xv-dQXyFK3ERO0915qNp">
+</div>
+<div class="flex-1 space-y-1">
+<span class="text-on-surface-variant/40 font-label-caps text-[9px] tracking-widest uppercase">Sony Audio</span>
+<h4 class="font-headline-md text-lg">WH-CH520 Wireless Hi-Res</h4>
+<div class="flex items-center justify-between">
+<span class="font-bold text-primary">₹2,499</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-6 group cursor-pointer bg-white p-3 hover:shadow-md transition-all rounded-sm">
+<div class="w-24 h-24 bg-surface-container-low overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBONKi-2d_6j7EjQq_Unr8jntaupzxYuq9t-gCBkCm_n0bks3QWPse90WB8Kt0VAtQP6N3GC1wJJAL4Wq2Nb_hKqWXuNR7Nixzdc4KYMPVMQhvrIBZz05uQL5F7TWd8SpmPmqetRIHab8_PF_-S0YaTwvfq4QI5CH5lpzM940TpqOqIuyJoj1e8p9qAlZGc5KHOInZ0Man_O3fvsaINcPso-Xspur4tJeeaaEPwzhQ4SVcZH1CKy4O8">
+</div>
+<div class="flex-1 space-y-1">
+<span class="text-on-surface-variant/40 font-label-caps text-[9px] tracking-widest uppercase">Atelier Home</span>
+<h4 class="font-headline-md text-lg">Light Oak Study Desk</h4>
+<div class="flex items-center justify-between">
+<span class="font-bold text-primary">₹4,299</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Bar -->
+<section class="border-y border-outline-variant bg-surface-container-lowest py-12">
+<div class="max-w-screen-2xl mx-auto px-margin-desktop grid grid-cols-2 md:grid-cols-5 gap-8">
+<div class="flex flex-col items-center text-center gap-3">
+<span class="material-symbols-outlined text-primary text-[24px] font-light">verified</span>
+<p class="font-label-md text-[10px] text-primary font-bold tracking-widest uppercase">100% Original</p>
+</div>
+<div class="flex flex-col items-center text-center gap-3">
+<span class="material-symbols-outlined text-primary text-[24px] font-light">sync</span>
+<p class="font-label-md text-[10px] text-primary font-bold tracking-widest uppercase">Easy Returns</p>
+</div>
+<div class="flex flex-col items-center text-center gap-3">
+<span class="material-symbols-outlined text-primary text-[24px] font-light">local_shipping</span>
+<p class="font-label-md text-[10px] text-primary font-bold tracking-widest uppercase">Fast Delivery</p>
+</div>
+<div class="flex flex-col items-center text-center gap-3">
+<span class="material-symbols-outlined text-primary text-[24px] font-light">lock</span>
+<p class="font-label-md text-[10px] text-primary font-bold tracking-widest uppercase">Secure Payments</p>
+</div>
+<div class="flex flex-col items-center text-center gap-3 col-span-2 md:col-span-1">
+<span class="material-symbols-outlined text-primary text-[24px] font-light">support_agent</span>
+<p class="font-label-md text-[10px] text-primary font-bold tracking-widest uppercase">Elite Support</p>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-surface-container-lowest text-on-surface border-t border-outline-variant full-width">
+<div class="w-full py-12 px-margin-desktop flex flex-col max-w-screen-2xl mx-auto space-y-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="space-y-6">
+<a class="block h-10 mb-6" href="#"><img alt="DDGRAB" class="h-full w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsHgFasaM_lU-jaVXMgljr2heGxqVVYTgKMIo03L5HSdBKtwzfOaQeo2mWPMbBx28iyDff2UWf_ECedESgrSuELQ5wm4o-85FuZmdgqQVQAqh38V17_emJc4ukoWPwIIuqwS8XQcuZ8_BrwgBag8CRDgsiut_Vns2WHjLJ_QIPBVgJKkz6tjJb7Rs_VmcQTDZJHCJxU37pdB-6wjJIOOF0lPRGCjId1wP1S60mSdGc1F7p0cRJf4d4aPPG0FCxbijz5g"></a>
+<p class="font-body-md text-sm text-on-surface-variant leading-relaxed">Curating excellence for the modern lifestyle. A world of refined objects.</p>
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-primary transition-all" href="#"><span class="material-symbols-outlined text-xl">public</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-all" href="#"><span class="material-symbols-outlined text-xl">alternate_email</span></a>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-caps text-[10px] text-primary uppercase font-bold tracking-[0.2em]">THE MAISON</h4>
+<ul class="space-y-3">
+<li class=""><a class="font-label-md text-xs text-on-surface-variant hover:text-primary transition-all" href="#">About Us</a></li>
+<li class=""><a class="font-label-md text-xs text-on-surface-variant hover:text-primary transition-all" href="#">Shipping &amp; Returns</a></li>
+<li class=""><a class="font-label-md text-xs text-on-surface-variant hover:text-primary transition-all" href="#">Privacy &amp; Legal</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-caps text-[10px] text-primary uppercase font-bold tracking-[0.2em]">CLIENT SERVICES</h4>
+<div class="space-y-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-lg">pin_drop</span>
+<span class="font-label-md text-xs text-on-surface-variant">Elite Towers, Bangalore, India</span>
+</div>
+<div class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-lg">call</span><span class="font-label-md text-xs text-on-surface-variant">1-800-123-4567</span></div>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-caps text-[10px] text-primary uppercase font-bold tracking-[0.2em]">EDITORIAL</h4>
+<div class="flex border-b border-primary/20 focus-within:border-primary transition-colors pb-2">
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-xs p-0 placeholder:text-on-surface-variant/40" placeholder="Email address" type="email">
+<button class="text-primary font-label-caps text-[9px] uppercase tracking-widest pl-2">Join</button>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant flex flex-col md:flex-row items-center justify-between gap-6">
+<p class="font-label-caps text-[9px] text-on-surface-variant/60 tracking-widest uppercase">© 2026 DDGRAB. AN ARCHIVE OF EXCELLENCE.</p>
+<div class="flex gap-8 grayscale opacity-30">
+<img class="h-3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCG7hAQAV-baJQyfuGMly0dYz4wd4Wtbzeshaha_noZj7aRINvIGBCnJqNNTS_Y0TBf3OG8X6IE9-pDsIJQYspOxl1NRX3cE93zcLj7MSCjJG32n3jzU0jXfKA8y2hL1L_pUdLSE5Ueg5KU1OJGBN64MrZyEE5as49KvuF4HnYbVVvklvpzVT9B3mh5YnjmqkenGB1mEsEtNHnLSY_Kyngvp_ANKnUHsA7-uKFfLn1_Wbysp7aNTxq-">
+</div>
+</div>
+</div>
+</footer>
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+</script>
+
+
+</body></html>
