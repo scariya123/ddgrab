@@ -1,0 +1,226 @@
+<!DOCTYPE html><html class="light" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>DDGrab Elite | The Collection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@100..900&amp;family=Libre+Caslon+Text:wght@100..900&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Custom Scrollbar for Quiet Luxury */
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f8f9ff;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d8dadc;
+            border-radius: 2px;
+        }
+
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 16px;
+        }
+
+        .product-card-hover {
+            transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .product-card-hover:hover {
+            transform: translateY(-4px);
+        }
+
+        .silent-sidebar {
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+        .silent-sidebar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "error": "#ba1a1a",
+                      "on-secondary-fixed": "#191c1e",
+                      "surface-container": "#e5eeff",
+                      "surface-container-highest": "#d3e4fe",
+                      "on-primary-fixed": "#131b2e",
+                      "surface": "#f8f9ff",
+                      "secondary-fixed": "#e1e3e5",
+                      "on-error-container": "#93000a",
+                      "surface-bright": "#f8f9ff",
+                      "on-tertiary-fixed-variant": "#444749",
+                      "on-primary-fixed-variant": "#3f465c",
+                      "on-tertiary-fixed": "#191c1e",
+                      "on-primary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "tertiary-container": "#191c1e",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed-variant": "#444749",
+                      "tertiary-fixed-dim": "#c4c7c9",
+                      "outline": "#76777d",
+                      "inverse-surface": "#213145",
+                      "surface-container-low": "#eff4ff",
+                      "surface-tint": "#565e74",
+                      "on-secondary": "#ffffff",
+                      "secondary-fixed-dim": "#c4c7c9",
+                      "on-surface": "#0b1c30",
+                      "primary-container": "#131b2e",
+                      "on-background": "#0b1c30",
+                      "surface-variant": "#d3e4fe",
+                      "surface-dim": "#cbdbf5",
+                      "primary-fixed": "#dae2fd",
+                      "error-container": "#ffdad6",
+                      "secondary": "#5c5f61",
+                      "on-tertiary-container": "#818486",
+                      "tertiary": "#000000",
+                      "inverse-on-surface": "#eaf1ff",
+                      "primary": "#000000",
+                      "on-primary-container": "#7c839b",
+                      "background": "#f8f9ff",
+                      "inverse-primary": "#bec6e0",
+                      "surface-container-high": "#dce9ff",
+                      "on-surface-variant": "#45464d",
+                      "tertiary-fixed": "#e0e3e5",
+                      "on-secondary-container": "#626567",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-container": "#e1e3e5",
+                      "outline-variant": "#c6c6cd",
+                      "primary-fixed-dim": "#bec6e0"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "unit": "4px",
+                      "margin-desktop": "64px",
+                      "gutter": "24px",
+                      "bento-gap": "16px",
+                      "margin-mobile": "20px"
+              },
+              "fontFamily": {
+                      "body-lg": ["DM Sans"],
+                      "headline-lg-mobile": ["Libre Caslon Text"],
+                      "display-lg": ["Libre Caslon Text"],
+                      "body-md": ["DM Sans"],
+                      "label-md": ["DM Sans"],
+                      "label-caps": ["DM Sans"],
+                      "headline-md": ["Libre Caslon Text"],
+                      "headline-lg": ["Libre Caslon Text"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                      "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                      "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                      "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                      "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary-container selection:text-white">
+<!-- TopNavBar -->
+<header class="bg-surface border-b border-secondary-fixed sticky top-0 z-50"><div class="max-w-[1440px] mx-auto px-margin-desktop"><!-- Row 1 --><div class="flex items-center justify-between py-4 gap-8"><div class="h-10 w-auto flex-shrink-0"><a href="index.html" class="block h-full"><img alt="DDGrab Elite Logo" class="h-full w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIDNbFHOeEh7JmU8Umalb5OkE80SlhI9WqGIVkt1KJgQaKYnwygcRZlCDeMnwQF7sMn06VtMQ9otUKnBJPgr8uFb8uesspjSvcf8RfCVtZvlvbKRYqxnVAABp3Pl_-VVneZJJwmpKqEPwkJLz89IZGBKrlaoDhkQaxA9kKs36yLhXu-emZy4z1MEKWQsHybfTMEBm5I-nWdD1Zi2nA-91zfvb-GcpKYjAOsTB_KtwjZc37Tx8v6uapon4C8s3qvyxbcg"></a></div><div class="flex items-center gap-2 cursor-pointer group ml-4"><span class="material-symbols-outlined text-secondary group-hover:text-primary transition-colors">location_on</span><div class="flex flex-col leading-tight"><span class="text-[10px] text-outline font-label-caps">Deliver to</span><span class="text-label-md font-bold text-primary">Mumbai 400001</span></div></div><div class="flex-1 relative flex items-center h-12 bg-surface-container-low border border-outline-variant rounded-full px-2 transition-all focus-within:bg-white focus-within:ring-1 focus-within:ring-primary focus-within:shadow-md"><div class="flex items-center gap-1 px-4 border-r border-outline-variant/30 cursor-pointer hover:text-primary transition-colors"><span class="text-label-md whitespace-nowrap">All Categories</span><span class="material-symbols-outlined text-[18px]">expand_more</span></div><input class="flex-1 bg-transparent border-none px-4 py-2 text-label-md focus:ring-0 placeholder:text-outline" placeholder="Search products, brands and categories" type="text"><button class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary hover:opacity-90 transition-opacity"><span class="material-symbols-outlined text-[20px]">search</span></button></div><div class="flex items-center gap-6 flex-shrink-0"><button class="cursor-pointer hover:opacity-70 transition-opacity flex items-center gap-1"><span class="material-symbols-outlined">person</span><span class="hidden lg:block text-label-md">Account</span></button><button class="cursor-pointer hover:opacity-70 transition-opacity flex items-center gap-1"><span class="material-symbols-outlined">favorite</span><span class="hidden lg:block text-label-md">Wishlist</span></button><button class="cursor-pointer hover:opacity-70 transition-opacity flex items-center gap-1"><span class="material-symbols-outlined">shopping_bag</span><span class="hidden lg:block text-label-md">Cart</span></button><button class="lg:hidden cursor-pointer hover:opacity-70 transition-opacity"><span class="material-symbols-outlined">menu</span></button></div></div><!-- Row 2 --><nav class="hidden lg:flex items-center gap-6 py-3 border-t border-secondary-fixed overflow-x-auto no-scrollbar"><a class="font-body-md text-label-md whitespace-nowrap text-primary border-b border-primary" href="product-listing.html">Electronics</a><a class="font-body-md text-label-md whitespace-nowrap text-on-surface-variant hover:text-primary transition-colors" href="product-listing.html">Home Appliances</a><a class="font-body-md text-label-md whitespace-nowrap text-on-surface-variant hover:text-primary transition-colors" href="product-listing.html">Kitchen Appliances</a><a class="font-body-md text-label-md whitespace-nowrap text-on-surface-variant hover:text-primary transition-colors" href="product-listing.html">Furniture</a><a class="font-body-md text-label-md whitespace-nowrap text-on-surface-variant hover:text-primary transition-colors" href="product-listing.html">Beauty</a><a class="font-body-md text-label-md whitespace-nowrap text-on-surface-variant hover:text-primary transition-colors" href="product-listing.html">Fashion</a><a class="font-body-md text-label-md whitespace-nowrap text-on-surface-variant hover:text-primary transition-colors" href="product-listing.html">Kids</a><a class="font-body-md text-label-md whitespace-nowrap text-on-surface-variant hover:text-primary transition-colors" href="product-listing.html">Offers Zone</a></nav></div></header>
+<main class="max-w-[1440px] mx-auto px-margin-desktop py-12">
+<!-- Editorial Header -->
+<div class="mb-8"><nav class="flex items-center gap-2 text-label-caps text-outline mb-4"><a href="index.html" class="hover:text-primary">Home</a><span class="material-symbols-outlined text-[14px]">chevron_right</span><span class="text-secondary">Electronics</span></nav><div class="flex flex-col md:flex-row md:items-end justify-between gap-4"><div class="space-y-1"><h1 class="font-headline-md text-headline-md text-primary">Electronics</h1><p class="text-label-md text-outline">Showing 1 – 8 of 128 products</p></div><div class="relative flex items-center gap-2 border border-outline-variant px-4 py-2 cursor-pointer hover:border-primary transition-colors"><span class="text-label-md text-secondary">Sort by:</span><span class="text-label-md font-medium text-primary">Relevance</span><span class="material-symbols-outlined text-[18px]">expand_more</span></div></div></div>
+<div class="flex flex-wrap items-center gap-3 mb-8"><div class="flex items-center gap-2 bg-secondary-container px-3 py-1.5 rounded-full"><span class="text-label-md text-on-secondary-container">Electronics</span><button class="material-symbols-outlined text-[16px] hover:text-error">close</button></div><div class="flex items-center gap-2 bg-secondary-container px-3 py-1.5 rounded-full"><span class="text-label-md text-on-secondary-container">Under ₹50,000</span><button class="material-symbols-outlined text-[16px] hover:text-error">close</button></div><button class="text-label-md text-primary font-medium hover:underline ml-2">Clear all</button></div><div class="flex gap-gutter">
+<!-- Silent Sidebar Filter -->
+<aside class="hidden lg:block w-64 flex-shrink-0 silent-sidebar sticky top-32 h-[calc(100vh-160px)] overflow-y-auto"><div class="space-y-10"><div><h4 class="font-label-caps text-label-caps text-primary mb-6 tracking-widest">CATEGORY</h4><ul class="space-y-3 font-body-md text-on-surface-variant"><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Televisions <span class="text-[10px] text-outline">128</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Refrigerators <span class="text-[10px] text-outline">86</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Washing Machines <span class="text-[10px] text-outline">74</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Air Conditioners <span class="text-[10px] text-outline">62</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Laptops <span class="text-[10px] text-outline">95</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Mobiles &amp; Tablets <span class="text-[10px] text-outline">140</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Kitchen Appliances <span class="text-[10px] text-outline">112</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Audio &amp; Headphones <span class="text-[10px] text-outline">88</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Furniture <span class="text-[10px] text-outline">54</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Beauty &amp; Grooming <span class="text-[10px] text-outline">67</span></a></li></ul></div><div><h4 class="font-label-caps text-label-caps text-primary mb-6 tracking-widest">COLOR</h4><div class="flex flex-wrap gap-3"><button class="w-6 h-6 rounded-full bg-black border border-outline-variant" title="Black"></button><button class="w-6 h-6 rounded-full bg-white border border-outline-variant" title="White"></button><button class="w-6 h-6 rounded-full bg-[#e1e3e5] border border-outline-variant" title="Silver"></button><button class="w-6 h-6 rounded-full bg-[#5c5f61] border border-outline-variant" title="Grey"></button><button class="w-6 h-6 rounded-full bg-[#707070] border border-outline-variant" title="Space Grey"></button><button class="w-6 h-6 rounded-full bg-[#c0c0c0] border border-outline-variant" title="Stainless Steel"></button><button class="w-6 h-6 rounded-full bg-[#0000ff] border border-outline-variant" title="Blue"></button><button class="w-6 h-6 rounded-full bg-[#f5f5dc] border border-outline-variant" title="Beige"></button><button class="w-6 h-6 rounded-full bg-[#a0522d] border border-outline-variant" title="Wood Finish"></button><button class="w-6 h-6 rounded-full bg-[#b76e79] border border-outline-variant" title="Rose Gold"></button></div></div><div><h4 class="font-label-caps text-label-caps text-primary mb-6 tracking-widest">PRICE RANGE</h4><div class="space-y-4"><input class="w-full accent-primary h-1 bg-secondary-fixed rounded-full appearance-none" type="range"><div class="flex justify-between text-label-md text-secondary"><span class="">₹499</span><span class="">₹2,50,000+</span></div></div></div><div><h4 class="font-label-caps text-label-caps text-primary mb-6 tracking-widest">BRAND</h4><ul class="space-y-3 font-body-md text-on-surface-variant"><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Samsung</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> LG</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Sony</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Whirlpool</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Godrej</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Haier</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Bosch</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> IFB</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Voltas</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Philips</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Prestige</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Bajaj</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> HP</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Dell</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Lenovo</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> boAt</label></li></ul></div><div><h4 class="font-label-caps text-label-caps text-primary mb-6 tracking-widest">DISCOUNT</h4><ul class="space-y-3 font-body-md text-on-surface-variant"><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> 10% and above</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> 25% and above</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> 40% and above</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> 50% and above</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> 60% and above</label></li></ul></div></div></aside>
+<!-- High-Density Grid -->
+<div class="flex-grow">
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-4 gap-gutter"><a href="product-detail.html" class="bg-surface-container-lowest border border-secondary-fixed p-4 product-card-hover group relative flex flex-col no-underline text-inherit"><div class="absolute top-3 right-3 z-10"><span class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></span></div><div class="aspect-[3/4] bg-surface-container mb-4 overflow-hidden relative"><img alt="Samsung TV" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJnT3fPhQzN3KDZNuLYde__YRNViTEG72q2ideLGRz6mY1-kRY6m0-jkh2GXBkvvFtult-KNjgJ7UGQWmJrn3snF627m-wxoiDzFqS3yE4RzZFlpZZiwyMGxWuQzIt7cWStaI1PYCX16AxfbGdfxHOJbWIIULBWQDmqKABh7zG_A3M8sznuJK7jHuKdR_d_YOo3eVeUjL4oy8OXbNSbmFawfTrmiF8woMe2jQXEKC7ZCxl31BiSHV8"></div><div class="space-y-1 flex-grow"><span class="text-[10px] text-secondary font-label-caps tracking-widest">TELEVISIONS</span><h4 class="font-medium text-primary text-body-md truncate">Samsung 55" Crystal 4K Ultra HD Smart TV</h4><div class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px] fill-1">star</span><span class="text-[12px] font-medium">4.5</span><span class="text-[12px] text-outline">(890)</span></div><div class="flex items-center gap-2 mt-2"><span class="font-medium text-primary">₹41,990</span><span class="text-outline line-through text-[12px]">₹51,990</span><span class="text-error text-[12px]">(19% OFF)</span></div></div><span class="mt-4 w-full py-2 border border-secondary-fixed/50 text-secondary text-label-caps tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>ADD TO BAG</span></a><a href="product-detail.html" class="bg-surface-container-lowest border border-secondary-fixed p-4 product-card-hover group relative flex flex-col no-underline text-inherit"><div class="absolute top-3 right-3 z-10"><span class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></span></div><div class="aspect-[3/4] bg-surface-container mb-4 overflow-hidden relative"><img alt="LG Refrigerator" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-H4oMZlpv4yT7L5I18Uw8h_WsKgCXq_dofG7MeRS3g9GOSj-_ZqJLaL61hTYm5t0gTMoTo4YtILcsKGkQQciraYVSISIaytMoK29FoqOGqbIeomtlQvXSirGco1xwvs_htoLJqO2m3XGfJxZBN6FXU9pOGkHagfUec7QtnMWAzEcqQzoYGzreX_i3Xko0qGIQBupXZG7jSCpZMlZJhe7u2UXkC6KUdKKN-jJcZQIxZxAh-I8SrZA7"></div><div class="space-y-1 flex-grow"><span class="text-[10px] text-secondary font-label-caps tracking-widest">REFRIGERATORS</span><h4 class="font-medium text-primary text-body-md truncate">LG 260L 3 Star Frost-Free Double Door Refrigerator</h4><div class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px] fill-1">star</span><span class="text-[12px] font-medium">4.6</span><span class="text-[12px] text-outline">(730)</span></div><div class="flex items-center gap-2 mt-2"><span class="font-medium text-primary">₹24,490</span><span class="text-outline line-through text-[12px]">₹31,990</span><span class="text-error text-[12px]">(23% OFF)</span></div></div><span class="mt-4 w-full py-2 border border-secondary-fixed/50 text-secondary text-label-caps tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>ADD TO BAG</span></a><a href="product-detail.html" class="bg-surface-container-lowest border border-secondary-fixed p-4 product-card-hover group relative flex flex-col no-underline text-inherit"><div class="absolute top-3 right-3 z-10"><span class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></span></div><div class="aspect-[3/4] bg-surface-container mb-4 overflow-hidden relative"><img alt="IFB Washing Machine" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhGeL3dkA8q8McW4vCnOFYF3CoCcCNdbnRuI72ZLgzlkRcbBNgBDNCtqGlQG2tPTQiQt77-oaaeKBkT2lftuRrsKEHzWry8VpmWxk9tgqLVyPxb9Z7p87EYeroYNj-GFw0kIk6uxGDBpMUfQ4UngnzwgHJ-fyC83LgM4tr_RHCHB1WZHrDiDuhRHTDCGEUdg7fYLbCjd4236VgQk8Y-h11BVoCI__O-r8DNICuHCqAg-Y_99FREx1_"></div><div class="space-y-1 flex-grow"><span class="text-[10px] text-secondary font-label-caps tracking-widest">WASHING MACHINES</span><h4 class="font-medium text-primary text-body-md truncate">IFB 7 Kg Fully Automatic Front Load Washing Machine</h4><div class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px] fill-1">star</span><span class="text-[12px] font-medium">4.4</span><span class="text-[12px] text-outline">(612)</span></div><div class="flex items-center gap-2 mt-2"><span class="font-medium text-primary">₹28,990</span><span class="text-outline line-through text-[12px]">₹38,490</span><span class="text-error text-[12px]">(25% OFF)</span></div></div><span class="mt-4 w-full py-2 border border-secondary-fixed/50 text-secondary text-label-caps tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>ADD TO BAG</span></a><a href="product-detail.html" class="bg-surface-container-lowest border border-secondary-fixed p-4 product-card-hover group relative flex flex-col no-underline text-inherit"><div class="absolute top-3 right-3 z-10"><span class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></span></div><div class="aspect-[3/4] bg-surface-container mb-4 overflow-hidden relative"><img alt="Voltas AC" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuQSFPGcA_U12LIm9annWYjLNNFaTrkrTinYDjyVoqc6JsxctoW5AyDl_3RO5zk1CewTW-3gT87r2k1JEbylFg97eIJGf4UgSbMULK_yoJ2IQwyGyc1wllLdZUaScP8ld-Ftn95oc3ZYB5Eeta-VxjXSyJJW8RN2Ku9V1L23yWdM-KwXm14QAKVRkMGiq_L-8u2quJeiVBqC1dWCxOhJXamfnsSOL4xHgDdJhvDvJs2qXJqbYHZzxn"></div><div class="space-y-1 flex-grow"><span class="text-[10px] text-secondary font-label-caps tracking-widest">AIR CONDITIONERS</span><h4 class="font-medium text-primary text-body-md truncate">Voltas 1.5 Ton 3 Star Inverter Split AC</h4><div class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px] fill-1">star</span><span class="text-[12px] font-medium">4.3</span><span class="text-[12px] text-outline">(1.2K)</span></div><div class="flex items-center gap-2 mt-2"><span class="font-medium text-primary">₹33,499</span><span class="text-outline line-through text-[12px]">₹45,990</span><span class="text-error text-[12px]">(27% OFF)</span></div></div><span class="mt-4 w-full py-2 border border-secondary-fixed/50 text-secondary text-label-caps tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>ADD TO BAG</span></a><a href="product-detail.html" class="bg-surface-container-lowest border border-secondary-fixed p-4 product-card-hover group relative flex flex-col no-underline text-inherit"><div class="absolute top-3 right-3 z-10"><span class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></span></div><div class="aspect-[3/4] bg-surface-container mb-4 overflow-hidden relative"><img alt="HP Laptop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACRCgI-9WySxZso3DSWODnUWu_ulLQAXKkQ11scu9Xgn81lseAOFUGcZgeP0mqMWPVYDVn3umbadoclhOG98O_XUfcT2Xu18WQgVSxmbvDNCN7Z6k9mkwOD03-dbRvPLXfr3MQ2FsMA0YsM_34CMreAykPJGEL4XHLlsRwD8kHhp9NeZguB_5yC5InaTODKjs9ExF1qgt_KcY-UZC_5_Y6PFwEJsxfngV8ACtaD0b0pTzUdYBrebAX"></div><div class="space-y-1 flex-grow"><span class="text-[10px] text-secondary font-label-caps tracking-widest">LAPTOPS</span><h4 class="font-medium text-primary text-body-md truncate">HP Pavilion 15, 12th Gen Intel Core i5 Laptop</h4><div class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px] fill-1">star</span><span class="text-[12px] font-medium">4.3</span><span class="text-[12px] text-outline">(1.1K)</span></div><div class="flex items-center gap-2 mt-2"><span class="font-medium text-primary">₹56,990</span><span class="text-outline line-through text-[12px]">₹70,990</span><span class="text-error text-[12px]">(20% OFF)</span></div></div><span class="mt-4 w-full py-2 border border-secondary-fixed/50 text-secondary text-label-caps tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>ADD TO BAG</span></a><a href="product-detail.html" class="bg-surface-container-lowest border border-secondary-fixed p-4 product-card-hover group relative flex flex-col no-underline text-inherit"><div class="absolute top-3 right-3 z-10"><span class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></span></div><div class="aspect-[3/4] bg-surface-container mb-4 overflow-hidden relative"><img alt="boAt Headphones" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDSLGXiAVQhM7nD7lA-afuWRvfooXfPtHn_OSmvUkXnl1xAlYjTfHkRrb1wBOEmxmcHLomzSxUzWNWHUf55Ws_RJUfGiX8gxIEELVQkfohhZlzgcMGu7aG9WhzkIxHIKl9-fiYLWGRdN-uGPUBYL4Cggjjs1UdvjiQkJXuSdYdkfI5SVGSr9uStwXuT_GQ2zhu-uRM9VMKa75w_QbUxEFDA0q5ylti2ARBicB9HjjaQvAadRid4o7J"></div><div class="space-y-1 flex-grow"><span class="text-[10px] text-secondary font-label-caps tracking-widest">AUDIO &amp; HEADPHONES</span><h4 class="font-medium text-primary text-body-md truncate">boAt Rockerz 550 Over-Ear Bluetooth Headphones</h4><div class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px] fill-1">star</span><span class="text-[12px] font-medium">4.2</span><span class="text-[12px] text-outline">(18K)</span></div><div class="flex items-center gap-2 mt-2"><span class="font-medium text-primary">₹1,799</span><span class="text-outline line-through text-[12px]">₹4,990</span><span class="text-error text-[12px]">(64% OFF)</span></div></div><span class="mt-4 w-full py-2 border border-secondary-fixed/50 text-secondary text-label-caps tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>ADD TO BAG</span></a><a href="product-detail.html" class="bg-surface-container-lowest border border-secondary-fixed p-4 product-card-hover group relative flex flex-col no-underline text-inherit"><div class="absolute top-3 right-3 z-10"><span class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></span></div><div class="aspect-[3/4] bg-surface-container mb-4 overflow-hidden relative"><img alt="Philips Air Fryer" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ-XlzG3zdDZm-fGGPmxZsl11dtoRxKOHIheZBDiiURnURwYW8ehQCc5qtAoHXxqS7wHotoZBzGQYLyK5JB77Ft5S5p_qve2D3Ig8cG6gOYQiow5fWwXmpceB2lTa-bv3WIZhFJYXPCpk5JlkyJJLnvDV26-92_v4-r2TE-f2_6B7hN3NnN4jGgWrkg8tRwejAXy_1T2WWKISQlqL5_cxpeQbyAxFKW1s-mbAYIwv-XFENcvtRMUSJ"></div><div class="space-y-1 flex-grow"><span class="text-[10px] text-secondary font-label-caps tracking-widest">KITCHEN APPLIANCES</span><h4 class="font-medium text-primary text-body-md truncate">Philips 4.1L Digital Air Fryer HD9252</h4><div class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px] fill-1">star</span><span class="text-[12px] font-medium">4.5</span><span class="text-[12px] text-outline">(3.4K)</span></div><div class="flex items-center gap-2 mt-2"><span class="font-medium text-primary">₹8,495</span><span class="text-outline line-through text-[12px]">₹12,995</span><span class="text-error text-[12px]">(35% OFF)</span></div></div><span class="mt-4 w-full py-2 border border-secondary-fixed/50 text-secondary text-label-caps tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>ADD TO BAG</span></a><a href="product-detail.html" class="bg-surface-container-lowest border border-secondary-fixed p-4 product-card-hover group relative flex flex-col no-underline text-inherit"><div class="absolute top-3 right-3 z-10"><span class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></span></div><div class="aspect-[3/4] bg-surface-container mb-4 overflow-hidden relative"><img alt="Prestige Mixer" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkR-yEQWKVrGKiup2nIXl1sdJwTtV6jndum_f1BhlEH3gcv0nudLjPzkUqCC944DF5PLcCY92Ui4WrdOD3sVf-EV6luPCUzL8abbw5ehfdZzfl48T6khkk9aD-IsFq-hsPHBX_exrCNoJVx9j0OFC_VO1q6MHly-0_bm-GLxbYcx6AQAtUa3UjqhlN16gRfWKW_EoENo_9_fge5HqI0yKTYEukqkLCSN3aUe5LZxyePqL1CsBVP6b0"></div><div class="space-y-1 flex-grow"><span class="text-[10px] text-secondary font-label-caps tracking-widest">KITCHEN APPLIANCES</span><h4 class="font-medium text-primary text-body-md truncate">Prestige 750W Mixer Grinder with 3 Jars</h4><div class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px] fill-1">star</span><span class="text-[12px] font-medium">4.4</span><span class="text-[12px] text-outline">(2.1K)</span></div><div class="flex items-center gap-2 mt-2"><span class="font-medium text-primary">₹3,299</span><span class="text-outline line-through text-[12px]">₹5,145</span><span class="text-error text-[12px]">(36% OFF)</span></div></div><span class="mt-4 w-full py-2 border border-secondary-fixed/50 text-secondary text-label-caps tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>ADD TO BAG</span></a></div>
+<!-- Pagination -->
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t border-secondary-fixed mt-24">
+<div class="max-w-[1440px] mx-auto px-margin-desktop py-12">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-16">
+<!-- Brand Column -->
+<div class="md:col-span-4 space-y-6">
+<div class="h-12 flex items-center">
+<img alt="DDGrab Elite Logo" class="h-full w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9GKwZ1Cp76fe0OkHF9ed0pIK6gNZu2NQzFDDi7JjMq1jgRTlXRyhoXWUjeylvCSrS7eoVx8w3_07SW5H9_ogXEU_qZxpqXXK9dgmz_7fYMe6wlPmq1vGP_6_jQdVZXNGwZlZXfTpZ6Xdj_zjWndGIeJToPt4NIWziZ6Rls0G4Tomr4_kyZyp5ZPssDIUqhG9PH9TNBQNc20KcRU67SLxOMmfLAAU26pIk8gdYPjMxImdqC5paR59ASoUX2U-W9tdIJQ">
+</div>
+<p class="font-body-md text-on-surface-variant max-w-xs">
+          Curating the world's most exceptional artifacts for the modern legacy.
+        </p>
+<div class="flex gap-4">
+<a class="text-secondary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="text-secondary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">photo_camera</span>
+</a>
+</div>
+</div>
+<!-- The House Column -->
+<div class="md:col-span-2 space-y-6">
+<h4 class="font-label-caps text-label-caps text-primary tracking-widest font-bold">THE MAISON</h4>
+<ul class="space-y-3">
+<li class=""><a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">About Us</a></li>
+<li class=""><a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Shipping &amp; Returns</a></li>
+<li class=""><a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy &amp; Legal</a></li>
+</ul>
+</div>
+<!-- Concierge Column -->
+<div class="md:col-span-3 space-y-6">
+<h4 class="font-label-caps text-label-caps text-primary tracking-widest font-bold">CLIENT SERVICES</h4>
+<div class="font-body-md text-on-surface-variant space-y-1">
+<p class="">Elite Towers, Bangalore, India</p>
+<p class="text-primary">Flagship Boutique, Elite District</p>
+</div>
+</div>
+<!-- Gazette Column -->
+<div class="md:col-span-3 space-y-6">
+<h4 class="font-label-caps text-label-caps text-primary tracking-widest font-bold">THE ARCHIVE</h4>
+<p class="font-body-md text-on-surface-variant">Subscribe to receive curated updates.</p>
+<div class="flex border-b border-outline-variant pb-2">
+<input class="bg-transparent border-none focus:ring-0 text-label-md placeholder:text-outline w-full px-0" placeholder="Email Address" type="email">
+<button class="material-symbols-outlined text-primary">arrow_forward</button>
+</div>
+</div>
+</div>
+<!-- Bottom Bar -->
+<div class="pt-8 border-t border-secondary-fixed flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-label-caps text-label-caps text-secondary tracking-widest">© 2026 DDGRAB. AN ARCHIVE OF EXCELLENCE.</p>
+<div class="flex gap-8">
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">INSTAGRAM</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">X</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- Micro-interaction script -->
+<script>
+        document.querySelectorAll('.product-card-hover').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                // Subtle lift already handled by CSS, can add JS logic here for dynamic lighting effects
+            });
+        });
+
+        // Floating Action Button - Only if relevant, following Suppression Rules
+        // (Suppressed as this is a browsing detail/listing page where focus is on the grid)
+    </script>
+
+
+</body></html>
