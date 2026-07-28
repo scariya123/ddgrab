@@ -1,0 +1,246 @@
+<!-- ============================ CATEGORY BANNER ============================ -->
+<section class="shell pt-6" aria-labelledby="cat-title">
+  <div class="relative overflow-hidden rounded-panel h-[300px] md:h-[420px] bg-[#E8E3DA]" data-reveal>
+    <img class="absolute inset-0 w-full h-full object-cover object-[68%_center]"
+         src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=2000&q=80&auto=format&fit=crop"
+         alt="Headphones, a watch and a phone laid out on a pale surface"
+         width="2000" height="1000" fetchpriority="high" decoding="async">
+    <!-- same left-to-right scrim the homepage hero uses, so the two read as one system -->
+    <div class="absolute inset-0" style="background:linear-gradient(98deg,rgba(250,249,247,.97) 0%,rgba(250,249,247,.9) 28%,rgba(250,249,247,.58) 48%,rgba(250,249,247,.12) 70%,rgba(250,249,247,0) 86%)"></div>
+    <div class="relative h-full flex flex-col justify-center px-7 md:px-16 max-w-2xl">
+      <p class="eyebrow enter" style="animation-delay:.05s">Department</p>
+      <div class="rule in mt-4 mb-7 w-[56px] enter" style="animation-delay:.12s"></div>
+      <h1 id="cat-title" class="font-display text-[clamp(36px,4.6vw,64px)] leading-[1.04] tracking-[-.022em] enter" style="animation-delay:.18s">
+        Electronics
+      </h1>
+      <p class="mt-5 text-[16px] md:text-[18px] text-ink/75 leading-relaxed max-w-md enter" style="animation-delay:.28s">
+        Curated technology crafted for modern living.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== BREADCRUMB =============================== -->
+<nav class="shell pt-10" aria-label="Breadcrumb">
+  <ol class="crumb flex items-center gap-2.5">
+    <li><a href="index.html">Home</a></li>
+    <li aria-hidden="true" class="text-ink-soft/50">/</li>
+    <li><span aria-current="page" class="text-ink">Electronics</span></li>
+  </ol>
+</nav>
+
+<!-- =============================== TOOLBAR ================================ -->
+<div class="shell pt-8">
+  <div class="flex flex-wrap items-center justify-between gap-5 pb-7 border-b border-line">
+    <p class="text-[14px] text-ink-soft">
+      Showing <span id="shown" class="text-ink font-medium">11</span> of
+      <span class="text-ink font-medium">128</span> products
+    </p>
+
+    <div class="flex items-center gap-3">
+      <!-- mobile filter trigger -->
+      <button id="fopen" class="btn btn-ghost btn-sm lg:hidden" aria-expanded="false" aria-controls="filters">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><use href="#i-filter"/></svg>
+        Filters
+      </button>
+
+      <!-- view toggle -->
+      <div class="hidden sm:flex items-center gap-1 p-1 rounded-btn border border-line bg-white" role="group" aria-label="Layout">
+        <button id="v-grid" class="w-9 h-9 rounded-[10px] grid place-items-center bg-ink text-white transition-colors duration-300" aria-pressed="true" aria-label="Grid view">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="#i-grid"/></svg>
+        </button>
+        <button id="v-list" class="w-9 h-9 rounded-[10px] grid place-items-center text-ink-soft hover:text-ink transition-colors duration-300" aria-pressed="false" aria-label="List view">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="#i-rows"/></svg>
+        </button>
+      </div>
+
+      <!-- sort -->
+      <div class="relative">
+        <button id="sort-btn" class="btn btn-ghost btn-sm !rounded-full" aria-haspopup="listbox" aria-expanded="false">
+          <span class="text-ink-soft font-normal">Sort</span>
+          <span id="sort-label" class="font-semibold">Recommended</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+        </button>
+        <ul id="sort-menu" role="listbox" aria-label="Sort products" hidden
+            class="absolute right-0 mt-2 w-[248px] bg-white border border-line rounded-card shadow-soft p-2 z-30">
+          <li role="option" tabindex="0" aria-selected="true"  data-sort="recommended" class="px-4 py-2.5 rounded-[10px] text-[13.5px] cursor-pointer hover:bg-canvas transition-colors duration-200">Recommended</li>
+          <li role="option" tabindex="0" aria-selected="false" data-sort="newest"      class="px-4 py-2.5 rounded-[10px] text-[13.5px] cursor-pointer hover:bg-canvas transition-colors duration-200">Newest</li>
+          <li role="option" tabindex="0" aria-selected="false" data-sort="arrivals"    class="px-4 py-2.5 rounded-[10px] text-[13.5px] cursor-pointer hover:bg-canvas transition-colors duration-200">Newest arrivals</li>
+          <li role="option" tabindex="0" aria-selected="false" data-sort="bestselling" class="px-4 py-2.5 rounded-[10px] text-[13.5px] cursor-pointer hover:bg-canvas transition-colors duration-200">Best selling</li>
+          <li role="option" tabindex="0" aria-selected="false" data-sort="rated"       class="px-4 py-2.5 rounded-[10px] text-[13.5px] cursor-pointer hover:bg-canvas transition-colors duration-200">Highest rated</li>
+          <li role="option" tabindex="0" aria-selected="false" data-sort="asc"         class="px-4 py-2.5 rounded-[10px] text-[13.5px] cursor-pointer hover:bg-canvas transition-colors duration-200">Price, low to high</li>
+          <li role="option" tabindex="0" aria-selected="false" data-sort="desc"        class="px-4 py-2.5 rounded-[10px] text-[13.5px] cursor-pointer hover:bg-canvas transition-colors duration-200">Price, high to low</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- active filter chips -->
+  <div id="chipbar" class="flex flex-wrap items-center gap-2.5 pt-7" hidden>
+    <span class="text-[12px] tracking-[.14em] uppercase text-ink-soft mr-1">Filtering by</span>
+    <div id="chips" class="flex flex-wrap items-center gap-2.5"></div>
+    <button id="clear-all" class="ml-1 text-[12.5px] font-semibold underline underline-offset-4 hover:text-ink-soft transition-colors duration-300">Clear all</button>
+  </div>
+</div>
+
+<!-- ============================ FILTERS + GRID ============================= -->
+<div class="shell pt-10 pb-s4">
+  <div class="lg:grid lg:grid-cols-[288px_minmax(0,1fr)] lg:gap-16">
+
+    <!-- ------------------------------ sidebar ------------------------------ -->
+    <aside id="filters" class="hidden lg:block lg:sticky lg:top-[150px] lg:self-start lg:max-h-[calc(100vh-180px)] lg:overflow-y-auto no-bar" aria-label="Filters">
+      <div class="lux !shadow-none p-7">
+        <div class="flex items-center justify-between pb-2">
+          <h2 class="text-[11px] font-semibold tracking-[.2em] uppercase">Refine</h2>
+          <button id="fclose" class="lg:hidden p-1 text-ink-soft" aria-label="Close filters">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><use href="#i-close"/></svg>
+          </button>
+        </div>
+
+        <!-- category -->
+        <div class="acc">
+          <button class="acc-btn js-acc" aria-expanded="true">Category
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+          </button>
+          <div class="acc-body"><div class="acc-inner"><div class="pb-6">
+            <label class="check"><input type="checkbox" class="js-f" data-k="cat" data-v="audio" data-label="Audio"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Audio</span><span class="text-ink-soft/70">4</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="cat" data-v="laptops" data-label="Laptops"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Laptops</span><span class="text-ink-soft/70">2</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="cat" data-v="mobiles" data-label="Mobiles"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Mobiles</span><span class="text-ink-soft/70">2</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="cat" data-v="wearables" data-label="Wearables"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Wearables</span><span class="text-ink-soft/70">2</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="cat" data-v="smart-home" data-label="Smart home"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Smart home</span><span class="text-ink-soft/70">1</span></span></label>
+          </div></div></div>
+        </div>
+
+        <!-- price -->
+        <div class="acc">
+          <button class="acc-btn js-acc" aria-expanded="true">Price
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+          </button>
+          <div class="acc-body"><div class="acc-inner"><div class="pb-6 pt-1">
+            <label for="price" class="sr-only">Maximum price</label>
+            <input id="price" class="range" type="range" min="1000" max="150000" step="1000" value="150000">
+            <div class="flex justify-between text-[13px] text-ink-soft mt-4">
+              <span>&#8377;1,000</span>
+              <span>Up to <span id="price-out" class="text-ink font-medium">&#8377;1,50,000</span></span>
+            </div>
+          </div></div></div>
+        </div>
+
+        <!-- brand -->
+        <div class="acc">
+          <button class="acc-btn js-acc" aria-expanded="true">Brand
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+          </button>
+          <div class="acc-body"><div class="acc-inner"><div class="pb-6">
+            <label class="check"><input type="checkbox" class="js-f" data-k="brand" data-v="apple" data-label="Apple"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Apple</span><span class="text-ink-soft/70">3</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="brand" data-v="samsung" data-label="Samsung"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Samsung</span><span class="text-ink-soft/70">2</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="brand" data-v="sony" data-label="Sony"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Sony</span><span class="text-ink-soft/70">1</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="brand" data-v="bose" data-label="Bose"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Bose</span><span class="text-ink-soft/70">1</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="brand" data-v="philips" data-label="Philips"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Philips</span><span class="text-ink-soft/70">1</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="brand" data-v="hp" data-label="HP"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>HP</span><span class="text-ink-soft/70">1</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="brand" data-v="zenith" data-label="Zenith"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Zenith</span><span class="text-ink-soft/70">1</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="brand" data-v="aura" data-label="Aura"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Aura</span><span class="text-ink-soft/70">1</span></span></label>
+          </div></div></div>
+        </div>
+
+        <!-- colour -->
+        <div class="acc">
+          <button class="acc-btn js-acc" aria-expanded="true">Colour
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+          </button>
+          <div class="acc-body"><div class="acc-inner"><div class="pb-6 flex flex-wrap gap-3.5">
+            <button class="swatch js-colour" style="background:#111111" aria-pressed="false" data-label="Black" aria-label="Filter by black"></button>
+            <button class="swatch js-colour" style="background:#FFFFFF" aria-pressed="false" data-label="White" aria-label="Filter by white"></button>
+            <button class="swatch js-colour" style="background:#D9D5CE" aria-pressed="false" data-label="Sand" aria-label="Filter by sand"></button>
+            <button class="swatch js-colour" style="background:#C8C9CB" aria-pressed="false" data-label="Silver" aria-label="Filter by silver"></button>
+            <button class="swatch js-colour" style="background:#5B5F63" aria-pressed="false" data-label="Graphite" aria-label="Filter by graphite"></button>
+            <button class="swatch js-colour" style="background:#C8A96A" aria-pressed="false" data-label="Gold" aria-label="Filter by gold"></button>
+            <button class="swatch js-colour" style="background:#2E4A6B" aria-pressed="false" data-label="Navy" aria-label="Filter by navy"></button>
+          </div></div></div>
+        </div>
+
+        <!-- discount -->
+        <div class="acc">
+          <button class="acc-btn js-acc" aria-expanded="false">Discount
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+          </button>
+          <div class="acc-body"><div class="acc-inner"><div class="pb-6">
+            <label class="check"><input type="checkbox" class="js-f" data-k="disc" data-v="10" data-label="10% and above"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span>10% and above</span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="disc" data-v="20" data-label="20% and above"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span>20% and above</span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="disc" data-v="30" data-label="30% and above"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span>30% and above</span></label>
+          </div></div></div>
+        </div>
+
+        <!-- rating -->
+        <div class="acc">
+          <button class="acc-btn js-acc" aria-expanded="false">Rating
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+          </button>
+          <div class="acc-body"><div class="acc-inner"><div class="pb-6">
+            <label class="check"><input type="checkbox" class="js-f" data-k="rate" data-v="4.5" data-label="4.5 and above"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span>4.5 and above</span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="rate" data-v="4.0" data-label="4.0 and above"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span>4.0 and above</span></label>
+          </div></div></div>
+        </div>
+
+        <!-- switches -->
+        <div class="acc">
+          <button class="acc-btn js-acc" aria-expanded="true">Availability
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+          </button>
+          <div class="acc-body"><div class="acc-inner"><div class="pb-6">
+            <label class="switch text-[14px] text-ink-soft"><span>In stock only</span><input type="checkbox" class="js-f" data-k="stock" data-v="1" data-label="In stock"><span class="track"></span></label>
+            <label class="switch text-[14px] text-ink-soft"><span>Elite pricing</span><input type="checkbox" class="js-f" data-k="elite" data-v="1" data-label="Elite pricing"><span class="track"></span></label>
+            <label class="switch text-[14px] text-ink-soft"><span>Free delivery</span><input type="checkbox" class="js-f" data-k="free" data-v="1" data-label="Free delivery"><span class="track"></span></label>
+          </div></div></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ------------------------------- grid -------------------------------- -->
+    <div>
+      <div id="grid" class="grid grid-cols-2 xl:grid-cols-3 gap-5 md:gap-7" data-stagger>
+        <!--PRODUCTS-->
+      </div>
+
+      <!-- empty state -->
+      <div id="empty" class="py-24 text-center" hidden>
+        <div class="w-[92px] h-[92px] mx-auto rounded-full grid place-items-center bg-white border border-line text-ink-soft">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-nores"/></svg>
+        </div>
+        <h2 class="font-display text-[28px] mt-8">Nothing matches those filters</h2>
+        <p class="lede mt-4 max-w-sm mx-auto">Try widening the price range or clearing a brand. These departments have plenty in stock.</p>
+        <div class="flex flex-wrap items-center justify-center gap-3 mt-9">
+          <button class="btn btn-primary btn-sm js-clear">Clear all filters</button>
+          <a href="index.html" class="btn btn-ghost btn-sm">Back to home</a>
+        </div>
+        <div class="mt-14">
+          <p class="eyebrow">Popular departments</p>
+          <div class="flex flex-wrap items-center justify-center gap-2.5 mt-6">
+            <a href="product-listing.html" class="chip">Audio</a>
+            <a href="product-listing.html" class="chip">Laptops</a>
+            <a href="product-listing.html" class="chip">Smart home</a>
+            <a href="product-listing.html" class="chip">Wearables</a>
+            <a href="product-listing.html" class="chip">Kitchen</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- pagination -->
+      <nav id="pager" class="flex flex-wrap items-center justify-between gap-6 mt-16 pt-10 border-t border-line" aria-label="Pagination">
+        <button class="page-btn" disabled aria-label="Previous page">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-left"/></svg>
+        </button>
+        <div class="flex items-center gap-2">
+          <button class="page-btn" aria-current="page">1</button>
+          <button class="page-btn">2</button>
+          <button class="page-btn">3</button>
+          <span class="px-2 text-ink-soft">&hellip;</span>
+          <button class="page-btn">11</button>
+        </div>
+        <button class="page-btn" aria-label="Next page">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-right"/></svg>
+        </button>
+      </nav>
+    </div>
+  </div>
+</div>

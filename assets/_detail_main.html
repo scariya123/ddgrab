@@ -1,0 +1,871 @@
+<!-- ============================== BREADCRUMB =============================== -->
+<nav class="shell pt-8" aria-label="Breadcrumb">
+  <ol class="crumb flex items-center gap-2.5 flex-wrap">
+    <li><a href="index.html">Home</a></li>
+    <li aria-hidden="true" class="text-ink-soft/50">/</li>
+    <li><a href="product-listing.html">Electronics</a></li>
+    <li aria-hidden="true" class="text-ink-soft/50">/</li>
+    <li><a href="product-listing.html">Audio</a></li>
+    <li aria-hidden="true" class="text-ink-soft/50">/</li>
+    <li><span aria-current="page" class="text-ink">Zenith Over-Ear</span></li>
+  </ol>
+</nav>
+
+<!-- =========================== GALLERY + PURCHASE ========================== -->
+<section id="overview" class="shell pt-10 pb-s3">
+  <div class="grid lg:grid-cols-[minmax(0,1fr)_460px] gap-10 lg:gap-16 items-start">
+
+    <!-- ------------------------------ gallery ------------------------------ -->
+    <!-- min-w-0: grid items default to min-width:auto, which would let the thumb strip widen the track -->
+    <div class="flex flex-col-reverse md:flex-row gap-5 min-w-0" data-reveal>
+      <!-- vertical thumbnails -->
+      <!-- full width and scrollable on phones; fixed column from md up (shrink-0 here would force overflow) -->
+      <div class="flex md:flex-col gap-3.5 w-full md:w-[92px] min-w-0 md:shrink-0 overflow-x-auto no-bar" role="tablist" aria-label="Product images">
+        <button class="thumb aspect-square w-[78px] md:w-full shrink-0 js-thumb" aria-current="true" role="tab" aria-label="Front view"
+                data-full="resources/img/product-zenith-headphones.png" data-alt="Zenith over-ear headphones in matte black">
+          <img src="resources/img/product-zenith-headphones.png" alt="" loading="lazy" decoding="async" width="160" height="160">
+        </button>
+        <button class="thumb aspect-square w-[78px] md:w-full shrink-0 js-thumb" aria-current="false" role="tab" aria-label="In use"
+                data-full="https://images.unsplash.com/photo-1484704849700-f032a568e944?w=1400&q=80&auto=format&fit=crop" data-alt="Headphones resting on a warm wooden surface in low light">
+          <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?w=200&q=70&auto=format&fit=crop" alt="" loading="lazy" decoding="async" width="160" height="160">
+        </button>
+        <button class="thumb aspect-square w-[78px] md:w-full shrink-0 js-thumb" aria-current="false" role="tab" aria-label="Detail"
+                data-full="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=1400&q=80&auto=format&fit=crop" data-alt="Close detail of the earcup and headband in low light">
+          <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=200&q=70&auto=format&fit=crop" alt="" loading="lazy" decoding="async" width="160" height="160">
+        </button>
+        <button class="thumb aspect-square w-[78px] md:w-full shrink-0 js-thumb" aria-current="false" role="tab" aria-label="Studio"
+                data-full="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=1400&q=80&auto=format&fit=crop" data-alt="The headphones photographed against a clean white background">
+          <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=200&q=70&auto=format&fit=crop" alt="" loading="lazy" decoding="async" width="160" height="160">
+        </button>
+        <button class="thumb aspect-square w-[78px] md:w-full shrink-0 js-thumb relative" aria-current="false" role="tab" aria-label="On the desk"
+                data-full="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=1400&q=80&auto=format&fit=crop" data-alt="A phone and wireless earbuds on a walnut desk beside the headphones">
+          <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=200&q=70&auto=format&fit=crop" alt="" loading="lazy" decoding="async" width="160" height="160">
+          <span class="absolute inset-0 grid place-items-center bg-obsidian/45 text-white">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><use href="#i-play"/></svg>
+          </span>
+        </button>
+      </div>
+
+      <!-- stage -->
+      <div class="flex-1 min-w-0">
+        <div id="stage" class="stage aspect-square">
+          <img id="stage-img" src="resources/img/product-zenith-headphones.png" alt="Zenith over-ear headphones in matte black"
+               width="1200" height="1200" fetchpriority="high" decoding="async">
+          <span class="badge badge-glass absolute top-5 left-5">16% off</span>
+          <div class="absolute top-5 right-5 flex flex-col gap-2.5">
+            <button class="w-11 h-11 rounded-full grid place-items-center bg-white/80 backdrop-blur border border-line text-ink hover:bg-white transition-colors duration-300 js-wish" aria-pressed="false" aria-label="Save to wishlist">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><use href="#i-heart"/></svg>
+            </button>
+            <button id="lb-open" class="w-11 h-11 rounded-full grid place-items-center bg-white/80 backdrop-blur border border-line text-ink hover:bg-white transition-colors duration-300" aria-label="Open fullscreen gallery">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><use href="#i-expand"/></svg>
+            </button>
+          </div>
+          <p class="absolute bottom-5 left-5 flex items-center gap-2 text-[11px] tracking-[.14em] uppercase text-ink-soft bg-white/80 backdrop-blur border border-line rounded-full px-3.5 py-2">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><use href="#i-search"/></svg>
+            Hover to zoom
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5 mt-5">
+          <button class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><use href="#i-360"/></svg> 360° view</button>
+          <button class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="#i-play"/></svg> Watch the film</button>
+          <button id="lb-open2" class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><use href="#i-expand"/></svg> Fullscreen</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- -------------------------- purchase panel --------------------------- -->
+    <div class="lg:sticky lg:top-[160px]" data-reveal>
+      <div class="lux p-7 md:p-9">
+        <p class="text-[11px] tracking-[.2em] uppercase text-ink-soft">Zenith</p>
+        <h1 class="font-display text-[clamp(28px,3vw,40px)] leading-[1.08] tracking-[-.02em] mt-3">
+          Zenith Over-Ear<br>High-Fidelity Headphones
+        </h1>
+        <p class="lede mt-4 text-[15px]">Machined aluminium cups, lambskin pads, and the quietest noise floor we have measured.</p>
+
+        <div class="flex items-center gap-3 mt-5">
+          <span class="flex items-center gap-1" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+          </span>
+          <span class="text-[13.5px] font-semibold">4.8</span>
+          <a href="#reviews" class="text-[13.5px] text-ink-soft underline underline-offset-4 hover:text-ink transition-colors duration-300">156 reviews</a>
+        </div>
+
+        <div class="rule in mt-7 mb-7 w-full"></div>
+
+        <div class="flex items-baseline gap-3 flex-wrap">
+          <span class="text-[34px] font-semibold tracking-[-.02em]">&#8377;32,500</span>
+          <span class="text-[16px] text-ink-soft line-through">&#8377;38,900</span>
+          <span class="badge badge-glass">Save &#8377;6,400</span>
+        </div>
+        <p class="text-[13px] text-ink-soft mt-2">Inclusive of all taxes</p>
+
+        <p class="mt-4 flex items-center gap-2 text-[13px] text-ink-soft">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-verified"/></svg>
+          In stock &middot; dispatched within 24 hours
+        </p>
+
+        <!-- colour -->
+        <div class="mt-8">
+          <div class="flex items-baseline justify-between">
+            <h2 class="text-[11px] font-semibold tracking-[.2em] uppercase">Finish</h2>
+            <span id="colour-out" class="text-[13px] text-ink-soft">Matte Black</span>
+          </div>
+          <div class="flex items-center gap-4 mt-4">
+            <button class="swatch js-swatch" style="background:#111111" aria-pressed="true"  data-label="Matte Black" aria-label="Matte black"></button>
+            <button class="swatch js-swatch" style="background:#D9D5CE" aria-pressed="false" data-label="Sand" aria-label="Sand"></button>
+            <button class="swatch js-swatch" style="background:#5B5F63" aria-pressed="false" data-label="Graphite" aria-label="Graphite"></button>
+            <button class="swatch js-swatch" style="background:#C8A96A" aria-pressed="false" data-label="Brushed Gold" aria-label="Brushed gold"></button>
+          </div>
+        </div>
+
+        <!-- model -->
+        <div class="mt-8">
+          <h2 class="text-[11px] font-semibold tracking-[.2em] uppercase">Model</h2>
+          <div class="grid grid-cols-2 gap-3 mt-4">
+            <button class="pick js-model" aria-pressed="true" data-price="32500">
+              <span class="block text-[14px] font-medium">Standard</span>
+              <span class="block text-[12.5px] text-ink-soft mt-1">&#8377;32,500</span>
+            </button>
+            <button class="pick js-model" aria-pressed="false" data-price="38500">
+              <span class="block text-[14px] font-medium">Studio</span>
+              <span class="block text-[12.5px] text-ink-soft mt-1">&#8377;38,500</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- cushion material -->
+        <div class="mt-8">
+          <div class="flex items-baseline justify-between">
+            <h2 class="text-[11px] font-semibold tracking-[.2em] uppercase">Ear cushion</h2>
+            <span id="mat-out" class="text-[13px] text-ink-soft">Lambskin</span>
+          </div>
+          <div class="grid grid-cols-3 gap-3 mt-4">
+            <button class="pick js-mat text-center" aria-pressed="true" data-label="Lambskin">
+              <span class="block w-full h-8 rounded-lg mb-2.5" style="background:linear-gradient(140deg,#3A3632,#1A1816)"></span>
+              <span class="text-[12.5px]">Lambskin</span>
+            </button>
+            <button class="pick js-mat text-center" aria-pressed="false" data-label="Suede">
+              <span class="block w-full h-8 rounded-lg mb-2.5" style="background:linear-gradient(140deg,#C9C0B2,#A69A88)"></span>
+              <span class="text-[12.5px]">Suede</span>
+            </button>
+            <button class="pick js-mat text-center" aria-pressed="false" data-label="Vegan">
+              <span class="block w-full h-8 rounded-lg mb-2.5" style="background:linear-gradient(140deg,#7C8388,#565C60)"></span>
+              <span class="text-[12.5px]">Vegan</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- quantity + actions -->
+        <div class="flex items-center gap-4 mt-8">
+          <div class="flex items-center border border-line rounded-btn bg-white">
+            <button id="q-minus" class="w-11 h-12 grid place-items-center text-ink-soft hover:text-ink transition-colors duration-300" aria-label="Decrease quantity">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><use href="#i-minus"/></svg>
+            </button>
+            <output id="qty" class="w-10 text-center text-[15px] font-medium" aria-live="polite">1</output>
+            <button id="q-plus" class="w-11 h-12 grid place-items-center text-ink-soft hover:text-ink transition-colors duration-300" aria-label="Increase quantity">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><use href="#i-plus"/></svg>
+            </button>
+          </div>
+          <p class="text-[13px] text-ink-soft">Total <span id="total" class="text-ink font-semibold">&#8377;32,500</span></p>
+        </div>
+
+        <div class="flex flex-col gap-3 mt-6">
+          <button class="btn btn-primary w-full">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bag"/></svg>
+            Add to cart
+          </button>
+          <button class="btn btn-gold w-full">Buy now</button>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3 mt-4">
+          <button class="btn btn-ghost btn-sm js-wish" aria-pressed="false">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><use href="#i-heart"/></svg>
+            <span class="hidden sm:inline">Save</span>
+          </button>
+          <button class="btn btn-ghost btn-sm js-comp" aria-pressed="false">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-compare"/></svg>
+            <span class="hidden sm:inline">Compare</span>
+          </button>
+          <button class="btn btn-ghost btn-sm">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-share"/></svg>
+            <span class="hidden sm:inline">Share</span>
+          </button>
+        </div>
+
+        <!-- delivery checker -->
+        <div class="mt-8 pt-7 border-t border-line">
+          <h2 class="text-[11px] font-semibold tracking-[.2em] uppercase">Delivery</h2>
+          <form class="flex gap-2.5 mt-4" onsubmit="return false">
+            <label for="pin" class="sr-only">Pincode</label>
+            <input id="pin" class="field !py-3 flex-1" inputmode="numeric" maxlength="6" placeholder="Enter pincode">
+            <button id="pin-check" class="btn btn-ghost btn-sm shrink-0">Check</button>
+          </form>
+          <p id="pin-out" class="text-[13px] text-ink-soft mt-3.5 flex items-start gap-2">
+            <svg class="shrink-0 mt-0.5" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-truck"/></svg>
+            <span>Free delivery on orders over &#8377;4,999.</span>
+          </p>
+        </div>
+
+        <!-- EMI calculator -->
+        <div class="mt-7 pt-7 border-t border-line">
+          <h2 class="text-[11px] font-semibold tracking-[.2em] uppercase">No-cost EMI</h2>
+          <div class="flex items-center gap-3 mt-4">
+            <label for="tenure" class="sr-only">Tenure</label>
+            <select id="tenure" class="field !py-3 flex-1">
+              <option value="3">3 months</option>
+              <option value="6">6 months</option>
+              <option value="9">9 months</option>
+              <option value="12" selected>12 months</option>
+              <option value="24">24 months</option>
+            </select>
+            <p class="text-[15px] font-semibold shrink-0"><span id="emi">&#8377;2,709</span><span class="text-[13px] text-ink-soft font-normal">/mo</span></p>
+          </div>
+          <p class="text-[12.5px] text-ink-soft mt-3">On leading credit cards. No processing fee.</p>
+        </div>
+
+        <!-- membership -->
+        <div class="dark-panel !rounded-card mt-7 p-6">
+          <div class="gold-glow -top-40 -right-32"></div>
+          <div class="relative flex items-start gap-4">
+            <svg class="shrink-0 mt-0.5" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.4" stroke-linejoin="round"><use href="#i-crown"/></svg>
+            <div>
+              <h2 class="font-display text-[19px]">Elite members pay &#8377;28,600</h2>
+              <p class="text-[13px] text-white/60 mt-2 leading-relaxed">A further 12% off, priority delivery, and free returns for a year.</p>
+              <a href="index.html#elite" class="mt-4 inline-flex items-center gap-2 text-[12px] font-semibold tracking-[.14em] uppercase text-gold">
+                Become Elite
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= STICKY TABS ============================== -->
+<div class="ptabs">
+  <div class="shell">
+    <nav class="flex items-center gap-9 overflow-x-auto no-bar" aria-label="Product sections">
+      <a class="ptab active" href="#overview">Overview</a>
+      <a class="ptab" href="#features">Features</a>
+      <a class="ptab" href="#specs">Specifications</a>
+      <a class="ptab" href="#reviews">Reviews</a>
+      <a class="ptab" href="#faq">FAQ</a>
+      <a class="ptab" href="#similar">Similar products</a>
+    </nav>
+  </div>
+</div>
+
+<!-- ============================ TRUST INDICATORS ========================== -->
+<section class="shell section--tight" aria-label="Why buy from DDGrab">
+  <div class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-4" data-stagger>
+    <div class="lux p-6" data-reveal>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-shield"/></svg>
+      <p class="text-[13.5px] font-semibold mt-5">100% genuine</p>
+      <p class="text-[12.5px] text-ink-soft mt-1.5">Brand-authorised stock</p>
+    </div>
+    <div class="lux p-6" data-reveal>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-award"/></svg>
+      <p class="text-[13.5px] font-semibold mt-5">2-year warranty</p>
+      <p class="text-[12.5px] text-ink-soft mt-1.5">Registered to you</p>
+    </div>
+    <div class="lux p-6" data-reveal>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-truck"/></svg>
+      <p class="text-[13.5px] font-semibold mt-5">Fast delivery</p>
+      <p class="text-[12.5px] text-ink-soft mt-1.5">Named slots, 60 cities</p>
+    </div>
+    <div class="lux p-6" data-reveal>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-return"/></svg>
+      <p class="text-[13.5px] font-semibold mt-5">10-day returns</p>
+      <p class="text-[12.5px] text-ink-soft mt-1.5">Collected from your door</p>
+    </div>
+    <div class="lux p-6" data-reveal>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-lock"/></svg>
+      <p class="text-[13.5px] font-semibold mt-5">Secure payment</p>
+      <p class="text-[12.5px] text-ink-soft mt-1.5">Tokenised checkout</p>
+    </div>
+    <div class="lux p-6" data-reveal>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-wrench"/></svg>
+      <p class="text-[13.5px] font-semibold mt-5">Expert setup</p>
+      <p class="text-[12.5px] text-ink-soft mt-1.5">Free pairing session</p>
+    </div>
+  </div>
+</section>
+
+<!-- =============================== OFFERS ================================= -->
+<section class="shell section--tight" aria-labelledby="off-h">
+  <div class="mb-10" data-reveal>
+    <p class="eyebrow">Ways to save</p>
+    <div class="rule mt-4 mb-6 w-[56px]"></div>
+    <h2 id="off-h" class="h-sec font-display">Offers on this product</h2>
+  </div>
+  <div class="grid sm:grid-cols-2 xl:grid-cols-3 gap-6" data-stagger>
+    <article class="lux p-8" data-reveal style="background:linear-gradient(158deg,#F6F3ED 0%,#FFFFFF 62%)">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-card"/></svg>
+      <h3 class="font-display text-[21px] mt-6">Bank offer</h3>
+      <p class="lede mt-3 text-[14.5px]">10% instant discount on ICICI credit cards, up to &#8377;3,000.</p>
+      <div class="rule in mt-6 w-[36px]"></div>
+    </article>
+    <article class="lux p-8" data-reveal style="background:linear-gradient(158deg,#F4F1E9 0%,#FFFFFF 62%)">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><use href="#i-crown"/></svg>
+      <h3 class="font-display text-[21px] mt-6">Membership</h3>
+      <p class="lede mt-3 text-[14.5px]">Elite members take a further 12% off and skip the delivery queue.</p>
+      <div class="rule in mt-6 w-[36px]"></div>
+    </article>
+    <article class="lux p-8" data-reveal style="background:linear-gradient(158deg,#F2EEE4 0%,#FFFFFF 62%)">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-wallet"/></svg>
+      <h3 class="font-display text-[21px] mt-6">Cashback</h3>
+      <p class="lede mt-3 text-[14.5px]">&#8377;1,500 back to your DDGrab wallet, credited on dispatch.</p>
+      <div class="rule in mt-6 w-[36px]"></div>
+    </article>
+    <article class="lux p-8" data-reveal>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-percent"/></svg>
+      <h3 class="font-display text-[21px] mt-6">No-cost EMI</h3>
+      <p class="lede mt-3 text-[14.5px]">From &#8377;2,709 a month over 12 months. No processing fee.</p>
+      <div class="rule in mt-6 w-[36px]"></div>
+    </article>
+    <article class="lux p-8" data-reveal>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-layers"/></svg>
+      <h3 class="font-display text-[21px] mt-6">Bundle discount</h3>
+      <p class="lede mt-3 text-[14.5px]">Add the travel case and stand to save a further &#8377;2,400.</p>
+      <div class="rule in mt-6 w-[36px]"></div>
+    </article>
+    <article class="lux p-8" data-reveal>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-swap"/></svg>
+      <h3 class="font-display text-[21px] mt-6">Exchange</h3>
+      <p class="lede mt-3 text-[14.5px]">Trade in any working pair for up to &#8377;4,000 off.</p>
+      <div class="rule in mt-6 w-[36px]"></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============================= PRODUCT STORY ============================= -->
+<section class="shell section" aria-labelledby="story-h">
+  <div class="dark-panel px-7 py-14 md:px-16 md:py-24" data-reveal>
+    <div class="gold-glow -top-80 -right-64"></div>
+    <div class="relative grid lg:grid-cols-12 gap-14 items-center">
+      <div class="lg:col-span-5">
+        <p class="eyebrow">The making of</p>
+        <div class="rule mt-4 mb-8 w-[56px]"></div>
+        <h2 id="story-h" class="font-display text-[clamp(30px,3.8vw,50px)] leading-[1.06] tracking-[-.02em]">
+          Machined from<br><em class="italic">one billet</em>
+        </h2>
+        <p class="mt-7 text-[16px] leading-relaxed text-white/60">
+          Each cup starts as a solid block of aluminium and is cut away over eleven hours until only 38 grams remain.
+          Nothing is bonded, so nothing rattles. The grain you can feel under your thumb is the tool path, left deliberately unpolished.
+        </p>
+        <p class="mt-5 text-[16px] leading-relaxed text-white/60">
+          The headband is a single length of spring steel, wrapped in lambskin tanned without chromium. It holds
+          its shape for years rather than months, and it can be re-wrapped rather than replaced.
+        </p>
+      </div>
+      <div class="lg:col-span-7 grid grid-cols-2 gap-5">
+        <div class="tile aspect-[4/5] group">
+          <img class="zoom" src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&q=80&auto=format&fit=crop" alt="A close view of the machined aluminium earcup" loading="lazy" decoding="async" width="800" height="1000">
+        </div>
+        <div class="tile aspect-[4/5] mt-10 group">
+          <img class="zoom" src="https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80&auto=format&fit=crop" alt="The finished headphones resting on a warm wooden surface" loading="lazy" decoding="async" width="800" height="1000">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== HIGHLIGHTS ============================== -->
+<section class="shell section--tight" aria-labelledby="hi-h">
+  <div class="mb-10" data-reveal>
+    <p class="eyebrow">At a glance</p>
+    <div class="rule mt-4 mb-6 w-[56px]"></div>
+    <h2 id="hi-h" class="h-sec font-display">Product highlights</h2>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" data-stagger>
+    <div class="lux p-9" data-reveal>
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-award"/></svg>
+      <div class="rule mt-7 mb-6 w-[36px]"></div>
+      <h3 class="font-display text-[22px]">Premium materials</h3>
+      <p class="lede mt-3 text-[15px]">Aluminium, spring steel and chromium-free lambskin. No plastic in the load path.</p>
+    </div>
+    <div class="lux p-9" data-reveal>
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-zap"/></svg>
+      <div class="rule mt-7 mb-6 w-[36px]"></div>
+      <h3 class="font-display text-[22px]">Energy efficient</h3>
+      <p class="lede mt-3 text-[15px]">60 hours on a charge, and five hours from a ten-minute top-up.</p>
+    </div>
+    <div class="lux p-9" data-reveal>
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-cpu"/></svg>
+      <div class="rule mt-7 mb-6 w-[36px]"></div>
+      <h3 class="font-display text-[22px]">Smart connectivity</h3>
+      <p class="lede mt-3 text-[15px]">Bluetooth 5.4, multipoint to three devices, and USB-C lossless.</p>
+    </div>
+    <div class="lux p-9" data-reveal>
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-shield"/></svg>
+      <div class="rule mt-7 mb-6 w-[36px]"></div>
+      <h3 class="font-display text-[22px]">Extended warranty</h3>
+      <p class="lede mt-3 text-[15px]">Two years as standard, extendable to five at the point of purchase.</p>
+    </div>
+    <div class="lux p-9" data-reveal>
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-leaf"/></svg>
+      <div class="rule mt-7 mb-6 w-[36px]"></div>
+      <h3 class="font-display text-[22px]">Eco friendly</h3>
+      <p class="lede mt-3 text-[15px]">Every part is user-replaceable, and the packaging is moulded pulp.</p>
+    </div>
+    <div class="lux p-9" data-reveal>
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-headset"/></svg>
+      <div class="rule mt-7 mb-6 w-[36px]"></div>
+      <h3 class="font-display text-[22px]">Adaptive silence</h3>
+      <p class="lede mt-3 text-[15px]">Noise cancellation that reads the room 48,000 times a second.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =============================== FEATURES =============================== -->
+<section id="features" class="shell section" aria-labelledby="feat-h">
+  <div class="mb-14" data-reveal>
+    <p class="eyebrow">In detail</p>
+    <div class="rule mt-4 mb-6 w-[56px]"></div>
+    <h2 id="feat-h" class="h-sec font-display">Features</h2>
+  </div>
+
+  <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center" data-reveal>
+    <div class="tile aspect-[4/3] group !rounded-panel">
+      <img class="zoom" src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=1200&q=80&auto=format&fit=crop" alt="The headphones photographed against a clean white background" loading="lazy" decoding="async" width="1200" height="900">
+    </div>
+    <div>
+      <p class="eyebrow">Acoustics</p>
+      <div class="rule mt-4 mb-7 w-[44px]"></div>
+      <h3 class="font-display text-[clamp(26px,2.8vw,38px)] leading-[1.1]">A 40mm driver that stops when the music does</h3>
+      <p class="lede mt-5">Beryllium-coated diaphragms settle faster than paper or mylar, so bass notes end where they should.
+        The result is a low end you feel rather than hear.</p>
+    </div>
+  </div>
+
+  <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center mt-20 lg:mt-28" data-reveal>
+    <div class="lg:order-2 tile aspect-[4/3] group !rounded-panel">
+      <img class="zoom" src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=1200&q=80&auto=format&fit=crop" alt="A phone and wireless earbuds on a walnut desk beside the headphones" loading="lazy" decoding="async" width="1200" height="900">
+    </div>
+    <div class="lg:order-1">
+      <p class="eyebrow">Everyday</p>
+      <div class="rule mt-4 mb-7 w-[44px]"></div>
+      <h3 class="font-display text-[clamp(26px,2.8vw,38px)] leading-[1.1]">Connected to three things at once</h3>
+      <p class="lede mt-5">Laptop, phone and tablet stay paired together. Answer a call and the film pauses; hang up and it
+        resumes. You will not open a settings panel again.</p>
+    </div>
+  </div>
+
+  <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center mt-20 lg:mt-28" data-reveal>
+    <div class="tile aspect-[4/3] group !rounded-panel">
+      <img class="zoom" src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=1200&q=80&auto=format&fit=crop" alt="Detail of the earcup and headband in low light" loading="lazy" decoding="async" width="1200" height="900">
+    </div>
+    <div>
+      <p class="eyebrow">Comfort</p>
+      <div class="rule mt-4 mb-7 w-[44px]"></div>
+      <h3 class="font-display text-[clamp(26px,2.8vw,38px)] leading-[1.1]">Built for the sixth hour, not the first</h3>
+      <p class="lede mt-5">Clamping force is set at 4.1 newtons — enough to seal, light enough to forget. Cushions lift off
+        with a quarter turn and cost &#8377;1,900 to replace.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ SPECIFICATIONS ============================ -->
+<section id="specs" class="shell section" aria-labelledby="spec-h">
+  <div class="mb-10" data-reveal>
+    <p class="eyebrow">The numbers</p>
+    <div class="rule mt-4 mb-6 w-[56px]"></div>
+    <h2 id="spec-h" class="h-sec font-display">Specifications</h2>
+  </div>
+
+  <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-6" data-stagger>
+    <div class="lux p-8" data-reveal>
+      <div class="flex items-center gap-3">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-ruler"/></svg>
+        <h3 class="text-[11px] font-semibold tracking-[.2em] uppercase">Dimensions</h3>
+      </div>
+      <dl class="mt-6">
+        <div class="spec"><dt>Weight</dt><dd>286 g</dd></div>
+        <div class="spec"><dt>Folded size</dt><dd>180 × 140 × 78 mm</dd></div>
+        <div class="spec"><dt>Cup diameter</dt><dd>98 mm</dd></div>
+        <div class="spec"><dt>Clamping force</dt><dd>4.1 N</dd></div>
+      </dl>
+    </div>
+
+    <div class="lux p-8" data-reveal>
+      <div class="flex items-center gap-3">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-zap"/></svg>
+        <h3 class="text-[11px] font-semibold tracking-[.2em] uppercase">Performance</h3>
+      </div>
+      <dl class="mt-6">
+        <div class="spec"><dt>Driver</dt><dd>40 mm beryllium-coated</dd></div>
+        <div class="spec"><dt>Frequency response</dt><dd>4 Hz – 40 kHz</dd></div>
+        <div class="spec"><dt>Impedance</dt><dd>32 Ω</dd></div>
+        <div class="spec"><dt>Noise reduction</dt><dd>Up to 42 dB</dd></div>
+      </dl>
+    </div>
+
+    <div class="lux p-8" data-reveal>
+      <div class="flex items-center gap-3">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-award"/></svg>
+        <h3 class="text-[11px] font-semibold tracking-[.2em] uppercase">Material</h3>
+      </div>
+      <dl class="mt-6">
+        <div class="spec"><dt>Cups</dt><dd>Machined 6061 aluminium</dd></div>
+        <div class="spec"><dt>Headband</dt><dd>Spring steel, lambskin wrap</dd></div>
+        <div class="spec"><dt>Cushions</dt><dd>Lambskin over memory foam</dd></div>
+        <div class="spec"><dt>Finish</dt><dd>Bead-blasted, anodised</dd></div>
+      </dl>
+    </div>
+
+    <div class="lux p-8" data-reveal>
+      <div class="flex items-center gap-3">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-cpu"/></svg>
+        <h3 class="text-[11px] font-semibold tracking-[.2em] uppercase">Technology</h3>
+      </div>
+      <dl class="mt-6">
+        <div class="spec"><dt>Bluetooth</dt><dd>5.4, multipoint ×3</dd></div>
+        <div class="spec"><dt>Codecs</dt><dd>LDAC, aptX Lossless, AAC</dd></div>
+        <div class="spec"><dt>Battery</dt><dd>60 h, 10-min fast charge</dd></div>
+        <div class="spec"><dt>Wired</dt><dd>USB-C and 3.5 mm</dd></div>
+      </dl>
+    </div>
+
+    <div class="lux p-8" data-reveal>
+      <div class="flex items-center gap-3">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-shield"/></svg>
+        <h3 class="text-[11px] font-semibold tracking-[.2em] uppercase">Warranty</h3>
+      </div>
+      <dl class="mt-6">
+        <div class="spec"><dt>Standard</dt><dd>2 years, manufacturer</dd></div>
+        <div class="spec"><dt>Extendable</dt><dd>Up to 5 years</dd></div>
+        <div class="spec"><dt>Covers</dt><dd>Drivers, hinge, battery</dd></div>
+        <div class="spec"><dt>Claims</dt><dd>In-home collection</dd></div>
+      </dl>
+    </div>
+
+    <div class="lux p-8" data-reveal>
+      <div class="flex items-center gap-3">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-wrench"/></svg>
+        <h3 class="text-[11px] font-semibold tracking-[.2em] uppercase">Installation</h3>
+      </div>
+      <dl class="mt-6">
+        <div class="spec"><dt>Setup</dt><dd>Free pairing session</dd></div>
+        <div class="spec"><dt>In the box</dt><dd>Case, USB-C, 3.5 mm cable</dd></div>
+        <div class="spec"><dt>App</dt><dd>iOS 16+, Android 12+</dd></div>
+        <div class="spec"><dt>Firmware</dt><dd>Over the air</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== FREQUENTLY BOUGHT TOGETHER ====================== -->
+<section class="shell section--tight" aria-labelledby="fbt-h">
+  <div class="mb-10" data-reveal>
+    <p class="eyebrow">Buy together</p>
+    <div class="rule mt-4 mb-6 w-[56px]"></div>
+    <h2 id="fbt-h" class="h-sec font-display">Frequently bought together</h2>
+  </div>
+
+  <div class="lux p-7 md:p-10 flex flex-col xl:flex-row items-center gap-10" data-reveal>
+    <div class="flex items-center gap-5 md:gap-7 flex-wrap justify-center xl:justify-start">
+      <div class="frame w-[136px] h-[136px] shrink-0">
+        <img src="resources/img/product-zenith-headphones.png" alt="Zenith over-ear headphones" loading="lazy" decoding="async" width="272" height="272">
+      </div>
+      <svg class="text-ink-soft shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-plus"/></svg>
+      <div class="frame w-[136px] h-[136px] shrink-0">
+        <img src="resources/img/product-aura-smart-hub.png" alt="Aura smart home hub" loading="lazy" decoding="async" width="272" height="272">
+      </div>
+    </div>
+
+    <div class="flex-1 min-w-0 w-full">
+      <ul class="space-y-3">
+        <li class="flex items-center justify-between gap-4 text-[14px]">
+          <label class="check !py-0 !text-ink"><input type="checkbox" checked class="js-bundle" data-price="32500"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span>This item &middot; Zenith Over-Ear</span></label>
+          <span class="font-semibold shrink-0">&#8377;32,500</span>
+        </li>
+        <li class="flex items-center justify-between gap-4 text-[14px]">
+          <label class="check !py-0"><input type="checkbox" checked class="js-bundle" data-price="24990"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span>Aura Smart Home Hub</span></label>
+          <span class="font-semibold shrink-0">&#8377;24,990</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="xl:border-l xl:border-line xl:pl-10 shrink-0 text-center xl:text-left w-full xl:w-auto">
+      <p class="text-[12px] tracking-[.14em] uppercase text-ink-soft">Bundle total</p>
+      <p class="text-[30px] font-semibold tracking-[-.02em] mt-2"><span id="bundle-total">&#8377;55,090</span></p>
+      <p class="text-[13px] text-ink-soft mt-1.5">You save <span id="bundle-save" class="text-ink font-medium">&#8377;2,400</span></p>
+      <button class="btn btn-primary w-full xl:w-auto mt-6">Add both</button>
+    </div>
+  </div>
+</section>
+
+<!-- =============================== REVIEWS ================================ -->
+<section id="reviews" class="shell section" aria-labelledby="rev-h">
+  <div class="mb-10" data-reveal>
+    <p class="eyebrow">Owners</p>
+    <div class="rule mt-4 mb-6 w-[56px]"></div>
+    <h2 id="rev-h" class="h-sec font-display">Ratings &amp; reviews</h2>
+  </div>
+
+  <div class="grid lg:grid-cols-[340px_minmax(0,1fr)] gap-10 lg:gap-16 items-start">
+    <!-- summary -->
+    <div class="lux p-8 lg:sticky lg:top-[170px]" data-reveal>
+      <p class="font-display text-[56px] leading-none">4.8</p>
+      <div class="flex items-center gap-1 mt-4" aria-label="4.8 out of 5">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+      </div>
+      <p class="text-[13.5px] text-ink-soft mt-3">Based on 156 verified purchases</p>
+
+      <dl class="mt-8 space-y-3.5">
+        <div class="flex items-center gap-3.5"><dt class="text-[12.5px] text-ink-soft w-8 shrink-0">5★</dt><dd class="flex-1 bar"><i style="width:71%"></i></dd><span class="text-[12.5px] text-ink-soft w-9 text-right">71%</span></div>
+        <div class="flex items-center gap-3.5"><dt class="text-[12.5px] text-ink-soft w-8 shrink-0">4★</dt><dd class="flex-1 bar"><i style="width:19%"></i></dd><span class="text-[12.5px] text-ink-soft w-9 text-right">19%</span></div>
+        <div class="flex items-center gap-3.5"><dt class="text-[12.5px] text-ink-soft w-8 shrink-0">3★</dt><dd class="flex-1 bar"><i style="width:6%"></i></dd><span class="text-[12.5px] text-ink-soft w-9 text-right">6%</span></div>
+        <div class="flex items-center gap-3.5"><dt class="text-[12.5px] text-ink-soft w-8 shrink-0">2★</dt><dd class="flex-1 bar"><i style="width:2%"></i></dd><span class="text-[12.5px] text-ink-soft w-9 text-right">2%</span></div>
+        <div class="flex items-center gap-3.5"><dt class="text-[12.5px] text-ink-soft w-8 shrink-0">1★</dt><dd class="flex-1 bar"><i style="width:2%"></i></dd><span class="text-[12.5px] text-ink-soft w-9 text-right">2%</span></div>
+      </dl>
+
+      <button class="btn btn-ghost btn-sm w-full mt-8">Write a review</button>
+    </div>
+
+    <!-- list -->
+    <div>
+      <div class="flex flex-wrap items-center gap-2.5 pb-8 border-b border-line" role="group" aria-label="Filter reviews by rating">
+        <button class="chip js-rev" data-star="all" aria-pressed="true">All 156</button>
+        <button class="chip js-rev" data-star="5" aria-pressed="false">5 star</button>
+        <button class="chip js-rev" data-star="4" aria-pressed="false">4 star</button>
+        <button class="chip js-rev" data-star="3" aria-pressed="false">3 star</button>
+        <button class="chip js-rev" data-star="2" aria-pressed="false">2 star</button>
+      </div>
+
+      <div id="revlist" class="divide-y divide-line" data-stagger>
+        <article class="py-9" data-reveal data-star="5">
+          <div class="flex items-center gap-1 mb-4" aria-label="5 out of 5">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+          </div>
+          <h3 class="font-display text-[21px]">Six hours in and I forget I am wearing them</h3>
+          <p class="lede mt-3 text-[15px]">I edit audio for a living and the noise floor genuinely is lower than the pair I replaced.
+            The cushions come off with a twist, which sold me on the long term.</p>
+          <div class="flex gap-3 mt-5">
+            <img class="w-20 h-20 rounded-xl object-cover" src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=200&q=70&auto=format&fit=crop" alt="Customer photo of the headphones on a desk" loading="lazy" decoding="async" width="80" height="80">
+            <img class="w-20 h-20 rounded-xl object-cover" src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=200&q=70&auto=format&fit=crop" alt="Customer photo of the headphones" loading="lazy" decoding="async" width="80" height="80">
+          </div>
+          <div class="flex flex-wrap items-center gap-x-5 gap-y-3 mt-6">
+            <div class="flex items-center gap-3">
+              <img class="w-9 h-9 rounded-full object-cover" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&q=70&auto=format&fit=crop" alt="" loading="lazy" decoding="async" width="36" height="36">
+              <span class="text-[13.5px] font-medium">Arjun D.</span>
+            </div>
+            <span class="inline-flex items-center gap-1.5 text-[12px] text-ink-soft">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#i-verified"/></svg>
+              Verified purchase
+            </span>
+            <span class="text-[12px] text-ink-soft">March 2026</span>
+            <button class="ml-auto inline-flex items-center gap-2 text-[12.5px] text-ink-soft hover:text-ink transition-colors duration-300">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><use href="#i-thumb"/></svg>
+              Helpful (34)
+            </button>
+          </div>
+        </article>
+
+        <article class="py-9" data-reveal data-star="5">
+          <div class="flex items-center gap-1 mb-4" aria-label="5 out of 5">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+          </div>
+          <h3 class="font-display text-[21px]">The multipoint actually works</h3>
+          <p class="lede mt-3 text-[15px]">Laptop and phone at the same time, no menu diving. That alone was worth the upgrade for me.</p>
+          <div class="flex flex-wrap items-center gap-x-5 gap-y-3 mt-6">
+            <div class="flex items-center gap-3">
+              <img class="w-9 h-9 rounded-full object-cover" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&q=70&auto=format&fit=crop" alt="" loading="lazy" decoding="async" width="36" height="36">
+              <span class="text-[13.5px] font-medium">Priya S.</span>
+            </div>
+            <span class="inline-flex items-center gap-1.5 text-[12px] text-ink-soft">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#i-verified"/></svg>
+              Verified purchase
+            </span>
+            <span class="text-[12px] text-ink-soft">February 2026</span>
+            <button class="ml-auto inline-flex items-center gap-2 text-[12.5px] text-ink-soft hover:text-ink transition-colors duration-300">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><use href="#i-thumb"/></svg>
+              Helpful (21)
+            </button>
+          </div>
+        </article>
+
+        <article class="py-9" data-reveal data-star="4">
+          <div class="flex items-center gap-1 mb-4" aria-label="4 out of 5">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.6" stroke-linejoin="round"><use href="#i-star"/></svg>
+          </div>
+          <h3 class="font-display text-[21px]">Superb, but the case is bulky</h3>
+          <p class="lede mt-3 text-[15px]">Sound and build are faultless. The travel case is bigger than it needs to be for a pair that folds this flat.</p>
+          <div class="flex flex-wrap items-center gap-x-5 gap-y-3 mt-6">
+            <div class="flex items-center gap-3">
+              <img class="w-9 h-9 rounded-full object-cover" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&q=70&auto=format&fit=crop" alt="" loading="lazy" decoding="async" width="36" height="36">
+              <span class="text-[13.5px] font-medium">Rohan K.</span>
+            </div>
+            <span class="inline-flex items-center gap-1.5 text-[12px] text-ink-soft">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#i-verified"/></svg>
+              Verified purchase
+            </span>
+            <span class="text-[12px] text-ink-soft">January 2026</span>
+            <button class="ml-auto inline-flex items-center gap-2 text-[12.5px] text-ink-soft hover:text-ink transition-colors duration-300">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><use href="#i-thumb"/></svg>
+              Helpful (12)
+            </button>
+          </div>
+        </article>
+
+        <article class="py-9" data-reveal data-star="3">
+          <div class="flex items-center gap-1 mb-4" aria-label="3 out of 5">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.6" stroke-linejoin="round"><use href="#i-star"/></svg><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.6" stroke-linejoin="round"><use href="#i-star"/></svg>
+          </div>
+          <h3 class="font-display text-[21px]">Heavier than I expected</h3>
+          <p class="lede mt-3 text-[15px]">The metal looks wonderful but you notice it on a long flight. Worth trying a pair on before you commit.</p>
+          <div class="flex flex-wrap items-center gap-x-5 gap-y-3 mt-6">
+            <div class="flex items-center gap-3">
+              <img class="w-9 h-9 rounded-full object-cover" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120&q=70&auto=format&fit=crop" alt="" loading="lazy" decoding="async" width="36" height="36">
+              <span class="text-[13.5px] font-medium">Meera R.</span>
+            </div>
+            <span class="inline-flex items-center gap-1.5 text-[12px] text-ink-soft">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#i-verified"/></svg>
+              Verified purchase
+            </span>
+            <span class="text-[12px] text-ink-soft">December 2025</span>
+            <button class="ml-auto inline-flex items-center gap-2 text-[12.5px] text-ink-soft hover:text-ink transition-colors duration-300">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><use href="#i-thumb"/></svg>
+              Helpful (8)
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <p id="rev-none" class="py-14 text-center lede" hidden>No reviews with that rating yet.</p>
+      <button class="btn btn-ghost btn-sm mt-8">Show more reviews</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================================= FAQ ================================== -->
+<section id="faq" class="shell section--tight" aria-labelledby="faq-h">
+  <div class="grid lg:grid-cols-[minmax(0,380px)_minmax(0,1fr)] gap-10 lg:gap-16">
+    <div data-reveal>
+      <p class="eyebrow">Questions</p>
+      <div class="rule mt-4 mb-6 w-[56px]"></div>
+      <h2 id="faq-h" class="h-sec font-display">Good to know</h2>
+      <p class="lede mt-5">Still unsure? Our audio desk answers in minutes, seven days a week.</p>
+      <a href="#" class="btn btn-ghost btn-sm mt-8">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-headset"/></svg>
+        Ask a specialist
+      </a>
+    </div>
+
+    <div class="lux p-7 md:p-9" data-reveal>
+      <div class="acc">
+        <button class="acc-btn js-acc !normal-case !text-[15px] !tracking-normal !font-medium" aria-expanded="true">Does it work wired?
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+        </button>
+        <div class="acc-body"><div class="acc-inner"><p class="lede pb-6 text-[15px]">Yes. USB-C carries lossless audio and charges at the same time, and a 3.5 mm cable is in the box for aircraft and older gear. Wired playback works with the battery flat.</p></div></div>
+      </div>
+      <div class="acc">
+        <button class="acc-btn js-acc !normal-case !text-[15px] !tracking-normal !font-medium" aria-expanded="false">Can I replace the ear cushions?
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+        </button>
+        <div class="acc-body"><div class="acc-inner"><p class="lede pb-6 text-[15px]">They lift off with a quarter turn — no tools. Replacements are &#8377;1,900 a pair in lambskin, suede or vegan leather, and we stock them for ten years from launch.</p></div></div>
+      </div>
+      <div class="acc">
+        <button class="acc-btn js-acc !normal-case !text-[15px] !tracking-normal !font-medium" aria-expanded="false">How many devices can it hold?
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+        </button>
+        <div class="acc-body"><div class="acc-inner"><p class="lede pb-6 text-[15px]">Three at once over Bluetooth 5.4. Audio follows whichever device is playing, and calls always take priority.</p></div></div>
+      </div>
+      <div class="acc">
+        <button class="acc-btn js-acc !normal-case !text-[15px] !tracking-normal !font-medium" aria-expanded="false">What does the warranty cover?
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+        </button>
+        <div class="acc-body"><div class="acc-inner"><p class="lede pb-6 text-[15px]">Two years on drivers, hinge and battery, extendable to five at checkout. We collect from your address and return a repaired or replaced pair.</p></div></div>
+      </div>
+      <div class="acc">
+        <button class="acc-btn js-acc !normal-case !text-[15px] !tracking-normal !font-medium" aria-expanded="false">Can I return them if they do not fit?
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+        </button>
+        <div class="acc-body"><div class="acc-inner"><p class="lede pb-6 text-[15px]">Ten days, worn or not. We collect from your door and refund when the courier scans the parcel, not when it reaches the warehouse.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ RECOMMENDATIONS =========================== -->
+<section id="similar" class="shell section" aria-labelledby="sim-h">
+  <div class="flex flex-wrap items-end justify-between gap-6 mb-12" data-reveal>
+    <div>
+      <p class="eyebrow">Customers also bought</p>
+      <div class="rule mt-4 mb-6 w-[56px]"></div>
+      <h2 id="sim-h" class="h-sec font-display">Similar products</h2>
+    </div>
+    <a href="product-listing.html" class="navlink inline-flex items-center gap-2 text-[12px] font-semibold tracking-[.14em] uppercase pb-1">
+      View all
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg>
+    </a>
+  </div>
+  <div class="grid grid-cols-2 lg:grid-cols-4 gap-5 md:gap-7" data-stagger>
+    <!--SIMILAR-->
+  </div>
+</section>
+
+<!-- =========================== COMPLETE THE LOOK =========================== -->
+<section class="shell section--tight" aria-labelledby="ctl-h">
+  <div class="mb-12" data-reveal>
+    <p class="eyebrow">Styled together</p>
+    <div class="rule mt-4 mb-6 w-[56px]"></div>
+    <h2 id="ctl-h" class="h-sec font-display">Complete the look</h2>
+  </div>
+  <div class="grid lg:grid-cols-3 gap-6" data-stagger>
+    <a href="product-listing.html" class="tile aspect-[4/3] lg:aspect-auto lg:min-h-[380px] group lg:col-span-2" data-reveal>
+      <img class="zoom" src="https://images.unsplash.com/photo-1593062096033-9a26b09da705?w=1400&q=80&auto=format&fit=crop" alt="A quiet desk with a laptop under a warm lamp" loading="lazy" decoding="async" width="1400" height="900">
+      <div class="tile-veil"></div>
+      <div class="absolute inset-x-0 bottom-0 p-8 md:p-10">
+        <p class="text-[10px] tracking-[.22em] uppercase text-white/70">The listening desk</p>
+        <h3 class="font-display text-white text-[28px] md:text-[34px] mt-2">Workspace collection</h3>
+        <span class="mt-5 inline-flex items-center gap-2 text-white text-[11px] tracking-[.16em] uppercase">
+          Shop the room
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg>
+        </span>
+      </div>
+    </a>
+    <a href="product-listing.html" class="tile aspect-[4/3] lg:aspect-auto group" data-reveal>
+      <img class="zoom" src="https://images.unsplash.com/photo-1615529182904-14819c35db37?w=900&q=80&auto=format&fit=crop" alt="A warm living room lit by woven pendant lamps" loading="lazy" decoding="async" width="900" height="900">
+      <div class="tile-veil"></div>
+      <div class="absolute inset-x-0 bottom-0 p-8">
+        <p class="text-[10px] tracking-[.22em] uppercase text-white/70">Pairs well</p>
+        <h3 class="font-display text-white text-[24px] mt-2">The listening room</h3>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- ============================ RECENTLY VIEWED =========================== -->
+<section class="shell section--tight" aria-labelledby="rv-h">
+  <div class="flex items-end justify-between gap-6 mb-10" data-reveal>
+    <div>
+      <p class="eyebrow">Your history</p>
+      <div class="rule mt-4 mb-6 w-[56px]"></div>
+      <h2 id="rv-h" class="h-sec font-display">Recently viewed</h2>
+    </div>
+    <div class="hidden sm:flex items-center gap-2.5">
+      <button id="rv-prev" class="page-btn" aria-label="Scroll left">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-left"/></svg>
+      </button>
+      <button id="rv-next" class="page-btn" aria-label="Scroll right">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-right"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div id="rv" class="rail pb-3 -mx-1 px-1" data-reveal>
+    <!--RECENT-->
+  </div>
+</section>

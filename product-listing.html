@@ -1,242 +1,1112 @@
-<!DOCTYPE html><html class="light" lang="en" style=""><head>
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
 <meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>DDGrab Elite | The Collection</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@100..900&amp;family=Libre+Caslon+Text:wght@100..900&amp;display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electronics | DDGrab</title>
+<meta name="description" content="Curated technology crafted for modern living. Shop headphones, laptops, phones and smart home from DDGrab.">
+<meta name="theme-color" content="#FAF9F7">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+<script src="assets/ddgrab.config.js"></script>
+
+<link rel="stylesheet" href="assets/ddgrab.css">
 <style>
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
-        }
-        
-        /* Custom Scrollbar for Quiet Luxury */
-        ::-webkit-scrollbar {
-            width: 4px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #f8f9ff;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #d8dadc;
-            border-radius: 2px;
-        }
-
-        .bento-grid {
-            display: grid;
-            grid-template-columns: repeat(12, 1fr);
-            gap: 16px;
-        }
-
-        .product-card-hover {
-            transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-        .product-card-hover:hover {
-            transform: translateY(-4px);
-        }
-
-        .silent-sidebar {
-            scrollbar-width: none;
-            -ms-overflow-style: none;
-        }
-        .silent-sidebar::-webkit-scrollbar {
-            display: none;
-        }
-    
-        /* Mobile responsiveness */
-        html { overflow-x: hidden; }
-        body { overflow-x: hidden; }
-        .mobile-nav-scroll {
-            -webkit-overflow-scrolling: touch;
-            scrollbar-width: none;
-        }
-        .mobile-nav-scroll::-webkit-scrollbar { display: none; }
-        @media (max-width: 767px) {
-            .hide-mobile { display: none !important; }
-            .hero-promo-badges { display: none !important; }
-            .hero-arrows { display: none !important; }
-        }
-
-    </style>
-<script id="tailwind-config">
-        tailwind.config = {
-          darkMode: "class",
-          theme: {
-            extend: {
-              "colors": {
-                      "error": "#ba1a1a",
-                      "on-secondary-fixed": "#191c1e",
-                      "surface-container": "#e5eeff",
-                      "surface-container-highest": "#d3e4fe",
-                      "on-primary-fixed": "#131b2e",
-                      "surface": "#f8f9ff",
-                      "secondary-fixed": "#e1e3e5",
-                      "on-error-container": "#93000a",
-                      "surface-bright": "#f8f9ff",
-                      "on-tertiary-fixed-variant": "#444749",
-                      "on-primary-fixed-variant": "#3f465c",
-                      "on-tertiary-fixed": "#191c1e",
-                      "on-primary": "#ffffff",
-                      "on-error": "#ffffff",
-                      "tertiary-container": "#191c1e",
-                      "on-tertiary": "#ffffff",
-                      "on-secondary-fixed-variant": "#444749",
-                      "tertiary-fixed-dim": "#c4c7c9",
-                      "outline": "#76777d",
-                      "inverse-surface": "#213145",
-                      "surface-container-low": "#eff4ff",
-                      "surface-tint": "#565e74",
-                      "on-secondary": "#ffffff",
-                      "secondary-fixed-dim": "#c4c7c9",
-                      "on-surface": "#0b1c30",
-                      "primary-container": "#131b2e",
-                      "on-background": "#0b1c30",
-                      "surface-variant": "#d3e4fe",
-                      "surface-dim": "#cbdbf5",
-                      "primary-fixed": "#dae2fd",
-                      "error-container": "#ffdad6",
-                      "secondary": "#5c5f61",
-                      "on-tertiary-container": "#818486",
-                      "tertiary": "#000000",
-                      "inverse-on-surface": "#eaf1ff",
-                      "primary": "#000000",
-                      "on-primary-container": "#7c839b",
-                      "background": "#f8f9ff",
-                      "inverse-primary": "#bec6e0",
-                      "surface-container-high": "#dce9ff",
-                      "on-surface-variant": "#45464d",
-                      "tertiary-fixed": "#e0e3e5",
-                      "on-secondary-container": "#626567",
-                      "surface-container-lowest": "#ffffff",
-                      "secondary-container": "#e1e3e5",
-                      "outline-variant": "#c6c6cd",
-                      "primary-fixed-dim": "#bec6e0"
-              },
-              "borderRadius": {
-                      "DEFAULT": "0.125rem",
-                      "lg": "0.25rem",
-                      "xl": "0.5rem",
-                      "full": "0.75rem"
-              },
-              "spacing": {
-                      "unit": "4px",
-                      "margin-desktop": "64px",
-                      "gutter": "24px",
-                      "bento-gap": "16px",
-                      "margin-mobile": "20px"
-              },
-              "fontFamily": {
-                      "body-lg": ["DM Sans"],
-                      "headline-lg-mobile": ["Libre Caslon Text"],
-                      "display-lg": ["Libre Caslon Text"],
-                      "body-md": ["DM Sans"],
-                      "label-md": ["DM Sans"],
-                      "label-caps": ["DM Sans"],
-                      "headline-md": ["Libre Caslon Text"],
-                      "headline-lg": ["Libre Caslon Text"]
-              },
-              "fontSize": {
-                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
-                      "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "400"}],
-                      "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
-                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
-                      "label-md": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}],
-                      "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "500"}],
-                      "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "400"}],
-                      "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "400"}]
-              }
-            },
-          },
-        }
-      </script>
+  #grid.list-view{grid-template-columns:1fr;gap:20px}
+  #grid.list-view .pcard{flex-direction:row;padding:16px}
+  #grid.list-view .pcard .frame{flex:0 0 210px;width:210px;aspect-ratio:1;margin-bottom:0}
+  #grid.list-view .pcard .pbody{padding-left:28px;justify-content:center}
+  #grid.list-view .pcard .pcta{max-width:230px}
+  #grid.list-view .pcard .clamp2{-webkit-line-clamp:3;line-clamp:3}
+  @media(max-width:700px){
+    #grid.list-view .pcard{flex-direction:column}
+    #grid.list-view .pcard .frame{width:100%;flex:none;aspect-ratio:4/5;margin-bottom:20px}
+    #grid.list-view .pcard .pbody{padding-left:0}
+    #grid.list-view .pcard .pcta{max-width:none}
+  }
+  @media(max-width:1023px){
+    #filters.filters-open{position:fixed;inset:0;z-index:80;display:block;overflow-y:auto;
+      background:var(--canvas);padding:20px}
+    #filters.filters-open .lux{box-shadow:none}
+  }
+</style>
 </head>
-<body class="bg-surface text-on-surface font-body-md selection:bg-primary-container selection:text-white">
-<!-- TopNavBar -->
-<header class="bg-surface border-b border-secondary-fixed sticky top-0 z-50"><div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop"><!-- Row 1 --><div class="flex items-center justify-between py-3 md:py-4 gap-3 md:gap-8 flex-wrap md:flex-nowrap"><div class="h-10 w-auto flex-shrink-0"><a href="index.html" class="block h-full"><img alt="DDGrab Elite Logo" class="h-full w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIDNbFHOeEh7JmU8Umalb5OkE80SlhI9WqGIVkt1KJgQaKYnwygcRZlCDeMnwQF7sMn06VtMQ9otUKnBJPgr8uFb8uesspjSvcf8RfCVtZvlvbKRYqxnVAABp3Pl_-VVneZJJwmpKqEPwkJLz89IZGBKrlaoDhkQaxA9kKs36yLhXu-emZy4z1MEKWQsHybfTMEBm5I-nWdD1Zi2nA-91zfvb-GcpKYjAOsTB_KtwjZc37Tx8v6uapon4C8s3qvyxbcg"></a></div><div class="hidden md:flex items-center gap-2 cursor-pointer group ml-4"><span class="material-symbols-outlined text-secondary group-hover:text-primary transition-colors">location_on</span><div class="flex flex-col leading-tight"><span class="text-[10px] text-outline font-label-caps">Deliver to</span><span class="text-label-md font-bold text-primary">Mumbai 400001</span></div></div><div class="flex-1 min-w-[200px] order-3 md:order-none basis-full md:basis-auto relative flex items-center h-11 md:h-12 bg-surface-container-low border border-outline-variant rounded-full px-2 transition-all focus-within:bg-white focus-within:ring-1 focus-within:ring-primary focus-within:shadow-md"><div class="hidden sm:flex items-center gap-1 px-4 border-r border-outline-variant/30 cursor-pointer hover:text-primary transition-colors"><span class="text-label-md whitespace-nowrap">All Categories</span><span class="material-symbols-outlined text-[18px]">expand_more</span></div><input class="flex-1 bg-transparent border-none px-4 py-2 text-label-md focus:ring-0 placeholder:text-outline" placeholder="Search products, brands and categories" type="text"><button class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary hover:opacity-90 transition-opacity"><span class="material-symbols-outlined text-[20px]">search</span></button></div><div class="flex items-center gap-3 md:gap-6 flex-shrink-0"><button class="cursor-pointer hover:opacity-70 transition-opacity flex items-center gap-1"><span class="material-symbols-outlined">person</span><span class="hidden lg:block text-label-md">Account</span></button><button class="cursor-pointer hover:opacity-70 transition-opacity flex items-center gap-1"><span class="material-symbols-outlined">favorite</span><span class="hidden lg:block text-label-md">Wishlist</span></button><button class="cursor-pointer hover:opacity-70 transition-opacity flex items-center gap-1"><span class="material-symbols-outlined">shopping_bag</span><span class="hidden lg:block text-label-md">Cart</span></button><button class="lg:hidden cursor-pointer hover:opacity-70 transition-opacity"><span class="material-symbols-outlined">menu</span></button></div></div><!-- Row 2 --><nav class="flex items-center gap-5 md:gap-6 py-3 border-t border-secondary-fixed overflow-x-auto mobile-nav-scroll whitespace-nowrap"><a class="font-body-md text-label-md whitespace-nowrap text-primary border-b border-primary" href="product-listing.html">Electronics</a><a class="font-body-md text-label-md whitespace-nowrap text-on-surface-variant hover:text-primary transition-colors" href="product-listing.html">Home Appliances</a><a class="font-body-md text-label-md whitespace-nowrap text-on-surface-variant hover:text-primary transition-colors" href="product-listing.html">Kitchen Appliances</a><a class="font-body-md text-label-md whitespace-nowrap text-on-surface-variant hover:text-primary transition-colors" href="product-listing.html">Furniture</a><a class="font-body-md text-label-md whitespace-nowrap text-on-surface-variant hover:text-primary transition-colors" href="product-listing.html">Beauty</a><a class="font-body-md text-label-md whitespace-nowrap text-on-surface-variant hover:text-primary transition-colors" href="product-listing.html">Fashion</a><a class="font-body-md text-label-md whitespace-nowrap text-on-surface-variant hover:text-primary transition-colors" href="product-listing.html">Kids</a><a class="font-body-md text-label-md whitespace-nowrap text-on-surface-variant hover:text-primary transition-colors" href="product-listing.html">Offers Zone</a></nav></div></header>
-<main class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-6 md:py-12">
-<!-- Editorial Header -->
-<div class="mb-8"><nav class="flex items-center gap-2 text-label-caps text-outline mb-4"><a href="index.html" class="hover:text-primary">Home</a><span class="material-symbols-outlined text-[14px]">chevron_right</span><span class="text-secondary">Electronics</span></nav><div class="flex flex-col md:flex-row md:items-end justify-between gap-4"><div class="space-y-1"><h1 class="font-headline-md text-headline-md text-primary">Electronics</h1><p class="text-label-md text-outline">Showing 1 – 8 of 128 products</p></div><div class="relative flex items-center gap-2 border border-outline-variant px-4 py-2 cursor-pointer hover:border-primary transition-colors"><span class="text-label-md text-secondary">Sort by:</span><span class="text-label-md font-medium text-primary">Relevance</span><span class="material-symbols-outlined text-[18px]">expand_more</span></div></div></div>
-<div class="flex flex-wrap items-center gap-3 mb-8"><div class="flex items-center gap-2 bg-secondary-container px-3 py-1.5 rounded-full"><span class="text-label-md text-on-secondary-container">Electronics</span><button class="material-symbols-outlined text-[16px] hover:text-error">close</button></div><div class="flex items-center gap-2 bg-secondary-container px-3 py-1.5 rounded-full"><span class="text-label-md text-on-secondary-container">Under ₹50,000</span><button class="material-symbols-outlined text-[16px] hover:text-error">close</button></div><button class="text-label-md text-primary font-medium hover:underline ml-2">Clear all</button></div><div class="lg:hidden mb-4"><button type="button" class="w-full flex items-center justify-center gap-2 border border-outline-variant py-3 text-label-md font-medium"><span class="material-symbols-outlined text-[18px]">tune</span> Filters &amp; Sort</button></div>
-<div class="flex gap-gutter">
-<!-- Silent Sidebar Filter -->
-<aside class="hidden lg:block w-64 flex-shrink-0 silent-sidebar sticky top-32 h-[calc(100vh-160px)] overflow-y-auto"><div class="space-y-10"><div><h4 class="font-label-caps text-label-caps text-primary mb-6 tracking-widest">CATEGORY</h4><ul class="space-y-3 font-body-md text-on-surface-variant"><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Televisions <span class="text-[10px] text-outline">128</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Refrigerators <span class="text-[10px] text-outline">86</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Washing Machines <span class="text-[10px] text-outline">74</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Air Conditioners <span class="text-[10px] text-outline">62</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Laptops <span class="text-[10px] text-outline">95</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Mobiles &amp; Tablets <span class="text-[10px] text-outline">140</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Kitchen Appliances <span class="text-[10px] text-outline">112</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Audio &amp; Headphones <span class="text-[10px] text-outline">88</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Furniture <span class="text-[10px] text-outline">54</span></a></li><li class=""><a class="hover:text-primary transition-colors flex justify-between items-center" href="#">Beauty &amp; Grooming <span class="text-[10px] text-outline">67</span></a></li></ul></div><div><h4 class="font-label-caps text-label-caps text-primary mb-6 tracking-widest">COLOR</h4><div class="flex flex-wrap gap-3"><button class="w-6 h-6 rounded-full bg-black border border-outline-variant" title="Black"></button><button class="w-6 h-6 rounded-full bg-white border border-outline-variant" title="White"></button><button class="w-6 h-6 rounded-full bg-[#e1e3e5] border border-outline-variant" title="Silver"></button><button class="w-6 h-6 rounded-full bg-[#5c5f61] border border-outline-variant" title="Grey"></button><button class="w-6 h-6 rounded-full bg-[#707070] border border-outline-variant" title="Space Grey"></button><button class="w-6 h-6 rounded-full bg-[#c0c0c0] border border-outline-variant" title="Stainless Steel"></button><button class="w-6 h-6 rounded-full bg-[#0000ff] border border-outline-variant" title="Blue"></button><button class="w-6 h-6 rounded-full bg-[#f5f5dc] border border-outline-variant" title="Beige"></button><button class="w-6 h-6 rounded-full bg-[#a0522d] border border-outline-variant" title="Wood Finish"></button><button class="w-6 h-6 rounded-full bg-[#b76e79] border border-outline-variant" title="Rose Gold"></button></div></div><div><h4 class="font-label-caps text-label-caps text-primary mb-6 tracking-widest">PRICE RANGE</h4><div class="space-y-4"><input class="w-full accent-primary h-1 bg-secondary-fixed rounded-full appearance-none" type="range"><div class="flex justify-between text-label-md text-secondary"><span class="">₹499</span><span class="">₹2,50,000+</span></div></div></div><div><h4 class="font-label-caps text-label-caps text-primary mb-6 tracking-widest">BRAND</h4><ul class="space-y-3 font-body-md text-on-surface-variant"><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Samsung</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> LG</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Sony</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Whirlpool</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Godrej</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Haier</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Bosch</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> IFB</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Voltas</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Philips</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Prestige</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Bajaj</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> HP</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Dell</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> Lenovo</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> boAt</label></li></ul></div><div><h4 class="font-label-caps text-label-caps text-primary mb-6 tracking-widest">DISCOUNT</h4><ul class="space-y-3 font-body-md text-on-surface-variant"><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> 10% and above</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> 25% and above</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> 40% and above</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> 50% and above</label></li><li class=""><label class="flex items-center gap-3 cursor-pointer"><input class="rounded-none border-secondary-fixed text-primary focus:ring-0" type="checkbox"> 60% and above</label></li></ul></div></div></aside>
-<!-- High-Density Grid -->
-<div class="flex-grow">
-<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-gutter"><a href="product-detail.html" class="bg-surface-container-lowest border border-secondary-fixed p-2.5 sm:p-4 product-card-hover group relative flex flex-col no-underline text-inherit"><div class="absolute top-3 right-3 z-10"><span class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></span></div><div class="aspect-[3/4] bg-surface-container mb-4 overflow-hidden relative"><img alt="Samsung TV" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJnT3fPhQzN3KDZNuLYde__YRNViTEG72q2ideLGRz6mY1-kRY6m0-jkh2GXBkvvFtult-KNjgJ7UGQWmJrn3snF627m-wxoiDzFqS3yE4RzZFlpZZiwyMGxWuQzIt7cWStaI1PYCX16AxfbGdfxHOJbWIIULBWQDmqKABh7zG_A3M8sznuJK7jHuKdR_d_YOo3eVeUjL4oy8OXbNSbmFawfTrmiF8woMe2jQXEKC7ZCxl31BiSHV8"></div><div class="space-y-1 flex-grow"><span class="text-[10px] text-secondary font-label-caps tracking-widest">TELEVISIONS</span><h4 class="font-medium text-primary text-body-md truncate">Samsung 55" Crystal 4K Ultra HD Smart TV</h4><div class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px] fill-1">star</span><span class="text-[12px] font-medium">4.5</span><span class="text-[12px] text-outline">(890)</span></div><div class="flex items-center gap-2 mt-2"><span class="font-medium text-primary">₹41,990</span><span class="text-outline line-through text-[12px]">₹51,990</span><span class="text-error text-[12px]">(19% OFF)</span></div></div><span class="mt-4 w-full py-2 border border-secondary-fixed/50 text-secondary text-label-caps tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>ADD TO BAG</span></a><a href="product-detail.html" class="bg-surface-container-lowest border border-secondary-fixed p-2.5 sm:p-4 product-card-hover group relative flex flex-col no-underline text-inherit"><div class="absolute top-3 right-3 z-10"><span class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></span></div><div class="aspect-[3/4] bg-surface-container mb-4 overflow-hidden relative"><img alt="LG Refrigerator" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-H4oMZlpv4yT7L5I18Uw8h_WsKgCXq_dofG7MeRS3g9GOSj-_ZqJLaL61hTYm5t0gTMoTo4YtILcsKGkQQciraYVSISIaytMoK29FoqOGqbIeomtlQvXSirGco1xwvs_htoLJqO2m3XGfJxZBN6FXU9pOGkHagfUec7QtnMWAzEcqQzoYGzreX_i3Xko0qGIQBupXZG7jSCpZMlZJhe7u2UXkC6KUdKKN-jJcZQIxZxAh-I8SrZA7"></div><div class="space-y-1 flex-grow"><span class="text-[10px] text-secondary font-label-caps tracking-widest">REFRIGERATORS</span><h4 class="font-medium text-primary text-body-md truncate">LG 260L 3 Star Frost-Free Double Door Refrigerator</h4><div class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px] fill-1">star</span><span class="text-[12px] font-medium">4.6</span><span class="text-[12px] text-outline">(730)</span></div><div class="flex items-center gap-2 mt-2"><span class="font-medium text-primary">₹24,490</span><span class="text-outline line-through text-[12px]">₹31,990</span><span class="text-error text-[12px]">(23% OFF)</span></div></div><span class="mt-4 w-full py-2 border border-secondary-fixed/50 text-secondary text-label-caps tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>ADD TO BAG</span></a><a href="product-detail.html" class="bg-surface-container-lowest border border-secondary-fixed p-2.5 sm:p-4 product-card-hover group relative flex flex-col no-underline text-inherit"><div class="absolute top-3 right-3 z-10"><span class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></span></div><div class="aspect-[3/4] bg-surface-container mb-4 overflow-hidden relative"><img alt="IFB Washing Machine" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhGeL3dkA8q8McW4vCnOFYF3CoCcCNdbnRuI72ZLgzlkRcbBNgBDNCtqGlQG2tPTQiQt77-oaaeKBkT2lftuRrsKEHzWry8VpmWxk9tgqLVyPxb9Z7p87EYeroYNj-GFw0kIk6uxGDBpMUfQ4UngnzwgHJ-fyC83LgM4tr_RHCHB1WZHrDiDuhRHTDCGEUdg7fYLbCjd4236VgQk8Y-h11BVoCI__O-r8DNICuHCqAg-Y_99FREx1_"></div><div class="space-y-1 flex-grow"><span class="text-[10px] text-secondary font-label-caps tracking-widest">WASHING MACHINES</span><h4 class="font-medium text-primary text-body-md truncate">IFB 7 Kg Fully Automatic Front Load Washing Machine</h4><div class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px] fill-1">star</span><span class="text-[12px] font-medium">4.4</span><span class="text-[12px] text-outline">(612)</span></div><div class="flex items-center gap-2 mt-2"><span class="font-medium text-primary">₹28,990</span><span class="text-outline line-through text-[12px]">₹38,490</span><span class="text-error text-[12px]">(25% OFF)</span></div></div><span class="mt-4 w-full py-2 border border-secondary-fixed/50 text-secondary text-label-caps tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>ADD TO BAG</span></a><a href="product-detail.html" class="bg-surface-container-lowest border border-secondary-fixed p-2.5 sm:p-4 product-card-hover group relative flex flex-col no-underline text-inherit"><div class="absolute top-3 right-3 z-10"><span class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></span></div><div class="aspect-[3/4] bg-surface-container mb-4 overflow-hidden relative"><img alt="Voltas AC" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuQSFPGcA_U12LIm9annWYjLNNFaTrkrTinYDjyVoqc6JsxctoW5AyDl_3RO5zk1CewTW-3gT87r2k1JEbylFg97eIJGf4UgSbMULK_yoJ2IQwyGyc1wllLdZUaScP8ld-Ftn95oc3ZYB5Eeta-VxjXSyJJW8RN2Ku9V1L23yWdM-KwXm14QAKVRkMGiq_L-8u2quJeiVBqC1dWCxOhJXamfnsSOL4xHgDdJhvDvJs2qXJqbYHZzxn"></div><div class="space-y-1 flex-grow"><span class="text-[10px] text-secondary font-label-caps tracking-widest">AIR CONDITIONERS</span><h4 class="font-medium text-primary text-body-md truncate">Voltas 1.5 Ton 3 Star Inverter Split AC</h4><div class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px] fill-1">star</span><span class="text-[12px] font-medium">4.3</span><span class="text-[12px] text-outline">(1.2K)</span></div><div class="flex items-center gap-2 mt-2"><span class="font-medium text-primary">₹33,499</span><span class="text-outline line-through text-[12px]">₹45,990</span><span class="text-error text-[12px]">(27% OFF)</span></div></div><span class="mt-4 w-full py-2 border border-secondary-fixed/50 text-secondary text-label-caps tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>ADD TO BAG</span></a><a href="product-detail.html" class="bg-surface-container-lowest border border-secondary-fixed p-2.5 sm:p-4 product-card-hover group relative flex flex-col no-underline text-inherit"><div class="absolute top-3 right-3 z-10"><span class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></span></div><div class="aspect-[3/4] bg-surface-container mb-4 overflow-hidden relative"><img alt="HP Laptop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACRCgI-9WySxZso3DSWODnUWu_ulLQAXKkQ11scu9Xgn81lseAOFUGcZgeP0mqMWPVYDVn3umbadoclhOG98O_XUfcT2Xu18WQgVSxmbvDNCN7Z6k9mkwOD03-dbRvPLXfr3MQ2FsMA0YsM_34CMreAykPJGEL4XHLlsRwD8kHhp9NeZguB_5yC5InaTODKjs9ExF1qgt_KcY-UZC_5_Y6PFwEJsxfngV8ACtaD0b0pTzUdYBrebAX"></div><div class="space-y-1 flex-grow"><span class="text-[10px] text-secondary font-label-caps tracking-widest">LAPTOPS</span><h4 class="font-medium text-primary text-body-md truncate">HP Pavilion 15, 12th Gen Intel Core i5 Laptop</h4><div class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px] fill-1">star</span><span class="text-[12px] font-medium">4.3</span><span class="text-[12px] text-outline">(1.1K)</span></div><div class="flex items-center gap-2 mt-2"><span class="font-medium text-primary">₹56,990</span><span class="text-outline line-through text-[12px]">₹70,990</span><span class="text-error text-[12px]">(20% OFF)</span></div></div><span class="mt-4 w-full py-2 border border-secondary-fixed/50 text-secondary text-label-caps tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>ADD TO BAG</span></a><a href="product-detail.html" class="bg-surface-container-lowest border border-secondary-fixed p-2.5 sm:p-4 product-card-hover group relative flex flex-col no-underline text-inherit"><div class="absolute top-3 right-3 z-10"><span class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></span></div><div class="aspect-[3/4] bg-surface-container mb-4 overflow-hidden relative"><img alt="boAt Headphones" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDSLGXiAVQhM7nD7lA-afuWRvfooXfPtHn_OSmvUkXnl1xAlYjTfHkRrb1wBOEmxmcHLomzSxUzWNWHUf55Ws_RJUfGiX8gxIEELVQkfohhZlzgcMGu7aG9WhzkIxHIKl9-fiYLWGRdN-uGPUBYL4Cggjjs1UdvjiQkJXuSdYdkfI5SVGSr9uStwXuT_GQ2zhu-uRM9VMKa75w_QbUxEFDA0q5ylti2ARBicB9HjjaQvAadRid4o7J"></div><div class="space-y-1 flex-grow"><span class="text-[10px] text-secondary font-label-caps tracking-widest">AUDIO &amp; HEADPHONES</span><h4 class="font-medium text-primary text-body-md truncate">boAt Rockerz 550 Over-Ear Bluetooth Headphones</h4><div class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px] fill-1">star</span><span class="text-[12px] font-medium">4.2</span><span class="text-[12px] text-outline">(18K)</span></div><div class="flex items-center gap-2 mt-2"><span class="font-medium text-primary">₹1,799</span><span class="text-outline line-through text-[12px]">₹4,990</span><span class="text-error text-[12px]">(64% OFF)</span></div></div><span class="mt-4 w-full py-2 border border-secondary-fixed/50 text-secondary text-label-caps tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>ADD TO BAG</span></a><a href="product-detail.html" class="bg-surface-container-lowest border border-secondary-fixed p-2.5 sm:p-4 product-card-hover group relative flex flex-col no-underline text-inherit"><div class="absolute top-3 right-3 z-10"><span class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></span></div><div class="aspect-[3/4] bg-surface-container mb-4 overflow-hidden relative"><img alt="Philips Air Fryer" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ-XlzG3zdDZm-fGGPmxZsl11dtoRxKOHIheZBDiiURnURwYW8ehQCc5qtAoHXxqS7wHotoZBzGQYLyK5JB77Ft5S5p_qve2D3Ig8cG6gOYQiow5fWwXmpceB2lTa-bv3WIZhFJYXPCpk5JlkyJJLnvDV26-92_v4-r2TE-f2_6B7hN3NnN4jGgWrkg8tRwejAXy_1T2WWKISQlqL5_cxpeQbyAxFKW1s-mbAYIwv-XFENcvtRMUSJ"></div><div class="space-y-1 flex-grow"><span class="text-[10px] text-secondary font-label-caps tracking-widest">KITCHEN APPLIANCES</span><h4 class="font-medium text-primary text-body-md truncate">Philips 4.1L Digital Air Fryer HD9252</h4><div class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px] fill-1">star</span><span class="text-[12px] font-medium">4.5</span><span class="text-[12px] text-outline">(3.4K)</span></div><div class="flex items-center gap-2 mt-2"><span class="font-medium text-primary">₹8,495</span><span class="text-outline line-through text-[12px]">₹12,995</span><span class="text-error text-[12px]">(35% OFF)</span></div></div><span class="mt-4 w-full py-2 border border-secondary-fixed/50 text-secondary text-label-caps tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>ADD TO BAG</span></a><a href="product-detail.html" class="bg-surface-container-lowest border border-secondary-fixed p-2.5 sm:p-4 product-card-hover group relative flex flex-col no-underline text-inherit"><div class="absolute top-3 right-3 z-10"><span class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></span></div><div class="aspect-[3/4] bg-surface-container mb-4 overflow-hidden relative"><img alt="Prestige Mixer" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkR-yEQWKVrGKiup2nIXl1sdJwTtV6jndum_f1BhlEH3gcv0nudLjPzkUqCC944DF5PLcCY92Ui4WrdOD3sVf-EV6luPCUzL8abbw5ehfdZzfl48T6khkk9aD-IsFq-hsPHBX_exrCNoJVx9j0OFC_VO1q6MHly-0_bm-GLxbYcx6AQAtUa3UjqhlN16gRfWKW_EoENo_9_fge5HqI0yKTYEukqkLCSN3aUe5LZxyePqL1CsBVP6b0"></div><div class="space-y-1 flex-grow"><span class="text-[10px] text-secondary font-label-caps tracking-widest">KITCHEN APPLIANCES</span><h4 class="font-medium text-primary text-body-md truncate">Prestige 750W Mixer Grinder with 3 Jars</h4><div class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px] fill-1">star</span><span class="text-[12px] font-medium">4.4</span><span class="text-[12px] text-outline">(2.1K)</span></div><div class="flex items-center gap-2 mt-2"><span class="font-medium text-primary">₹3,299</span><span class="text-outline line-through text-[12px]">₹5,145</span><span class="text-error text-[12px]">(36% OFF)</span></div></div><span class="mt-4 w-full py-2 border border-secondary-fixed/50 text-secondary text-label-caps tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>ADD TO BAG</span></a></div>
-<!-- Pagination -->
+
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ icon sprite (Lucide-style, 24px grid, 1.5 stroke) ============ -->
+<!-- Lucide-style icon sprite (24px grid, 1.5 stroke). Shared across all pages. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+ <defs>
+  <g id="i-search"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></g>
+  <g id="i-bag"><path class="bag-body" d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></g>
+  <g id="i-heart"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <g id="i-user"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></g>
+  <g id="i-chev"><path d="m6 9 6 6 6-6"/></g>
+  <g id="i-menu"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></g>
+  <g id="i-close"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></g>
+  <g id="i-pin"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g>
+  <g id="i-arrow"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g>
+  <g id="i-diag"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></g>
+  <g id="i-star"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01Z"/></g>
+  <g id="i-eye"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></g>
+  <g id="i-compare"><path d="m8 3-4 4 4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></g>
+  <g id="i-shield"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></g>
+  <g id="i-truck"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></g>
+  <g id="i-return"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></g>
+  <g id="i-lock"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g>
+  <g id="i-headset"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></g>
+  <g id="i-spark"><path d="m12 3 2.1 5.9L20 11l-5.9 2.1L12 19l-2.1-5.9L4 11l5.9-2.1Z"/></g>
+  <g id="i-crown"><path d="m2.5 7.5 4.6 3.4L12 4l4.9 6.9 4.6-3.4L19.5 19h-15Z"/><path d="M4.5 22h15"/></g>
+  <g id="i-wallet"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></g>
+  <g id="i-gift"><rect x="2" y="7" width="20" height="5" rx="1"/><path d="M12 22V7"/><path d="M20 12v10H4V12"/><path d="M7.5 7a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></g>
+  <g id="i-check"><path d="M20 6 9 17l-5-5"/></g>
+  <g id="i-award"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></g>
+  <g id="i-phone"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/></g>
+  <g id="i-mail"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></g>
+  <g id="i-quote"><path d="M10 11H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v8a4 4 0 0 1-4 4"/><path d="M20 11h-4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v8a4 4 0 0 1-4 4"/></g>
+  <g id="i-ig"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></g>
+  <g id="i-fb"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z"/></g>
+  <g id="i-x"><path d="M4 4 20 20"/><path d="M20 4 4 20"/></g>
+  <g id="i-yt"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10.5 9 5 3-5 3Z"/></g>
+  <g id="i-pin2"><circle cx="12" cy="12" r="10"/><path d="M9 20c1.5-4 2-6 2-6"/><path d="M9.5 13c-1.5-3 .5-6 3-6s3.5 2 3 4-2 3.5-3.5 3"/></g>
+
+  <!-- added for the listing and detail pages -->
+  <g id="i-filter"><path d="M4 6h16"/><path d="M7 12h10"/><path d="M10 18h4"/></g>
+  <g id="i-grid"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></g>
+  <g id="i-rows"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/></g>
+  <g id="i-left"><path d="m15 18-6-6 6-6"/></g>
+  <g id="i-right"><path d="m9 18 6-6-6-6"/></g>
+  <g id="i-up"><path d="m18 15-6-6-6 6"/></g>
+  <g id="i-share"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4"/><path d="m15.4 6.5-6.8 4"/></g>
+  <g id="i-plus"><path d="M5 12h14"/><path d="M12 5v14"/></g>
+  <g id="i-minus"><path d="M5 12h14"/></g>
+  <g id="i-expand"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></g>
+  <g id="i-play"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></g>
+  <g id="i-360"><path d="M22 11c0-2.2-4.5-4-10-4S2 8.8 2 11s4.5 4 10 4"/><path d="m12 12 3 3-3 3"/></g>
+  <g id="i-card"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20"/></g>
+  <g id="i-calendar"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4"/><path d="M16 3v4"/><path d="M3 11h18"/></g>
+  <g id="i-package"><path d="m12 2 9 5v10l-9 5-9-5V7Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 12v10"/></g>
+  <g id="i-wrench"><path d="M17.7 6.3a4.5 4.5 0 0 1-5.9 5.9l-6.2 6.2a2.2 2.2 0 0 1-3.1-3.1l6.2-6.2a4.5 4.5 0 0 1 5.9-5.9l-2.7 2.7 2.1 2.1Z"/></g>
+  <g id="i-leaf"><path d="M11 20A7 7 0 0 1 4 13c0-6 7-10 16-10 0 9-4 16-9 17Z"/><path d="M4 21c2-5 5.5-8.5 10-11"/></g>
+  <g id="i-cpu"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v4"/><path d="M15 2v4"/><path d="M9 18v4"/><path d="M15 18v4"/><path d="M2 9h4"/><path d="M2 15h4"/><path d="M18 9h4"/><path d="M18 15h4"/></g>
+  <g id="i-ruler"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v2.5"/><path d="M11 9v2.5"/><path d="M15 9v2.5"/><path d="M19 9v2.5"/></g>
+  <g id="i-zap"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></g>
+  <g id="i-thumb"><path d="M7 10v11H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1Z"/><path d="M7 10 12 2a2.5 2.5 0 0 1 2.5 3l-.8 3.5H20a2 2 0 0 1 2 2.4l-1.6 8A2 2 0 0 1 18.4 21H7Z"/></g>
+  <g id="i-verified"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-4.5"/></g>
+  <g id="i-nores"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="m8.8 8.8 4.4 4.4"/><path d="m13.2 8.8-4.4 4.4"/></g>
+  <g id="i-percent"><path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></g>
+  <g id="i-layers"><path d="m12 2 9 5-9 5-9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></g>
+  <g id="i-clock"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g>
+  <g id="i-swap"><path d="M3 8h13l-3-3"/><path d="M21 16H8l3 3"/></g>
+ </defs>
+</svg>
+
+<!-- ================================ HEADER ================================ -->
+<header id="hdr" class="site-header sticky top-0 z-50 border-b border-transparent">
+  <div class="shell">
+
+    <!-- utility bar: collapses away once you start scrolling -->
+    <div class="header-util hidden md:flex items-center justify-between text-[11px] tracking-[.14em] uppercase text-ink-soft py-2.5">
+      <button class="navlink inline-flex items-center gap-2 font-medium">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-pin"/></svg>
+        Deliver to <span class="text-ink font-semibold">Mumbai 400001</span>
+      </button>
+      <div class="flex items-center gap-8">
+        <span>Complimentary delivery over &#8377;4,999</span>
+        <span aria-hidden="true" class="w-px h-3 bg-line"></span>
+        <a class="navlink font-medium" href="#elite">DDGrab Elite</a>
+      </div>
+    </div>
+
+    <!-- main bar -->
+    <div class="flex items-center gap-4 md:gap-10 py-4 md:py-5">
+      <a href="index.html" class="shrink-0" aria-label="DDGrab home">
+        <span class="font-display text-[26px] md:text-[30px] tracking-[.02em] leading-none">DDGrab</span>
+      </a>
+
+      <!-- search -->
+      <form class="flex-1 min-w-0 max-w-[620px] relative hidden sm:block" role="search" onsubmit="return false">
+        <label for="q" class="sr-only">Search products, brands and categories</label>
+        <input id="q" type="search" class="field !rounded-full !py-4 !pl-14 !pr-32 !bg-white" placeholder="Search products, brands and categories">
+        <svg class="absolute left-5 top-1/2 -translate-y-1/2 text-ink-soft pointer-events-none" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"/></svg>
+        <button class="btn btn-primary btn-sm !rounded-full absolute right-1.5 top-1.5 bottom-1.5">Search</button>
+      </form>
+
+      <!-- actions -->
+      <div class="flex items-center gap-1 sm:gap-2 md:gap-5 ml-auto shrink-0">
+        <a href="#" class="icon-btn hidden lg:inline-flex flex-col items-center gap-1.5 px-2 text-ink" aria-label="Help and support">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><use href="#i-headset"/></svg>
+          <span class="text-[10px] tracking-[.14em] uppercase text-ink-soft">Help</span>
+        </a>
+        <a href="#" class="icon-btn hidden sm:inline-flex flex-col items-center gap-1.5 px-2 text-ink" aria-label="Account">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><use href="#i-user"/></svg>
+          <span class="text-[10px] tracking-[.14em] uppercase text-ink-soft">Account</span>
+        </a>
+        <a href="#" class="icon-btn inline-flex flex-col items-center gap-1.5 px-2 text-ink" aria-label="Wishlist">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><use href="#i-heart"/></svg>
+          <span class="text-[10px] tracking-[.14em] uppercase text-ink-soft hidden sm:block">Wishlist</span>
+        </a>
+        <a href="#" class="icon-btn inline-flex flex-col items-center gap-1.5 px-2 text-ink relative" aria-label="Cart, 2 items">
+          <span class="relative">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bag"/></svg>
+            <span class="absolute -top-1.5 -right-2 bg-gold text-obsidian text-[9px] font-bold w-[17px] h-[17px] grid place-items-center rounded-full">2</span>
+          </span>
+          <span class="text-[10px] tracking-[.14em] uppercase text-ink-soft hidden sm:block">Cart</span>
+        </a>
+        <button id="mopen" class="lg:hidden p-2 text-ink" aria-label="Open menu" aria-expanded="false" aria-controls="mnav">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- search moves to its own row on phones, where the header bar has no space for it -->
+    <form class="header-searchm sm:hidden pb-4 relative" role="search" onsubmit="return false">
+      <label for="q-mobile" class="sr-only">Search products, brands and categories</label>
+      <input id="q-mobile" type="search" class="field !rounded-full !py-3.5 !pl-12 !bg-white" placeholder="Search products and brands">
+      <svg class="absolute left-4 top-1/2 -translate-y-1/2 text-ink-soft pointer-events-none" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"/></svg>
+    </form>
+
+    <!-- category nav -->
+    <nav class="hidden lg:flex items-center justify-between border-t border-line/70 py-4" aria-label="Departments">
+      <div class="flex items-center gap-9 text-[12px] font-medium tracking-[.13em] uppercase text-ink-soft">
+        <a class="navlink hover:text-ink text-ink" href="product-listing.html" aria-current="page">Electronics</a>
+        <a class="navlink hover:text-ink" href="product-listing.html">Home Appliances</a>
+        <a class="navlink hover:text-ink" href="product-listing.html">Kitchen</a>
+        <a class="navlink hover:text-ink" href="product-listing.html">Furniture</a>
+        <a class="navlink hover:text-ink" href="product-listing.html">Beauty</a>
+        <a class="navlink hover:text-ink" href="product-listing.html">Fashion</a>
+        <a class="navlink hover:text-ink" href="product-listing.html">Kids</a>
+        <a class="navlink hover:text-ink" href="#collections">Collections</a>
+      </div>
+      <a href="#elite" class="navlink inline-flex items-center gap-2 text-[12px] font-semibold tracking-[.13em] uppercase">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.5" stroke-linejoin="round"><use href="#i-crown"/></svg>
+        Elite Membership
+      </a>
+    </nav>
+  </div>
+</header>
+
+<!-- mobile nav -->
+<div id="mnav" class="fixed inset-y-0 right-0 w-[min(88vw,380px)] bg-canvas z-[70] lg:hidden shadow-2xl flex flex-col" role="dialog" aria-modal="true" aria-label="Menu" inert>
+  <div class="flex items-center justify-between px-6 py-5 border-b border-line">
+    <span class="font-display text-2xl">DDGrab</span>
+    <button id="mclose" class="p-2" aria-label="Close menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><use href="#i-close"/></svg>
+    </button>
+  </div>
+  <nav class="flex-1 overflow-y-auto px-6 py-8 flex flex-col gap-6 text-[15px]">
+    <a class="navlink w-fit" href="product-listing.html">Electronics</a>
+    <a class="navlink w-fit" href="product-listing.html">Home Appliances</a>
+    <a class="navlink w-fit" href="product-listing.html">Kitchen</a>
+    <a class="navlink w-fit" href="product-listing.html">Furniture</a>
+    <a class="navlink w-fit" href="product-listing.html">Beauty</a>
+    <a class="navlink w-fit" href="product-listing.html">Fashion</a>
+    <a class="navlink w-fit" href="product-listing.html">Kids</a>
+    <a class="navlink w-fit" href="#collections">Collections</a>
+    <a class="navlink w-fit" href="#inspiration">Inspiration</a>
+  </nav>
+  <div class="px-6 py-6 border-t border-line">
+    <a href="#elite" class="btn btn-primary w-full">Become Elite</a>
+  </div>
 </div>
+<div id="scrim" class="fixed inset-0 bg-obsidian/40 z-[60] opacity-0 pointer-events-none transition-opacity duration-500 lg:hidden"></div>
+
+<main id="main">
+<!-- ============================ CATEGORY BANNER ============================ -->
+<section class="shell pt-6" aria-labelledby="cat-title">
+  <div class="relative overflow-hidden rounded-panel h-[300px] md:h-[420px] bg-[#E8E3DA]" data-reveal>
+    <img class="absolute inset-0 w-full h-full object-cover object-[68%_center]"
+         src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=2000&q=80&auto=format&fit=crop"
+         alt="Headphones, a watch and a phone laid out on a pale surface"
+         width="2000" height="1000" fetchpriority="high" decoding="async">
+    <!-- same left-to-right scrim the homepage hero uses, so the two read as one system -->
+    <div class="absolute inset-0" style="background:linear-gradient(98deg,rgba(250,249,247,.97) 0%,rgba(250,249,247,.9) 28%,rgba(250,249,247,.58) 48%,rgba(250,249,247,.12) 70%,rgba(250,249,247,0) 86%)"></div>
+    <div class="relative h-full flex flex-col justify-center px-7 md:px-16 max-w-2xl">
+      <p class="eyebrow enter" style="animation-delay:.05s">Department</p>
+      <div class="rule in mt-4 mb-7 w-[56px] enter" style="animation-delay:.12s"></div>
+      <h1 id="cat-title" class="font-display text-[clamp(36px,4.6vw,64px)] leading-[1.04] tracking-[-.022em] enter" style="animation-delay:.18s">
+        Electronics
+      </h1>
+      <p class="mt-5 text-[16px] md:text-[18px] text-ink/75 leading-relaxed max-w-md enter" style="animation-delay:.28s">
+        Curated technology crafted for modern living.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== BREADCRUMB =============================== -->
+<nav class="shell pt-10" aria-label="Breadcrumb">
+  <ol class="crumb flex items-center gap-2.5">
+    <li><a href="index.html">Home</a></li>
+    <li aria-hidden="true" class="text-ink-soft/50">/</li>
+    <li><span aria-current="page" class="text-ink">Electronics</span></li>
+  </ol>
+</nav>
+
+<!-- =============================== TOOLBAR ================================ -->
+<div class="shell pt-8">
+  <div class="flex flex-wrap items-center justify-between gap-5 pb-7 border-b border-line">
+    <p class="text-[14px] text-ink-soft">
+      Showing <span id="shown" class="text-ink font-medium">11</span> of
+      <span class="text-ink font-medium">128</span> products
+    </p>
+
+    <div class="flex items-center gap-3">
+      <!-- mobile filter trigger -->
+      <button id="fopen" class="btn btn-ghost btn-sm lg:hidden" aria-expanded="false" aria-controls="filters">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><use href="#i-filter"/></svg>
+        Filters
+      </button>
+
+      <!-- view toggle -->
+      <div class="hidden sm:flex items-center gap-1 p-1 rounded-btn border border-line bg-white" role="group" aria-label="Layout">
+        <button id="v-grid" class="w-9 h-9 rounded-[10px] grid place-items-center bg-ink text-white transition-colors duration-300" aria-pressed="true" aria-label="Grid view">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="#i-grid"/></svg>
+        </button>
+        <button id="v-list" class="w-9 h-9 rounded-[10px] grid place-items-center text-ink-soft hover:text-ink transition-colors duration-300" aria-pressed="false" aria-label="List view">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="#i-rows"/></svg>
+        </button>
+      </div>
+
+      <!-- sort -->
+      <div class="relative">
+        <button id="sort-btn" class="btn btn-ghost btn-sm !rounded-full" aria-haspopup="listbox" aria-expanded="false">
+          <span class="text-ink-soft font-normal">Sort</span>
+          <span id="sort-label" class="font-semibold">Recommended</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+        </button>
+        <ul id="sort-menu" role="listbox" aria-label="Sort products" hidden
+            class="absolute right-0 mt-2 w-[248px] bg-white border border-line rounded-card shadow-soft p-2 z-30">
+          <li role="option" tabindex="0" aria-selected="true"  data-sort="recommended" class="px-4 py-2.5 rounded-[10px] text-[13.5px] cursor-pointer hover:bg-canvas transition-colors duration-200">Recommended</li>
+          <li role="option" tabindex="0" aria-selected="false" data-sort="newest"      class="px-4 py-2.5 rounded-[10px] text-[13.5px] cursor-pointer hover:bg-canvas transition-colors duration-200">Newest</li>
+          <li role="option" tabindex="0" aria-selected="false" data-sort="arrivals"    class="px-4 py-2.5 rounded-[10px] text-[13.5px] cursor-pointer hover:bg-canvas transition-colors duration-200">Newest arrivals</li>
+          <li role="option" tabindex="0" aria-selected="false" data-sort="bestselling" class="px-4 py-2.5 rounded-[10px] text-[13.5px] cursor-pointer hover:bg-canvas transition-colors duration-200">Best selling</li>
+          <li role="option" tabindex="0" aria-selected="false" data-sort="rated"       class="px-4 py-2.5 rounded-[10px] text-[13.5px] cursor-pointer hover:bg-canvas transition-colors duration-200">Highest rated</li>
+          <li role="option" tabindex="0" aria-selected="false" data-sort="asc"         class="px-4 py-2.5 rounded-[10px] text-[13.5px] cursor-pointer hover:bg-canvas transition-colors duration-200">Price, low to high</li>
+          <li role="option" tabindex="0" aria-selected="false" data-sort="desc"        class="px-4 py-2.5 rounded-[10px] text-[13.5px] cursor-pointer hover:bg-canvas transition-colors duration-200">Price, high to low</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- active filter chips -->
+  <div id="chipbar" class="flex flex-wrap items-center gap-2.5 pt-7" hidden>
+    <span class="text-[12px] tracking-[.14em] uppercase text-ink-soft mr-1">Filtering by</span>
+    <div id="chips" class="flex flex-wrap items-center gap-2.5"></div>
+    <button id="clear-all" class="ml-1 text-[12.5px] font-semibold underline underline-offset-4 hover:text-ink-soft transition-colors duration-300">Clear all</button>
+  </div>
 </div>
+
+<!-- ============================ FILTERS + GRID ============================= -->
+<div class="shell pt-10 pb-s4">
+  <div class="lg:grid lg:grid-cols-[288px_minmax(0,1fr)] lg:gap-16">
+
+    <!-- ------------------------------ sidebar ------------------------------ -->
+    <aside id="filters" class="hidden lg:block lg:sticky lg:top-[150px] lg:self-start lg:max-h-[calc(100vh-180px)] lg:overflow-y-auto no-bar" aria-label="Filters">
+      <div class="lux !shadow-none p-7">
+        <div class="flex items-center justify-between pb-2">
+          <h2 class="text-[11px] font-semibold tracking-[.2em] uppercase">Refine</h2>
+          <button id="fclose" class="lg:hidden p-1 text-ink-soft" aria-label="Close filters">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><use href="#i-close"/></svg>
+          </button>
+        </div>
+
+        <!-- category -->
+        <div class="acc">
+          <button class="acc-btn js-acc" aria-expanded="true">Category
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+          </button>
+          <div class="acc-body"><div class="acc-inner"><div class="pb-6">
+            <label class="check"><input type="checkbox" class="js-f" data-k="cat" data-v="audio" data-label="Audio"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Audio</span><span class="text-ink-soft/70">4</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="cat" data-v="laptops" data-label="Laptops"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Laptops</span><span class="text-ink-soft/70">2</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="cat" data-v="mobiles" data-label="Mobiles"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Mobiles</span><span class="text-ink-soft/70">2</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="cat" data-v="wearables" data-label="Wearables"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Wearables</span><span class="text-ink-soft/70">2</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="cat" data-v="smart-home" data-label="Smart home"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Smart home</span><span class="text-ink-soft/70">1</span></span></label>
+          </div></div></div>
+        </div>
+
+        <!-- price -->
+        <div class="acc">
+          <button class="acc-btn js-acc" aria-expanded="true">Price
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+          </button>
+          <div class="acc-body"><div class="acc-inner"><div class="pb-6 pt-1">
+            <label for="price" class="sr-only">Maximum price</label>
+            <input id="price" class="range" type="range" min="1000" max="150000" step="1000" value="150000">
+            <div class="flex justify-between text-[13px] text-ink-soft mt-4">
+              <span>&#8377;1,000</span>
+              <span>Up to <span id="price-out" class="text-ink font-medium">&#8377;1,50,000</span></span>
+            </div>
+          </div></div></div>
+        </div>
+
+        <!-- brand -->
+        <div class="acc">
+          <button class="acc-btn js-acc" aria-expanded="true">Brand
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+          </button>
+          <div class="acc-body"><div class="acc-inner"><div class="pb-6">
+            <label class="check"><input type="checkbox" class="js-f" data-k="brand" data-v="apple" data-label="Apple"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Apple</span><span class="text-ink-soft/70">3</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="brand" data-v="samsung" data-label="Samsung"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Samsung</span><span class="text-ink-soft/70">2</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="brand" data-v="sony" data-label="Sony"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Sony</span><span class="text-ink-soft/70">1</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="brand" data-v="bose" data-label="Bose"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Bose</span><span class="text-ink-soft/70">1</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="brand" data-v="philips" data-label="Philips"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Philips</span><span class="text-ink-soft/70">1</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="brand" data-v="hp" data-label="HP"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>HP</span><span class="text-ink-soft/70">1</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="brand" data-v="zenith" data-label="Zenith"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Zenith</span><span class="text-ink-soft/70">1</span></span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="brand" data-v="aura" data-label="Aura"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span class="flex-1 flex justify-between"><span>Aura</span><span class="text-ink-soft/70">1</span></span></label>
+          </div></div></div>
+        </div>
+
+        <!-- colour -->
+        <div class="acc">
+          <button class="acc-btn js-acc" aria-expanded="true">Colour
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+          </button>
+          <div class="acc-body"><div class="acc-inner"><div class="pb-6 flex flex-wrap gap-3.5">
+            <button class="swatch js-colour" style="background:#111111" aria-pressed="false" data-label="Black" aria-label="Filter by black"></button>
+            <button class="swatch js-colour" style="background:#FFFFFF" aria-pressed="false" data-label="White" aria-label="Filter by white"></button>
+            <button class="swatch js-colour" style="background:#D9D5CE" aria-pressed="false" data-label="Sand" aria-label="Filter by sand"></button>
+            <button class="swatch js-colour" style="background:#C8C9CB" aria-pressed="false" data-label="Silver" aria-label="Filter by silver"></button>
+            <button class="swatch js-colour" style="background:#5B5F63" aria-pressed="false" data-label="Graphite" aria-label="Filter by graphite"></button>
+            <button class="swatch js-colour" style="background:#C8A96A" aria-pressed="false" data-label="Gold" aria-label="Filter by gold"></button>
+            <button class="swatch js-colour" style="background:#2E4A6B" aria-pressed="false" data-label="Navy" aria-label="Filter by navy"></button>
+          </div></div></div>
+        </div>
+
+        <!-- discount -->
+        <div class="acc">
+          <button class="acc-btn js-acc" aria-expanded="false">Discount
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+          </button>
+          <div class="acc-body"><div class="acc-inner"><div class="pb-6">
+            <label class="check"><input type="checkbox" class="js-f" data-k="disc" data-v="10" data-label="10% and above"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span>10% and above</span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="disc" data-v="20" data-label="20% and above"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span>20% and above</span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="disc" data-v="30" data-label="30% and above"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span>30% and above</span></label>
+          </div></div></div>
+        </div>
+
+        <!-- rating -->
+        <div class="acc">
+          <button class="acc-btn js-acc" aria-expanded="false">Rating
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+          </button>
+          <div class="acc-body"><div class="acc-inner"><div class="pb-6">
+            <label class="check"><input type="checkbox" class="js-f" data-k="rate" data-v="4.5" data-label="4.5 and above"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span>4.5 and above</span></label>
+            <label class="check"><input type="checkbox" class="js-f" data-k="rate" data-v="4.0" data-label="4.0 and above"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"/></svg></span><span>4.0 and above</span></label>
+          </div></div></div>
+        </div>
+
+        <!-- switches -->
+        <div class="acc">
+          <button class="acc-btn js-acc" aria-expanded="true">Availability
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-chev"/></svg>
+          </button>
+          <div class="acc-body"><div class="acc-inner"><div class="pb-6">
+            <label class="switch text-[14px] text-ink-soft"><span>In stock only</span><input type="checkbox" class="js-f" data-k="stock" data-v="1" data-label="In stock"><span class="track"></span></label>
+            <label class="switch text-[14px] text-ink-soft"><span>Elite pricing</span><input type="checkbox" class="js-f" data-k="elite" data-v="1" data-label="Elite pricing"><span class="track"></span></label>
+            <label class="switch text-[14px] text-ink-soft"><span>Free delivery</span><input type="checkbox" class="js-f" data-k="free" data-v="1" data-label="Free delivery"><span class="track"></span></label>
+          </div></div></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ------------------------------- grid -------------------------------- -->
+    <div>
+      <div id="grid" class="grid grid-cols-2 xl:grid-cols-3 gap-5 md:gap-7" data-stagger>
+              <article class="lux pcard p-4 flex flex-col group relative" data-reveal
+               data-name="Zenith Over-Ear High-Fidelity Headphones" data-cat="Audio" data-price="&#8377;32,500"
+               data-was="&#8377;38,900" data-img="resources/img/product-zenith-headphones.png"
+               data-rating="4.8" data-count="156" data-desc="Machined aluminium cups, lambskin pads, adaptive noise cancellation."
+               data-brand="zenith" data-ckey="audio" data-value="32500"
+               data-disc="16" data-rate="4.8" data-colours="black,sand"
+               data-sold="156">
+        <div class="frame aspect-[4/5] mb-5">
+          <img class="zoom" src="resources/img/product-zenith-headphones.png" alt="Zenith over-ear headphones in matte black" loading="lazy" decoding="async" width="800" height="1000">
+          <span class="badge badge-ink absolute top-3 left-3 above">Editors’ choice</span>
+          <div class="absolute top-3 right-3 flex flex-col gap-2 above">
+            <button class="act js-wish" aria-pressed="false" aria-label="Save Zenith Over-Ear High-Fidelity Headphones to wishlist"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-heart"/></svg></button>
+            <button class="act js-comp" aria-pressed="false" aria-label="Add Zenith Over-Ear High-Fidelity Headphones to compare"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-compare"/></svg></button>
+          </div>
+          <button class="quick js-qv above"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-eye"/></svg> Quick view</button>
+        </div>
+
+        <div class="pbody flex flex-col flex-1">
+          <p class="text-[10px] tracking-[.2em] uppercase text-ink-soft">Zenith</p>
+          <h3 class="text-[14.5px] font-medium leading-snug clamp2 mt-2 min-h-[42px]">
+            <a href="product-detail.html" class="stretch">Zenith Over-Ear High-Fidelity Headphones</a>
+          </h3>
+          <p class="text-[12.5px] text-ink-soft leading-relaxed clamp2 mt-2">Machined aluminium cups, lambskin pads, adaptive noise cancellation.</p>
+
+          <div class="flex items-center gap-1.5 text-[12px] mt-3.5">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+            <span class="font-semibold">4.8</span><span class="text-ink-soft">(156)</span>
+          </div>
+
+          <div class="mt-4 flex items-baseline gap-2.5 flex-wrap">
+            <span class="text-[19px] font-semibold tracking-[-.01em]">&#8377;32,500</span>
+            <span class="text-[13px] text-ink-soft line-through">&#8377;38,900</span>
+          </div>
+          <p class="text-[12.5px] text-ink-soft mt-1.5">You save &#8377;6,400</p>
+
+          <p class="mt-3.5 inline-flex w-fit items-center gap-1.5 text-[11px] font-medium text-ink-soft border border-line rounded-full px-2.5 py-1">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-card"/></svg> No-cost EMI from &#8377;1,354/mo
+          </p>
+
+          <button class="btn btn-ghost btn-sm w-full mt-5 above pcta">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bag"/></svg> Add to cart
+          </button>
+        </div>
+      </article>
+      <article class="lux pcard p-4 flex flex-col group relative" data-reveal
+               data-name="Aura Smart Home Hub, Glass Edition" data-cat="Smart home" data-price="&#8377;24,990"
+               data-was="" data-img="resources/img/product-aura-smart-hub.png"
+               data-rating="4.9" data-count="42" data-desc="Lighting, climate and security on one calm glass panel."
+               data-brand="aura" data-ckey="smart-home" data-value="24990"
+               data-disc="0" data-rate="4.9" data-colours="black,silver"
+               data-sold="42">
+        <div class="frame aspect-[4/5] mb-5">
+          <img class="zoom" src="resources/img/product-aura-smart-hub.png" alt="Aura smart home hub with a glass front panel" loading="lazy" decoding="async" width="800" height="1000">
+          <span class="badge badge-ink absolute top-3 left-3 above">New</span>
+          <div class="absolute top-3 right-3 flex flex-col gap-2 above">
+            <button class="act js-wish" aria-pressed="false" aria-label="Save Aura Smart Home Hub, Glass Edition to wishlist"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-heart"/></svg></button>
+            <button class="act js-comp" aria-pressed="false" aria-label="Add Aura Smart Home Hub, Glass Edition to compare"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-compare"/></svg></button>
+          </div>
+          <button class="quick js-qv above"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-eye"/></svg> Quick view</button>
+        </div>
+
+        <div class="pbody flex flex-col flex-1">
+          <p class="text-[10px] tracking-[.2em] uppercase text-ink-soft">Aura</p>
+          <h3 class="text-[14.5px] font-medium leading-snug clamp2 mt-2 min-h-[42px]">
+            <a href="product-detail.html" class="stretch">Aura Smart Home Hub, Glass Edition</a>
+          </h3>
+          <p class="text-[12.5px] text-ink-soft leading-relaxed clamp2 mt-2">Lighting, climate and security on one calm glass panel.</p>
+
+          <div class="flex items-center gap-1.5 text-[12px] mt-3.5">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+            <span class="font-semibold">4.9</span><span class="text-ink-soft">(42)</span>
+          </div>
+
+          <div class="mt-4 flex items-baseline gap-2.5 flex-wrap">
+            <span class="text-[19px] font-semibold tracking-[-.01em]">&#8377;24,990</span>
+            
+          </div>
+          <p class="text-[12.5px] text-ink-soft mt-1.5">Launch price</p>
+
+          <p class="mt-3.5 inline-flex w-fit items-center gap-1.5 text-[11px] font-medium text-ink-soft border border-line rounded-full px-2.5 py-1">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-card"/></svg> No-cost EMI from &#8377;1,041/mo
+          </p>
+
+          <button class="btn btn-ghost btn-sm w-full mt-5 above pcta">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bag"/></svg> Add to cart
+          </button>
+        </div>
+      </article>
+      <article class="lux pcard p-4 flex flex-col group relative" data-reveal
+               data-name="Sony Wireless Noise-Cancelling Headphones" data-cat="Audio" data-price="&#8377;26,990"
+               data-was="&#8377;34,990" data-img="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=1200&q=80&auto=format&fit=crop"
+               data-rating="4.7" data-count="2,410" data-desc="Thirty-hour battery, multipoint pairing, folding travel case."
+               data-brand="sony" data-ckey="audio" data-value="26990"
+               data-disc="23" data-rate="4.7" data-colours="black,silver"
+               data-sold="2410">
+        <div class="frame aspect-[4/5] mb-5">
+          <img class="zoom" src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=800&q=80&auto=format&fit=crop" alt="Matte black wireless headphones on a white background" loading="lazy" decoding="async" width="800" height="1000">
+          <span class="badge badge-glass absolute top-3 left-3 above">23% off</span>
+          <div class="absolute top-3 right-3 flex flex-col gap-2 above">
+            <button class="act js-wish" aria-pressed="false" aria-label="Save Sony Wireless Noise-Cancelling Headphones to wishlist"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-heart"/></svg></button>
+            <button class="act js-comp" aria-pressed="false" aria-label="Add Sony Wireless Noise-Cancelling Headphones to compare"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-compare"/></svg></button>
+          </div>
+          <button class="quick js-qv above"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-eye"/></svg> Quick view</button>
+        </div>
+
+        <div class="pbody flex flex-col flex-1">
+          <p class="text-[10px] tracking-[.2em] uppercase text-ink-soft">Sony</p>
+          <h3 class="text-[14.5px] font-medium leading-snug clamp2 mt-2 min-h-[42px]">
+            <a href="product-detail.html" class="stretch">Sony Wireless Noise-Cancelling Headphones</a>
+          </h3>
+          <p class="text-[12.5px] text-ink-soft leading-relaxed clamp2 mt-2">Thirty-hour battery, multipoint pairing, folding travel case.</p>
+
+          <div class="flex items-center gap-1.5 text-[12px] mt-3.5">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+            <span class="font-semibold">4.7</span><span class="text-ink-soft">(2,410)</span>
+          </div>
+
+          <div class="mt-4 flex items-baseline gap-2.5 flex-wrap">
+            <span class="text-[19px] font-semibold tracking-[-.01em]">&#8377;26,990</span>
+            <span class="text-[13px] text-ink-soft line-through">&#8377;34,990</span>
+          </div>
+          <p class="text-[12.5px] text-ink-soft mt-1.5">You save &#8377;8,000</p>
+
+          <p class="mt-3.5 inline-flex w-fit items-center gap-1.5 text-[11px] font-medium text-ink-soft border border-line rounded-full px-2.5 py-1">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-card"/></svg> No-cost EMI from &#8377;1,125/mo
+          </p>
+
+          <button class="btn btn-ghost btn-sm w-full mt-5 above pcta">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bag"/></svg> Add to cart
+          </button>
+        </div>
+      </article>
+      <article class="lux pcard p-4 flex flex-col group relative" data-reveal
+               data-name="Bose Studio Over-Ear Headphones" data-cat="Audio" data-price="&#8377;29,500"
+               data-was="&#8377;33,900" data-img="https://images.unsplash.com/photo-1484704849700-f032a568e944?w=1200&q=80&auto=format&fit=crop"
+               data-rating="4.6" data-count="880" data-desc="Studio-tuned drivers with a warm, unhurried midrange."
+               data-brand="bose" data-ckey="audio" data-value="29500"
+               data-disc="13" data-rate="4.6" data-colours="sand,gold"
+               data-sold="880">
+        <div class="frame aspect-[4/5] mb-5">
+          <img class="zoom" src="https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80&auto=format&fit=crop" alt="Warm-toned over-ear headphones resting on a wooden surface" loading="lazy" decoding="async" width="800" height="1000">
+          <span class="badge badge-glass absolute top-3 left-3 above">13% off</span>
+          <div class="absolute top-3 right-3 flex flex-col gap-2 above">
+            <button class="act js-wish" aria-pressed="false" aria-label="Save Bose Studio Over-Ear Headphones to wishlist"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-heart"/></svg></button>
+            <button class="act js-comp" aria-pressed="false" aria-label="Add Bose Studio Over-Ear Headphones to compare"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-compare"/></svg></button>
+          </div>
+          <button class="quick js-qv above"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-eye"/></svg> Quick view</button>
+        </div>
+
+        <div class="pbody flex flex-col flex-1">
+          <p class="text-[10px] tracking-[.2em] uppercase text-ink-soft">Bose</p>
+          <h3 class="text-[14.5px] font-medium leading-snug clamp2 mt-2 min-h-[42px]">
+            <a href="product-detail.html" class="stretch">Bose Studio Over-Ear Headphones</a>
+          </h3>
+          <p class="text-[12.5px] text-ink-soft leading-relaxed clamp2 mt-2">Studio-tuned drivers with a warm, unhurried midrange.</p>
+
+          <div class="flex items-center gap-1.5 text-[12px] mt-3.5">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+            <span class="font-semibold">4.6</span><span class="text-ink-soft">(880)</span>
+          </div>
+
+          <div class="mt-4 flex items-baseline gap-2.5 flex-wrap">
+            <span class="text-[19px] font-semibold tracking-[-.01em]">&#8377;29,500</span>
+            <span class="text-[13px] text-ink-soft line-through">&#8377;33,900</span>
+          </div>
+          <p class="text-[12.5px] text-ink-soft mt-1.5">You save &#8377;4,400</p>
+
+          <p class="mt-3.5 inline-flex w-fit items-center gap-1.5 text-[11px] font-medium text-ink-soft border border-line rounded-full px-2.5 py-1">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-card"/></svg> No-cost EMI from &#8377;1,229/mo
+          </p>
+
+          <button class="btn btn-ghost btn-sm w-full mt-5 above pcta">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bag"/></svg> Add to cart
+          </button>
+        </div>
+      </article>
+      <article class="lux pcard p-4 flex flex-col group relative" data-reveal
+               data-name="Philips Fidelio Reference Headphones" data-cat="Audio" data-price="&#8377;18,990"
+               data-was="&#8377;24,990" data-img="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=1200&q=80&auto=format&fit=crop"
+               data-rating="4.4" data-count="1,120" data-desc="Open-back reference tuning for long listening sessions."
+               data-brand="philips" data-ckey="audio" data-value="18990"
+               data-disc="24" data-rate="4.4" data-colours="black,graphite"
+               data-sold="1120">
+        <div class="frame aspect-[4/5] mb-5">
+          <img class="zoom" src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&q=80&auto=format&fit=crop" alt="Dark studio headphones photographed in low light" loading="lazy" decoding="async" width="800" height="1000">
+          <span class="badge badge-glass absolute top-3 left-3 above">24% off</span>
+          <div class="absolute top-3 right-3 flex flex-col gap-2 above">
+            <button class="act js-wish" aria-pressed="false" aria-label="Save Philips Fidelio Reference Headphones to wishlist"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-heart"/></svg></button>
+            <button class="act js-comp" aria-pressed="false" aria-label="Add Philips Fidelio Reference Headphones to compare"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-compare"/></svg></button>
+          </div>
+          <button class="quick js-qv above"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-eye"/></svg> Quick view</button>
+        </div>
+
+        <div class="pbody flex flex-col flex-1">
+          <p class="text-[10px] tracking-[.2em] uppercase text-ink-soft">Philips</p>
+          <h3 class="text-[14.5px] font-medium leading-snug clamp2 mt-2 min-h-[42px]">
+            <a href="product-detail.html" class="stretch">Philips Fidelio Reference Headphones</a>
+          </h3>
+          <p class="text-[12.5px] text-ink-soft leading-relaxed clamp2 mt-2">Open-back reference tuning for long listening sessions.</p>
+
+          <div class="flex items-center gap-1.5 text-[12px] mt-3.5">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+            <span class="font-semibold">4.4</span><span class="text-ink-soft">(1,120)</span>
+          </div>
+
+          <div class="mt-4 flex items-baseline gap-2.5 flex-wrap">
+            <span class="text-[19px] font-semibold tracking-[-.01em]">&#8377;18,990</span>
+            <span class="text-[13px] text-ink-soft line-through">&#8377;24,990</span>
+          </div>
+          <p class="text-[12.5px] text-ink-soft mt-1.5">You save &#8377;6,000</p>
+
+          <p class="mt-3.5 inline-flex w-fit items-center gap-1.5 text-[11px] font-medium text-ink-soft border border-line rounded-full px-2.5 py-1">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-card"/></svg> No-cost EMI from &#8377;791/mo
+          </p>
+
+          <button class="btn btn-ghost btn-sm w-full mt-5 above pcta">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bag"/></svg> Add to cart
+          </button>
+        </div>
+      </article>
+      <article class="lux pcard p-4 flex flex-col group relative" data-reveal
+               data-name="Apple MacBook Air 13-inch" data-cat="Laptops" data-price="&#8377;99,900"
+               data-was="&#8377;1,14,900" data-img="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=1200&q=80&auto=format&fit=crop"
+               data-rating="4.9" data-count="3,200" data-desc="Fanless, silent, and good for a full day away from a socket."
+               data-brand="apple" data-ckey="laptops" data-value="99900"
+               data-disc="13" data-rate="4.9" data-colours="silver,graphite"
+               data-sold="3200">
+        <div class="frame aspect-[4/5] mb-5">
+          <img class="zoom" src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=800&q=80&auto=format&fit=crop" alt="A thin laptop open on a desk showing a colourful display" loading="lazy" decoding="async" width="800" height="1000">
+          <span class="badge badge-glass absolute top-3 left-3 above">13% off</span>
+          <div class="absolute top-3 right-3 flex flex-col gap-2 above">
+            <button class="act js-wish" aria-pressed="false" aria-label="Save Apple MacBook Air 13-inch to wishlist"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-heart"/></svg></button>
+            <button class="act js-comp" aria-pressed="false" aria-label="Add Apple MacBook Air 13-inch to compare"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-compare"/></svg></button>
+          </div>
+          <button class="quick js-qv above"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-eye"/></svg> Quick view</button>
+        </div>
+
+        <div class="pbody flex flex-col flex-1">
+          <p class="text-[10px] tracking-[.2em] uppercase text-ink-soft">Apple</p>
+          <h3 class="text-[14.5px] font-medium leading-snug clamp2 mt-2 min-h-[42px]">
+            <a href="product-detail.html" class="stretch">Apple MacBook Air 13-inch</a>
+          </h3>
+          <p class="text-[12.5px] text-ink-soft leading-relaxed clamp2 mt-2">Fanless, silent, and good for a full day away from a socket.</p>
+
+          <div class="flex items-center gap-1.5 text-[12px] mt-3.5">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+            <span class="font-semibold">4.9</span><span class="text-ink-soft">(3,200)</span>
+          </div>
+
+          <div class="mt-4 flex items-baseline gap-2.5 flex-wrap">
+            <span class="text-[19px] font-semibold tracking-[-.01em]">&#8377;99,900</span>
+            <span class="text-[13px] text-ink-soft line-through">&#8377;1,14,900</span>
+          </div>
+          <p class="text-[12.5px] text-ink-soft mt-1.5">You save &#8377;15,000</p>
+
+          <p class="mt-3.5 inline-flex w-fit items-center gap-1.5 text-[11px] font-medium text-ink-soft border border-line rounded-full px-2.5 py-1">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-card"/></svg> No-cost EMI from &#8377;4,163/mo
+          </p>
+
+          <button class="btn btn-ghost btn-sm w-full mt-5 above pcta">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bag"/></svg> Add to cart
+          </button>
+        </div>
+      </article>
+      <article class="lux pcard p-4 flex flex-col group relative" data-reveal
+               data-name="HP Pavilion 15, 12th Gen Intel Core i5" data-cat="Laptops" data-price="&#8377;56,990"
+               data-was="&#8377;70,990" data-img="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1200&q=80&auto=format&fit=crop"
+               data-rating="4.3" data-count="1,100" data-desc="16GB memory, 512GB storage, full-size backlit keyboard."
+               data-brand="hp" data-ckey="laptops" data-value="56990"
+               data-disc="20" data-rate="4.3" data-colours="silver,navy"
+               data-sold="1100">
+        <div class="frame aspect-[4/5] mb-5">
+          <img class="zoom" src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80&auto=format&fit=crop" alt="An open laptop on a pale wooden desk" loading="lazy" decoding="async" width="800" height="1000">
+          <span class="badge badge-glass absolute top-3 left-3 above">20% off</span>
+          <div class="absolute top-3 right-3 flex flex-col gap-2 above">
+            <button class="act js-wish" aria-pressed="false" aria-label="Save HP Pavilion 15, 12th Gen Intel Core i5 to wishlist"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-heart"/></svg></button>
+            <button class="act js-comp" aria-pressed="false" aria-label="Add HP Pavilion 15, 12th Gen Intel Core i5 to compare"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-compare"/></svg></button>
+          </div>
+          <button class="quick js-qv above"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-eye"/></svg> Quick view</button>
+        </div>
+
+        <div class="pbody flex flex-col flex-1">
+          <p class="text-[10px] tracking-[.2em] uppercase text-ink-soft">HP</p>
+          <h3 class="text-[14.5px] font-medium leading-snug clamp2 mt-2 min-h-[42px]">
+            <a href="product-detail.html" class="stretch">HP Pavilion 15, 12th Gen Intel Core i5</a>
+          </h3>
+          <p class="text-[12.5px] text-ink-soft leading-relaxed clamp2 mt-2">16GB memory, 512GB storage, full-size backlit keyboard.</p>
+
+          <div class="flex items-center gap-1.5 text-[12px] mt-3.5">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+            <span class="font-semibold">4.3</span><span class="text-ink-soft">(1,100)</span>
+          </div>
+
+          <div class="mt-4 flex items-baseline gap-2.5 flex-wrap">
+            <span class="text-[19px] font-semibold tracking-[-.01em]">&#8377;56,990</span>
+            <span class="text-[13px] text-ink-soft line-through">&#8377;70,990</span>
+          </div>
+          <p class="text-[12.5px] text-ink-soft mt-1.5">You save &#8377;14,000</p>
+
+          <p class="mt-3.5 inline-flex w-fit items-center gap-1.5 text-[11px] font-medium text-ink-soft border border-line rounded-full px-2.5 py-1">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-card"/></svg> No-cost EMI from &#8377;2,375/mo
+          </p>
+
+          <button class="btn btn-ghost btn-sm w-full mt-5 above pcta">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bag"/></svg> Add to cart
+          </button>
+        </div>
+      </article>
+      <article class="lux pcard p-4 flex flex-col group relative" data-reveal
+               data-name="Apple iPhone, 256GB" data-cat="Mobiles" data-price="&#8377;79,900"
+               data-was="&#8377;89,900" data-img="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1200&q=80&auto=format&fit=crop"
+               data-rating="4.8" data-count="5,600" data-desc="Ceramic shield front, all-day battery, two-day sensor."
+               data-brand="apple" data-ckey="mobiles" data-value="79900"
+               data-disc="11" data-rate="4.8" data-colours="black,white,gold"
+               data-sold="5600">
+        <div class="frame aspect-[4/5] mb-5">
+          <img class="zoom" src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80&auto=format&fit=crop" alt="A smartphone displaying its home screen" loading="lazy" decoding="async" width="800" height="1000">
+          <span class="badge badge-glass absolute top-3 left-3 above">11% off</span>
+          <div class="absolute top-3 right-3 flex flex-col gap-2 above">
+            <button class="act js-wish" aria-pressed="false" aria-label="Save Apple iPhone, 256GB to wishlist"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-heart"/></svg></button>
+            <button class="act js-comp" aria-pressed="false" aria-label="Add Apple iPhone, 256GB to compare"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-compare"/></svg></button>
+          </div>
+          <button class="quick js-qv above"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-eye"/></svg> Quick view</button>
+        </div>
+
+        <div class="pbody flex flex-col flex-1">
+          <p class="text-[10px] tracking-[.2em] uppercase text-ink-soft">Apple</p>
+          <h3 class="text-[14.5px] font-medium leading-snug clamp2 mt-2 min-h-[42px]">
+            <a href="product-detail.html" class="stretch">Apple iPhone, 256GB</a>
+          </h3>
+          <p class="text-[12.5px] text-ink-soft leading-relaxed clamp2 mt-2">Ceramic shield front, all-day battery, two-day sensor.</p>
+
+          <div class="flex items-center gap-1.5 text-[12px] mt-3.5">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+            <span class="font-semibold">4.8</span><span class="text-ink-soft">(5,600)</span>
+          </div>
+
+          <div class="mt-4 flex items-baseline gap-2.5 flex-wrap">
+            <span class="text-[19px] font-semibold tracking-[-.01em]">&#8377;79,900</span>
+            <span class="text-[13px] text-ink-soft line-through">&#8377;89,900</span>
+          </div>
+          <p class="text-[12.5px] text-ink-soft mt-1.5">You save &#8377;10,000</p>
+
+          <p class="mt-3.5 inline-flex w-fit items-center gap-1.5 text-[11px] font-medium text-ink-soft border border-line rounded-full px-2.5 py-1">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-card"/></svg> No-cost EMI from &#8377;3,329/mo
+          </p>
+
+          <button class="btn btn-ghost btn-sm w-full mt-5 above pcta">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bag"/></svg> Add to cart
+          </button>
+        </div>
+      </article>
+      <article class="lux pcard p-4 flex flex-col group relative" data-reveal
+               data-name="Samsung Galaxy S Series, 256GB" data-cat="Mobiles" data-price="&#8377;74,999"
+               data-was="&#8377;89,999" data-img="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=1200&q=80&auto=format&fit=crop"
+               data-rating="4.6" data-count="2,900" data-desc="Adaptive 120Hz display and a night mode that earns its name."
+               data-brand="samsung" data-ckey="mobiles" data-value="74999"
+               data-disc="17" data-rate="4.6" data-colours="black,sand"
+               data-sold="2900">
+        <div class="frame aspect-[4/5] mb-5">
+          <img class="zoom" src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=800&q=80&auto=format&fit=crop" alt="A smartphone and wireless earbuds arranged on a walnut surface" loading="lazy" decoding="async" width="800" height="1000">
+          <span class="badge badge-glass absolute top-3 left-3 above">17% off</span>
+          <div class="absolute top-3 right-3 flex flex-col gap-2 above">
+            <button class="act js-wish" aria-pressed="false" aria-label="Save Samsung Galaxy S Series, 256GB to wishlist"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-heart"/></svg></button>
+            <button class="act js-comp" aria-pressed="false" aria-label="Add Samsung Galaxy S Series, 256GB to compare"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-compare"/></svg></button>
+          </div>
+          <button class="quick js-qv above"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-eye"/></svg> Quick view</button>
+        </div>
+
+        <div class="pbody flex flex-col flex-1">
+          <p class="text-[10px] tracking-[.2em] uppercase text-ink-soft">Samsung</p>
+          <h3 class="text-[14.5px] font-medium leading-snug clamp2 mt-2 min-h-[42px]">
+            <a href="product-detail.html" class="stretch">Samsung Galaxy S Series, 256GB</a>
+          </h3>
+          <p class="text-[12.5px] text-ink-soft leading-relaxed clamp2 mt-2">Adaptive 120Hz display and a night mode that earns its name.</p>
+
+          <div class="flex items-center gap-1.5 text-[12px] mt-3.5">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+            <span class="font-semibold">4.6</span><span class="text-ink-soft">(2,900)</span>
+          </div>
+
+          <div class="mt-4 flex items-baseline gap-2.5 flex-wrap">
+            <span class="text-[19px] font-semibold tracking-[-.01em]">&#8377;74,999</span>
+            <span class="text-[13px] text-ink-soft line-through">&#8377;89,999</span>
+          </div>
+          <p class="text-[12.5px] text-ink-soft mt-1.5">You save &#8377;15,000</p>
+
+          <p class="mt-3.5 inline-flex w-fit items-center gap-1.5 text-[11px] font-medium text-ink-soft border border-line rounded-full px-2.5 py-1">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-card"/></svg> No-cost EMI from &#8377;3,125/mo
+          </p>
+
+          <button class="btn btn-ghost btn-sm w-full mt-5 above pcta">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bag"/></svg> Add to cart
+          </button>
+        </div>
+      </article>
+      <article class="lux pcard p-4 flex flex-col group relative" data-reveal
+               data-name="Apple Watch Series, 45mm" data-cat="Wearables" data-price="&#8377;41,900"
+               data-was="&#8377;45,900" data-img="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=1200&q=80&auto=format&fit=crop"
+               data-rating="4.7" data-count="1,800" data-desc="Always-on display, ECG, and crash detection built in."
+               data-brand="apple" data-ckey="wearables" data-value="41900"
+               data-disc="9" data-rate="4.7" data-colours="black,graphite"
+               data-sold="1800">
+        <div class="frame aspect-[4/5] mb-5">
+          <img class="zoom" src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=800&q=80&auto=format&fit=crop" alt="A smartwatch with a black sport band" loading="lazy" decoding="async" width="800" height="1000">
+          <span class="badge badge-glass absolute top-3 left-3 above">9% off</span>
+          <div class="absolute top-3 right-3 flex flex-col gap-2 above">
+            <button class="act js-wish" aria-pressed="false" aria-label="Save Apple Watch Series, 45mm to wishlist"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-heart"/></svg></button>
+            <button class="act js-comp" aria-pressed="false" aria-label="Add Apple Watch Series, 45mm to compare"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-compare"/></svg></button>
+          </div>
+          <button class="quick js-qv above"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-eye"/></svg> Quick view</button>
+        </div>
+
+        <div class="pbody flex flex-col flex-1">
+          <p class="text-[10px] tracking-[.2em] uppercase text-ink-soft">Apple</p>
+          <h3 class="text-[14.5px] font-medium leading-snug clamp2 mt-2 min-h-[42px]">
+            <a href="product-detail.html" class="stretch">Apple Watch Series, 45mm</a>
+          </h3>
+          <p class="text-[12.5px] text-ink-soft leading-relaxed clamp2 mt-2">Always-on display, ECG, and crash detection built in.</p>
+
+          <div class="flex items-center gap-1.5 text-[12px] mt-3.5">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+            <span class="font-semibold">4.7</span><span class="text-ink-soft">(1,800)</span>
+          </div>
+
+          <div class="mt-4 flex items-baseline gap-2.5 flex-wrap">
+            <span class="text-[19px] font-semibold tracking-[-.01em]">&#8377;41,900</span>
+            <span class="text-[13px] text-ink-soft line-through">&#8377;45,900</span>
+          </div>
+          <p class="text-[12.5px] text-ink-soft mt-1.5">You save &#8377;4,000</p>
+
+          <p class="mt-3.5 inline-flex w-fit items-center gap-1.5 text-[11px] font-medium text-ink-soft border border-line rounded-full px-2.5 py-1">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-card"/></svg> No-cost EMI from &#8377;1,746/mo
+          </p>
+
+          <button class="btn btn-ghost btn-sm w-full mt-5 above pcta">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bag"/></svg> Add to cart
+          </button>
+        </div>
+      </article>
+      <article class="lux pcard p-4 flex flex-col group relative" data-reveal
+               data-name="Samsung Galaxy Watch, 44mm" data-cat="Wearables" data-price="&#8377;28,999"
+               data-was="&#8377;32,999" data-img="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1200&q=80&auto=format&fit=crop"
+               data-rating="4.5" data-count="1,240" data-desc="Sleep coaching, body composition, three-day battery."
+               data-brand="samsung" data-ckey="wearables" data-value="28999"
+               data-disc="12" data-rate="4.5" data-colours="white,silver"
+               data-sold="1240">
+        <div class="frame aspect-[4/5] mb-5">
+          <img class="zoom" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80&auto=format&fit=crop" alt="A minimal white smartwatch on a pale background" loading="lazy" decoding="async" width="800" height="1000">
+          <span class="badge badge-glass absolute top-3 left-3 above">12% off</span>
+          <div class="absolute top-3 right-3 flex flex-col gap-2 above">
+            <button class="act js-wish" aria-pressed="false" aria-label="Save Samsung Galaxy Watch, 44mm to wishlist"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-heart"/></svg></button>
+            <button class="act js-comp" aria-pressed="false" aria-label="Add Samsung Galaxy Watch, 44mm to compare"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-compare"/></svg></button>
+          </div>
+          <button class="quick js-qv above"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-eye"/></svg> Quick view</button>
+        </div>
+
+        <div class="pbody flex flex-col flex-1">
+          <p class="text-[10px] tracking-[.2em] uppercase text-ink-soft">Samsung</p>
+          <h3 class="text-[14.5px] font-medium leading-snug clamp2 mt-2 min-h-[42px]">
+            <a href="product-detail.html" class="stretch">Samsung Galaxy Watch, 44mm</a>
+          </h3>
+          <p class="text-[12.5px] text-ink-soft leading-relaxed clamp2 mt-2">Sleep coaching, body composition, three-day battery.</p>
+
+          <div class="flex items-center gap-1.5 text-[12px] mt-3.5">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+            <span class="font-semibold">4.5</span><span class="text-ink-soft">(1,240)</span>
+          </div>
+
+          <div class="mt-4 flex items-baseline gap-2.5 flex-wrap">
+            <span class="text-[19px] font-semibold tracking-[-.01em]">&#8377;28,999</span>
+            <span class="text-[13px] text-ink-soft line-through">&#8377;32,999</span>
+          </div>
+          <p class="text-[12.5px] text-ink-soft mt-1.5">You save &#8377;4,000</p>
+
+          <p class="mt-3.5 inline-flex w-fit items-center gap-1.5 text-[11px] font-medium text-ink-soft border border-line rounded-full px-2.5 py-1">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-card"/></svg> No-cost EMI from &#8377;1,208/mo
+          </p>
+
+          <button class="btn btn-ghost btn-sm w-full mt-5 above pcta">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bag"/></svg> Add to cart
+          </button>
+        </div>
+      </article>
+      </div>
+
+      <!-- empty state -->
+      <div id="empty" class="py-24 text-center" hidden>
+        <div class="w-[92px] h-[92px] mx-auto rounded-full grid place-items-center bg-white border border-line text-ink-soft">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-nores"/></svg>
+        </div>
+        <h2 class="font-display text-[28px] mt-8">Nothing matches those filters</h2>
+        <p class="lede mt-4 max-w-sm mx-auto">Try widening the price range or clearing a brand. These departments have plenty in stock.</p>
+        <div class="flex flex-wrap items-center justify-center gap-3 mt-9">
+          <button class="btn btn-primary btn-sm js-clear">Clear all filters</button>
+          <a href="index.html" class="btn btn-ghost btn-sm">Back to home</a>
+        </div>
+        <div class="mt-14">
+          <p class="eyebrow">Popular departments</p>
+          <div class="flex flex-wrap items-center justify-center gap-2.5 mt-6">
+            <a href="product-listing.html" class="chip">Audio</a>
+            <a href="product-listing.html" class="chip">Laptops</a>
+            <a href="product-listing.html" class="chip">Smart home</a>
+            <a href="product-listing.html" class="chip">Wearables</a>
+            <a href="product-listing.html" class="chip">Kitchen</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- pagination -->
+      <nav id="pager" class="flex flex-wrap items-center justify-between gap-6 mt-16 pt-10 border-t border-line" aria-label="Pagination">
+        <button class="page-btn" disabled aria-label="Previous page">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-left"/></svg>
+        </button>
+        <div class="flex items-center gap-2">
+          <button class="page-btn" aria-current="page">1</button>
+          <button class="page-btn">2</button>
+          <button class="page-btn">3</button>
+          <span class="px-2 text-ink-soft">&hellip;</span>
+          <button class="page-btn">11</button>
+        </div>
+        <button class="page-btn" aria-label="Next page">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-right"/></svg>
+        </button>
+      </nav>
+    </div>
+  </div>
+</div>
+
 </main>
-<!-- Footer -->
-<footer class="bg-surface border-t border-secondary-fixed mt-24">
-<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-12">
-<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-16">
-<!-- Brand Column -->
-<div class="md:col-span-4 space-y-6">
-<div class="h-12 flex items-center">
-<img alt="DDGrab Elite Logo" class="h-full w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9GKwZ1Cp76fe0OkHF9ed0pIK6gNZu2NQzFDDi7JjMq1jgRTlXRyhoXWUjeylvCSrS7eoVx8w3_07SW5H9_ogXEU_qZxpqXXK9dgmz_7fYMe6wlPmq1vGP_6_jQdVZXNGwZlZXfTpZ6Xdj_zjWndGIeJToPt4NIWziZ6Rls0G4Tomr4_kyZyp5ZPssDIUqhG9PH9TNBQNc20KcRU67SLxOMmfLAAU26pIk8gdYPjMxImdqC5paR59ASoUX2U-W9tdIJQ">
-</div>
-<p class="font-body-md text-on-surface-variant max-w-xs">
-          Curating the world's most exceptional artifacts for the modern legacy.
+
+<!-- ================================ FOOTER ================================ -->
+<footer class="bg-white border-t border-line mt-8">
+  <div class="shell py-16 md:py-24">
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-12 gap-x-10 gap-y-14 mb-16">
+      <div class="col-span-2 md:col-span-3 lg:col-span-4">
+        <span class="font-display text-[30px] leading-none">DDGrab</span>
+        <p class="lede mt-6 max-w-xs text-[15px]">
+          Curated technology, furniture and appliances for modern homes. Chosen by buyers, not by an algorithm.
         </p>
-<div class="flex gap-4">
-<a class="text-secondary hover:text-primary transition-colors" href="#">
-<span class="material-symbols-outlined">public</span>
-</a>
-<a class="text-secondary hover:text-primary transition-colors" href="#">
-<span class="material-symbols-outlined">photo_camera</span>
-</a>
-</div>
-</div>
-<!-- The House Column -->
-<div class="md:col-span-2 space-y-6">
-<h4 class="font-label-caps text-label-caps text-primary tracking-widest font-bold">THE MAISON</h4>
-<ul class="space-y-3">
-<li class=""><a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">About Us</a></li>
-<li class=""><a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Shipping &amp; Returns</a></li>
-<li class=""><a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy &amp; Legal</a></li>
-</ul>
-</div>
-<!-- Concierge Column -->
-<div class="md:col-span-3 space-y-6">
-<h4 class="font-label-caps text-label-caps text-primary tracking-widest font-bold">CLIENT SERVICES</h4>
-<div class="font-body-md text-on-surface-variant space-y-1">
-<p class="">Elite Towers, Bangalore, India</p>
-<p class="text-primary">Flagship Boutique, Elite District</p>
-</div>
-</div>
-<!-- Gazette Column -->
-<div class="md:col-span-3 space-y-6">
-<h4 class="font-label-caps text-label-caps text-primary tracking-widest font-bold">THE ARCHIVE</h4>
-<p class="font-body-md text-on-surface-variant">Subscribe to receive curated updates.</p>
-<div class="flex border-b border-outline-variant pb-2">
-<input class="bg-transparent border-none focus:ring-0 text-label-md placeholder:text-outline w-full px-0" placeholder="Email Address" type="email">
-<button class="material-symbols-outlined text-primary">arrow_forward</button>
-</div>
-</div>
-</div>
-<!-- Bottom Bar -->
-<div class="pt-8 border-t border-secondary-fixed flex flex-col md:flex-row justify-between items-center gap-4">
-<p class="font-label-caps text-label-caps text-secondary tracking-widest">© 2026 DDGRAB. AN ARCHIVE OF EXCELLENCE.</p>
-<div class="flex gap-8">
-<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">INSTAGRAM</a>
-<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">X</a>
-</div>
-</div>
-</div>
+        <div class="flex gap-3 mt-8">
+          <a href="#" class="w-11 h-11 rounded-full border border-line grid place-items-center text-ink-soft hover:text-ink hover:border-ink transition-all duration-400" aria-label="DDGrab on Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><use href="#i-ig"/></svg>
+          </a>
+          <a href="#" class="w-11 h-11 rounded-full border border-line grid place-items-center text-ink-soft hover:text-ink hover:border-ink transition-all duration-400" aria-label="DDGrab on Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><use href="#i-fb"/></svg>
+          </a>
+          <a href="#" class="w-11 h-11 rounded-full border border-line grid place-items-center text-ink-soft hover:text-ink hover:border-ink transition-all duration-400" aria-label="DDGrab on X">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-x"/></svg>
+          </a>
+          <a href="#" class="w-11 h-11 rounded-full border border-line grid place-items-center text-ink-soft hover:text-ink hover:border-ink transition-all duration-400" aria-label="DDGrab on YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><use href="#i-yt"/></svg>
+          </a>
+          <a href="#" class="w-11 h-11 rounded-full border border-line grid place-items-center text-ink-soft hover:text-ink hover:border-ink transition-all duration-400" aria-label="DDGrab on Pinterest">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><use href="#i-pin2"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="lg:col-span-2" aria-labelledby="f-shop">
+        <h2 id="f-shop" class="text-[11px] font-semibold tracking-[.2em] uppercase mb-7">Shop</h2>
+        <ul class="space-y-4 text-[14px] text-ink-soft">
+          <li><a class="navlink hover:text-ink" href="product-listing.html">Electronics</a></li>
+          <li><a class="navlink hover:text-ink" href="product-listing.html">Home appliances</a></li>
+          <li><a class="navlink hover:text-ink" href="product-listing.html">Kitchen</a></li>
+          <li><a class="navlink hover:text-ink" href="product-listing.html">Furniture</a></li>
+          <li><a class="navlink hover:text-ink" href="product-listing.html">Beauty</a></li>
+          <li><a class="navlink hover:text-ink" href="product-listing.html">Fashion</a></li>
+        </ul>
+      </nav>
+
+      <nav class="lg:col-span-2" aria-labelledby="f-help">
+        <h2 id="f-help" class="text-[11px] font-semibold tracking-[.2em] uppercase mb-7">Help</h2>
+        <ul class="space-y-4 text-[14px] text-ink-soft">
+          <li><a class="navlink hover:text-ink" href="#">Track an order</a></li>
+          <li><a class="navlink hover:text-ink" href="#">Delivery</a></li>
+          <li><a class="navlink hover:text-ink" href="#">Returns</a></li>
+          <li><a class="navlink hover:text-ink" href="#">Warranty</a></li>
+          <li><a class="navlink hover:text-ink" href="#">Contact us</a></li>
+        </ul>
+      </nav>
+
+      <nav class="lg:col-span-2" aria-labelledby="f-about">
+        <h2 id="f-about" class="text-[11px] font-semibold tracking-[.2em] uppercase mb-7">About</h2>
+        <ul class="space-y-4 text-[14px] text-ink-soft">
+          <li><a class="navlink hover:text-ink" href="#">Our story</a></li>
+          <li><a class="navlink hover:text-ink" href="#elite">DDGrab Elite</a></li>
+          <li><a class="navlink hover:text-ink" href="#">Careers</a></li>
+          <li><a class="navlink hover:text-ink" href="#">Privacy policy</a></li>
+          <li><a class="navlink hover:text-ink" href="#">Terms of use</a></li>
+        </ul>
+      </nav>
+
+      <div class="col-span-2 md:col-span-3 lg:col-span-2">
+        <h2 class="text-[11px] font-semibold tracking-[.2em] uppercase mb-7">Get the app</h2>
+        <div class="flex flex-col gap-3">
+          <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-btn bg-ink text-white hover:bg-black transition-colors duration-400">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><use href="#i-phone"/></svg>
+            <span class="leading-tight">
+              <span class="block text-[9px] tracking-[.14em] uppercase text-white/55">Download on</span>
+              <span class="block text-[13px] font-semibold">App Store</span>
+            </span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-btn bg-ink text-white hover:bg-black transition-colors duration-400">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><use href="#i-phone"/></svg>
+            <span class="leading-tight">
+              <span class="block text-[9px] tracking-[.14em] uppercase text-white/55">Get it on</span>
+              <span class="block text-[13px] font-semibold">Google Play</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- trust badges -->
+    <div class="border-t border-line pt-12 grid sm:grid-cols-3 gap-8 mb-12">
+      <div class="flex items-center gap-4">
+        <svg class="text-ink-soft shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-shield"/></svg>
+        <p class="text-[13px]"><span class="font-semibold">Brand authorised</span><br><span class="text-ink-soft">Every seller is verified</span></p>
+      </div>
+      <div class="flex items-center gap-4">
+        <svg class="text-ink-soft shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-lock"/></svg>
+        <p class="text-[13px]"><span class="font-semibold">Secure checkout</span><br><span class="text-ink-soft">256-bit encryption</span></p>
+      </div>
+      <div class="flex items-center gap-4">
+        <svg class="text-ink-soft shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-return"/></svg>
+        <p class="text-[13px]"><span class="font-semibold">10-day returns</span><br><span class="text-ink-soft">Collected from your door</span></p>
+      </div>
+    </div>
+
+    <!-- bottom bar -->
+    <div class="border-t border-line pt-10 flex flex-col md:flex-row items-center justify-between gap-8">
+      <p class="text-[12px] text-ink-soft order-2 md:order-1">&copy; 2026 DDGrab. All rights reserved.</p>
+      <ul class="flex flex-wrap items-center justify-center gap-2.5 order-1 md:order-2" aria-label="Accepted payment methods">
+        <li class="px-3 py-2 rounded-lg border border-line text-[11px] font-bold tracking-[.1em] text-ink-soft">VISA</li>
+        <li class="px-3 py-2 rounded-lg border border-line flex items-center gap-1.5" title="Mastercard">
+          <span class="w-3.5 h-3.5 rounded-full bg-ink-soft/45"></span>
+          <span class="w-3.5 h-3.5 rounded-full bg-ink-soft/25 -ml-3"></span>
+          <span class="sr-only">Mastercard</span>
+        </li>
+        <li class="px-3 py-2 rounded-lg border border-line text-[11px] font-bold tracking-[.1em] text-ink-soft">AMEX</li>
+        <li class="px-3 py-2 rounded-lg border border-line text-[11px] font-bold tracking-[.1em] text-ink-soft">RuPay</li>
+        <li class="px-3 py-2 rounded-lg border border-line text-[11px] font-bold tracking-[.1em] text-ink-soft">UPI</li>
+        <li class="px-3 py-2 rounded-lg border border-line text-[11px] font-bold tracking-[.1em] text-ink-soft">EMI</li>
+      </ul>
+    </div>
+  </div>
 </footer>
-<!-- Micro-interaction script -->
-<script>
-        document.querySelectorAll('.product-card-hover').forEach(card => {
-            card.addEventListener('mouseenter', () => {
-                // Subtle lift already handled by CSS, can add JS logic here for dynamic lighting effects
-            });
-        });
 
-        // Floating Action Button - Only if relevant, following Suppression Rules
-        // (Suppressed as this is a browsing detail/listing page where focus is on the grid)
-    </script>
+<!-- ============================ QUICK VIEW MODAL =========================== -->
+<div id="qv" hidden role="dialog" aria-modal="true" aria-labelledby="qv-name">
+  <div id="qv-backdrop"></div>
+  <div id="qv-panel">
+    <button id="qv-close" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full grid place-items-center bg-white/80 backdrop-blur border border-line" aria-label="Close quick view">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><use href="#i-close"/></svg>
+    </button>
+    <div class="grid sm:grid-cols-2">
+      <div class="bg-white aspect-square sm:aspect-auto overflow-hidden">
+        <img id="qv-img" alt="" class="w-full h-full object-cover">
+      </div>
+      <div class="p-8 md:p-10 flex flex-col">
+        <p id="qv-cat" class="text-[11px] tracking-[.2em] uppercase text-ink-soft"></p>
+        <h2 id="qv-name" class="font-display text-[28px] mt-3 leading-tight"></h2>
+        <div class="flex items-center gap-1.5 text-[13px] mt-4">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#C8A96A" stroke="none"><use href="#i-star"/></svg>
+          <span id="qv-rating" class="font-semibold"></span>
+          <span id="qv-count" class="text-ink-soft"></span>
+        </div>
+        <p id="qv-desc" class="lede mt-5 text-[15px]"></p>
+        <div class="flex items-baseline gap-3 mt-7">
+          <span id="qv-price" class="text-[24px] font-semibold"></span>
+          <span id="qv-was" class="text-[15px] text-ink-soft line-through"></span>
+        </div>
+        <div class="flex flex-col gap-3 mt-8">
+          <button class="btn btn-primary w-full">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bag"/></svg>
+            Add to cart
+          </button>
+          <a href="product-detail.html" class="btn btn-ghost w-full">Full details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
 
-
-</body></html>
+<script src="assets/ddgrab.js"></script>
+<script src="assets/listing.js"></script>
+</body>
+</html>
