@@ -121,14 +121,14 @@
       <div class="flex items-center gap-8">
         <span>Complimentary delivery over &#8377;4,999</span>
         <span aria-hidden="true" class="w-px h-3 bg-line"></span>
-        <a class="navlink font-medium" href="#elite">DDGrab Elite</a>
+        <a class="navlink font-medium" href="index.html#smart-purchase-plan">Smart Purchase Plan</a>
       </div>
     </div>
 
     <!-- main bar -->
     <div class="flex items-center gap-4 md:gap-10 py-4 md:py-5">
-      <a href="index.html" class="shrink-0" aria-label="DDGrab home">
-        <span class="font-display text-[26px] md:text-[30px] tracking-[.02em] leading-none">DDGrab</span>
+      <a href="index.html" class="shrink-0 flex items-center" aria-label="DDGrab home">
+        <img src="resources/img/logo-ddgrab.png" alt="DDGrab &mdash; Powered by Dream Deal Group" width="191" height="51" class="h-8 md:h-9 w-auto object-contain" loading="eager" decoding="async">
       </a>
 
       <!-- search -->
@@ -144,6 +144,10 @@
         <a href="#" class="icon-btn hidden lg:inline-flex flex-col items-center gap-1.5 px-2 text-ink" aria-label="Help and support">
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><use href="#i-headset"/></svg>
           <span class="text-[10px] tracking-[.14em] uppercase text-ink-soft">Help</span>
+        </a>
+        <a href="#" class="icon-btn hidden lg:inline-flex flex-col items-center gap-1.5 px-2 text-ink" aria-label="Contact us">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><use href="#i-mail"/></svg>
+          <span class="text-[10px] tracking-[.14em] uppercase text-ink-soft">Contact</span>
         </a>
         <a href="#" class="icon-btn hidden sm:inline-flex flex-col items-center gap-1.5 px-2 text-ink" aria-label="Account">
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><use href="#i-user"/></svg>
@@ -177,17 +181,17 @@
     <nav class="hidden lg:flex items-center justify-between border-t border-line/70 py-4" aria-label="Departments">
       <div class="flex items-center gap-9 text-[12px] font-medium tracking-[.13em] uppercase text-ink-soft">
         <a class="navlink hover:text-ink text-ink" href="product-listing.html" aria-current="page">Electronics</a>
-        <a class="navlink hover:text-ink" href="product-listing.html">Home Appliances</a>
-        <a class="navlink hover:text-ink" href="product-listing.html">Kitchen</a>
         <a class="navlink hover:text-ink" href="product-listing.html">Furniture</a>
+        <a class="navlink hover:text-ink" href="product-listing.html">Home Appliances</a>
+        <a class="navlink hover:text-ink" href="product-listing.html">Kitchen Appliances</a>
         <a class="navlink hover:text-ink" href="product-listing.html">Beauty</a>
         <a class="navlink hover:text-ink" href="product-listing.html">Fashion</a>
         <a class="navlink hover:text-ink" href="product-listing.html">Kids</a>
         <a class="navlink hover:text-ink" href="#collections">Collections</a>
       </div>
-      <a href="#elite" class="navlink inline-flex items-center gap-2 text-[12px] font-semibold tracking-[.13em] uppercase">
+      <a href="index.html#smart-purchase-plan" class="navlink inline-flex items-center gap-2 text-[12px] font-semibold tracking-[.13em] uppercase">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.5" stroke-linejoin="round"><use href="#i-crown"/></svg>
-        Elite Membership
+        Smart Purchase Plan
       </a>
     </nav>
   </div>
@@ -196,16 +200,18 @@
 <!-- mobile nav -->
 <div id="mnav" class="fixed inset-y-0 right-0 w-[min(88vw,380px)] bg-canvas z-[70] lg:hidden shadow-2xl flex flex-col" role="dialog" aria-modal="true" aria-label="Menu" inert>
   <div class="flex items-center justify-between px-6 py-5 border-b border-line">
-    <span class="font-display text-2xl">DDGrab</span>
+    <span class="flex items-center">
+      <img src="resources/img/logo-ddgrab.png" alt="DDGrab" width="153" height="41" class="h-7 w-auto object-contain">
+    </span>
     <button id="mclose" class="p-2" aria-label="Close menu">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><use href="#i-close"/></svg>
     </button>
   </div>
   <nav class="flex-1 overflow-y-auto px-6 py-8 flex flex-col gap-6 text-[15px]">
     <a class="navlink w-fit" href="product-listing.html">Electronics</a>
-    <a class="navlink w-fit" href="product-listing.html">Home Appliances</a>
-    <a class="navlink w-fit" href="product-listing.html">Kitchen</a>
     <a class="navlink w-fit" href="product-listing.html">Furniture</a>
+    <a class="navlink w-fit" href="product-listing.html">Home Appliances</a>
+    <a class="navlink w-fit" href="product-listing.html">Kitchen Appliances</a>
     <a class="navlink w-fit" href="product-listing.html">Beauty</a>
     <a class="navlink w-fit" href="product-listing.html">Fashion</a>
     <a class="navlink w-fit" href="product-listing.html">Kids</a>
@@ -213,7 +219,7 @@
     <a class="navlink w-fit" href="#inspiration">Inspiration</a>
   </nav>
   <div class="px-6 py-6 border-t border-line">
-    <a href="#elite" class="btn btn-primary w-full">Become Elite</a>
+    <a href="index.html#smart-purchase-plan" class="btn btn-primary w-full">View Smart Purchase Plan</a>
   </div>
 </div>
 <div id="scrim" class="fixed inset-0 bg-obsidian/40 z-[60] opacity-0 pointer-events-none transition-opacity duration-500 lg:hidden"></div>
@@ -410,7 +416,7 @@
           </button>
           <div class="acc-body"><div class="acc-inner"><div class="pb-6">
             <label class="switch text-[14px] text-ink-soft"><span>In stock only</span><input type="checkbox" class="js-f" data-k="stock" data-v="1" data-label="In stock"><span class="track"></span></label>
-            <label class="switch text-[14px] text-ink-soft"><span>Elite pricing</span><input type="checkbox" class="js-f" data-k="elite" data-v="1" data-label="Elite pricing"><span class="track"></span></label>
+            <label class="switch text-[14px] text-ink-soft"><span>Coupon eligible</span><input type="checkbox" class="js-f" data-k="coupon" data-v="1" data-label="Coupon eligible"><span class="track"></span></label>
             <label class="switch text-[14px] text-ink-soft"><span>Free delivery</span><input type="checkbox" class="js-f" data-k="free" data-v="1" data-label="Free delivery"><span class="track"></span></label>
           </div></div></div>
         </div>
@@ -957,7 +963,7 @@
 
     <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-12 gap-x-10 gap-y-14 mb-16">
       <div class="col-span-2 md:col-span-3 lg:col-span-4">
-        <span class="font-display text-[30px] leading-none">DDGrab</span>
+        <img src="resources/img/logo-ddgrab.png" alt="DDGrab &mdash; Powered by Dream Deal Group" width="240" height="64" class="h-11 w-auto object-contain">
         <p class="lede mt-6 max-w-xs text-[15px]">
           Curated technology, furniture and appliances for modern homes. Chosen by buyers, not by an algorithm.
         </p>
@@ -984,21 +990,25 @@
         <h2 id="f-shop" class="text-[11px] font-semibold tracking-[.2em] uppercase mb-7">Shop</h2>
         <ul class="space-y-4 text-[14px] text-ink-soft">
           <li><a class="navlink hover:text-ink" href="product-listing.html">Electronics</a></li>
-          <li><a class="navlink hover:text-ink" href="product-listing.html">Home appliances</a></li>
-          <li><a class="navlink hover:text-ink" href="product-listing.html">Kitchen</a></li>
           <li><a class="navlink hover:text-ink" href="product-listing.html">Furniture</a></li>
+          <li><a class="navlink hover:text-ink" href="product-listing.html">Home Appliances</a></li>
+          <li><a class="navlink hover:text-ink" href="product-listing.html">Kitchen Appliances</a></li>
           <li><a class="navlink hover:text-ink" href="product-listing.html">Beauty</a></li>
           <li><a class="navlink hover:text-ink" href="product-listing.html">Fashion</a></li>
+          <li><a class="navlink hover:text-ink" href="product-listing.html">Kids</a></li>
         </ul>
       </nav>
 
       <nav class="lg:col-span-2" aria-labelledby="f-help">
         <h2 id="f-help" class="text-[11px] font-semibold tracking-[.2em] uppercase mb-7">Help</h2>
         <ul class="space-y-4 text-[14px] text-ink-soft">
+          <li><a class="navlink hover:text-ink" href="#">FAQs</a></li>
           <li><a class="navlink hover:text-ink" href="#">Track an order</a></li>
           <li><a class="navlink hover:text-ink" href="#">Delivery</a></li>
-          <li><a class="navlink hover:text-ink" href="#">Returns</a></li>
+          <li><a class="navlink hover:text-ink" href="#">Returns &amp; Refunds</a></li>
           <li><a class="navlink hover:text-ink" href="#">Warranty</a></li>
+          <li><a class="navlink hover:text-ink" href="#">Help &amp; Support</a></li>
+          <li><a class="navlink hover:text-ink" href="#">Challenge Zone</a></li>
           <li><a class="navlink hover:text-ink" href="#">Contact us</a></li>
         </ul>
       </nav>
@@ -1007,10 +1017,10 @@
         <h2 id="f-about" class="text-[11px] font-semibold tracking-[.2em] uppercase mb-7">About</h2>
         <ul class="space-y-4 text-[14px] text-ink-soft">
           <li><a class="navlink hover:text-ink" href="#">Our story</a></li>
-          <li><a class="navlink hover:text-ink" href="#elite">DDGrab Elite</a></li>
+          <li><a class="navlink hover:text-ink" href="index.html#smart-purchase-plan">Smart Purchase Plan</a></li>
           <li><a class="navlink hover:text-ink" href="#">Careers</a></li>
           <li><a class="navlink hover:text-ink" href="#">Privacy policy</a></li>
-          <li><a class="navlink hover:text-ink" href="#">Terms of use</a></li>
+          <li><a class="navlink hover:text-ink" href="#">Terms &amp; Conditions</a></li>
         </ul>
       </nav>
 

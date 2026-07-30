@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DDGRAB | Curated Technology, Furniture &amp; Appliances</title>
-<meta name="description" content="Curated technology, luxury furniture and premium appliances for modern homes. Shop the DDGrab collection.">
+<meta name="description" content="Curated technology, furniture and premium appliances for modern homes. Shop DDGrab and save every month with the Smart Purchase Plan.">
 <meta name="theme-color" content="#FAF9F7">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -102,14 +102,14 @@
       <div class="flex items-center gap-8">
         <span>Complimentary delivery over &#8377;4,999</span>
         <span aria-hidden="true" class="w-px h-3 bg-line"></span>
-        <a class="navlink font-medium" href="#elite">DDGrab Elite</a>
+        <a class="navlink font-medium" href="#smart-purchase-plan">Smart Purchase Plan</a>
       </div>
     </div>
 
     <!-- main bar -->
     <div class="flex items-center gap-4 md:gap-10 py-4 md:py-5">
-      <a href="index.html" class="shrink-0" aria-label="DDGrab home">
-        <span class="font-display text-[26px] md:text-[30px] tracking-[.02em] leading-none">DDGrab</span>
+      <a href="index.html" class="shrink-0 flex items-center" aria-label="DDGrab home">
+        <img src="resources/img/logo-ddgrab.png" alt="DDGrab &mdash; Powered by Dream Deal Group" width="191" height="51" class="h-8 md:h-9 w-auto object-contain" loading="eager" decoding="async">
       </a>
 
       <!-- search -->
@@ -125,6 +125,10 @@
         <a href="#" class="icon-btn hidden lg:inline-flex flex-col items-center gap-1.5 px-2 text-ink" aria-label="Help and support">
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><use href="#i-headset"/></svg>
           <span class="text-[10px] tracking-[.14em] uppercase text-ink-soft">Help</span>
+        </a>
+        <a href="#" class="icon-btn hidden lg:inline-flex flex-col items-center gap-1.5 px-2 text-ink" aria-label="Contact us">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><use href="#i-mail"/></svg>
+          <span class="text-[10px] tracking-[.14em] uppercase text-ink-soft">Contact</span>
         </a>
         <a href="#" class="icon-btn hidden sm:inline-flex flex-col items-center gap-1.5 px-2 text-ink" aria-label="Account">
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><use href="#i-user"/></svg>
@@ -158,17 +162,17 @@
     <nav class="hidden lg:flex items-center justify-between border-t border-line/70 py-4" aria-label="Departments">
       <div class="flex items-center gap-9 text-[12px] font-medium tracking-[.13em] uppercase text-ink-soft">
         <a class="navlink hover:text-ink" href="product-listing.html">Electronics</a>
-        <a class="navlink hover:text-ink" href="product-listing.html">Home Appliances</a>
-        <a class="navlink hover:text-ink" href="product-listing.html">Kitchen</a>
         <a class="navlink hover:text-ink" href="product-listing.html">Furniture</a>
+        <a class="navlink hover:text-ink" href="product-listing.html">Home Appliances</a>
+        <a class="navlink hover:text-ink" href="product-listing.html">Kitchen Appliances</a>
         <a class="navlink hover:text-ink" href="product-listing.html">Beauty</a>
         <a class="navlink hover:text-ink" href="product-listing.html">Fashion</a>
         <a class="navlink hover:text-ink" href="product-listing.html">Kids</a>
         <a class="navlink hover:text-ink" href="#collections">Collections</a>
       </div>
-      <a href="#elite" class="navlink inline-flex items-center gap-2 text-[12px] font-semibold tracking-[.13em] uppercase">
+      <a href="#smart-purchase-plan" class="navlink inline-flex items-center gap-2 text-[12px] font-semibold tracking-[.13em] uppercase">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.5" stroke-linejoin="round"><use href="#i-crown"/></svg>
-        Elite Membership
+        Smart Purchase Plan
       </a>
     </nav>
   </div>
@@ -177,16 +181,18 @@
 <!-- mobile nav -->
 <div id="mnav" class="fixed inset-y-0 right-0 w-[min(88vw,380px)] bg-canvas z-[70] lg:hidden shadow-2xl flex flex-col" role="dialog" aria-modal="true" aria-label="Menu" inert>
   <div class="flex items-center justify-between px-6 py-5 border-b border-line">
-    <span class="font-display text-2xl">DDGrab</span>
+    <span class="flex items-center">
+      <img src="resources/img/logo-ddgrab.png" alt="DDGrab" width="153" height="41" class="h-7 w-auto object-contain">
+    </span>
     <button id="mclose" class="p-2" aria-label="Close menu">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><use href="#i-close"/></svg>
     </button>
   </div>
   <nav class="flex-1 overflow-y-auto px-6 py-8 flex flex-col gap-6 text-[15px]">
     <a class="navlink w-fit" href="product-listing.html">Electronics</a>
-    <a class="navlink w-fit" href="product-listing.html">Home Appliances</a>
-    <a class="navlink w-fit" href="product-listing.html">Kitchen</a>
     <a class="navlink w-fit" href="product-listing.html">Furniture</a>
+    <a class="navlink w-fit" href="product-listing.html">Home Appliances</a>
+    <a class="navlink w-fit" href="product-listing.html">Kitchen Appliances</a>
     <a class="navlink w-fit" href="product-listing.html">Beauty</a>
     <a class="navlink w-fit" href="product-listing.html">Fashion</a>
     <a class="navlink w-fit" href="product-listing.html">Kids</a>
@@ -194,7 +200,7 @@
     <a class="navlink w-fit" href="#inspiration">Inspiration</a>
   </nav>
   <div class="px-6 py-6 border-t border-line">
-    <a href="#elite" class="btn btn-primary w-full">Become Elite</a>
+    <a href="#smart-purchase-plan" class="btn btn-primary w-full">View Smart Purchase Plan</a>
   </div>
 </div>
 <div id="scrim" class="fixed inset-0 bg-obsidian/40 z-[60] opacity-0 pointer-events-none transition-opacity duration-500 lg:hidden"></div>
@@ -204,9 +210,9 @@
 <!-- ================================= HERO ================================= -->
 <section class="hero" aria-label="Featured">
   <img id="heroImg" class="hero-img"
-       src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=2200&q=80&auto=format&fit=crop"
-       alt="A calm, light-filled living room with layered neutral textiles and modern furniture"
-       width="2200" height="1400" fetchpriority="high" decoding="async">
+       src="resources/img/hero-electronics.jpg"
+       alt="A curated flat-lay of laptop, headphones, camera, smartwatch and other electronics"
+       width="1536" height="1024" fetchpriority="high" decoding="async">
   <div class="hero-scrim"></div>
 
   <div class="relative h-full shell flex items-center">
@@ -226,11 +232,11 @@
             <dt class="sr-only">We sell</dt>
             <dd>Curated technology</dd>
             <dd aria-hidden="true" class="hidden sm:block w-6 h-px bg-gold"></dd>
-            <dd>Luxury furniture</dd>
+            <dd>Home furniture</dd>
             <dd aria-hidden="true" class="hidden sm:block w-6 h-px bg-gold"></dd>
             <dd>Premium appliances</dd>
           </dl>
-          <p class="mt-5 text-[17px] text-ink/80 max-w-sm leading-relaxed">Crafted for modern homes.</p>
+          <p class="mt-5 text-[17px] text-ink/80 max-w-sm leading-relaxed">A curated marketplace. Save more every month with the Smart Purchase Plan.</p>
         </div>
 
         <div class="mt-10 flex flex-wrap items-center gap-4 enter" style="animation-delay:.42s">
@@ -238,7 +244,7 @@
             Shop Collection
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg>
           </a>
-          <a href="#elite" class="btn btn-ghost">Explore Elite</a>
+          <a href="#smart-purchase-plan" class="btn btn-ghost">Explore Smart Purchase Plan</a>
         </div>
       </div>
 
@@ -246,7 +252,7 @@
       <div class="hidden lg:flex lg:col-span-6 flex-col items-end gap-5">
         <div class="glass rounded-btn px-5 py-3 flex items-center gap-3 float" style="animation-delay:.2s">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.5" stroke-linejoin="round"><use href="#i-crown"/></svg>
-          <span class="text-[11px] font-semibold tracking-[.16em] uppercase">Elite members save 12%</span>
+          <span class="text-[11px] font-semibold tracking-[.16em] uppercase">Save up to 100% with coupons</span>
         </div>
 
         <div class="glass rounded-card p-4 w-[290px] float-slow">
@@ -309,11 +315,23 @@
     </a>
 
     <a href="product-listing.html" class="tile aspect-[4/5] group" data-reveal>
+      <img class="zoom" src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=800&q=78&auto=format&fit=crop" alt="Neutral living room with a linen sofa and round mirrors" loading="lazy" decoding="async" width="800" height="1000">
+      <div class="tile-veil"></div>
+      <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-between gap-3">
+        <div><p class="text-[10px] tracking-[.2em] uppercase text-white/70">Department</p>
+        <h3 class="font-display text-white text-[22px] mt-1.5">Furniture</h3></div>
+        <span class="w-10 h-10 rounded-full grid place-items-center border border-white/40 text-white shrink-0 transition-all duration-500 group-hover:bg-white group-hover:text-ink">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#i-diag"/></svg>
+        </span>
+      </div>
+    </a>
+
+    <a href="product-listing.html" class="tile aspect-[4/5] group" data-reveal>
       <img class="zoom" src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=800&q=78&auto=format&fit=crop" alt="A white washing machine in a bright utility room with woven baskets" loading="lazy" decoding="async" width="800" height="1000">
       <div class="tile-veil"></div>
       <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-between gap-3">
         <div><p class="text-[10px] tracking-[.2em] uppercase text-white/70">Department</p>
-        <h3 class="font-display text-white text-[22px] mt-1.5">Appliances</h3></div>
+        <h3 class="font-display text-white text-[22px] mt-1.5">Home Appliances</h3></div>
         <span class="w-10 h-10 rounded-full grid place-items-center border border-white/40 text-white shrink-0 transition-all duration-500 group-hover:bg-white group-hover:text-ink">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#i-diag"/></svg>
         </span>
@@ -325,19 +343,7 @@
       <div class="tile-veil"></div>
       <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-between gap-3">
         <div><p class="text-[10px] tracking-[.2em] uppercase text-white/70">Department</p>
-        <h3 class="font-display text-white text-[22px] mt-1.5">Kitchen</h3></div>
-        <span class="w-10 h-10 rounded-full grid place-items-center border border-white/40 text-white shrink-0 transition-all duration-500 group-hover:bg-white group-hover:text-ink">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#i-diag"/></svg>
-        </span>
-      </div>
-    </a>
-
-    <a href="product-listing.html" class="tile aspect-[4/5] group" data-reveal>
-      <img class="zoom" src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=800&q=78&auto=format&fit=crop" alt="Neutral living room with a linen sofa and round mirrors" loading="lazy" decoding="async" width="800" height="1000">
-      <div class="tile-veil"></div>
-      <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-between gap-3">
-        <div><p class="text-[10px] tracking-[.2em] uppercase text-white/70">Department</p>
-        <h3 class="font-display text-white text-[22px] mt-1.5">Furniture</h3></div>
+        <h3 class="font-display text-white text-[22px] mt-1.5">Kitchen Appliances</h3></div>
         <span class="w-10 h-10 rounded-full grid place-items-center border border-white/40 text-white shrink-0 transition-all duration-500 group-hover:bg-white group-hover:text-ink">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#i-diag"/></svg>
         </span>
@@ -667,7 +673,7 @@
   <div class="mb-12" data-reveal>
     <p class="eyebrow">Curation</p>
     <div class="rule mt-4 mb-6 w-[56px]"></div>
-    <h2 id="col-h" class="h-sec font-display">Luxury collections</h2>
+    <h2 id="col-h" class="h-sec font-display">Curated collections</h2>
     <p class="lede mt-5 max-w-lg">Five rooms, assembled by our buyers. Every piece is chosen to sit beside the others.</p>
   </div>
 
@@ -677,7 +683,7 @@
       <div class="tile-veil"></div>
       <div class="absolute inset-x-0 bottom-0 p-8 md:p-10">
         <p class="text-[10px] tracking-[.22em] uppercase text-white/70">Collection 01</p>
-        <h3 class="font-display text-white text-[30px] md:text-[38px] mt-2 leading-tight">Luxury Living</h3>
+        <h3 class="font-display text-white text-[30px] md:text-[38px] mt-2 leading-tight">Modern Living</h3>
         <span class="mt-5 inline-flex items-center gap-2 text-white text-[11px] tracking-[.16em] uppercase">
           Discover
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg>
@@ -724,27 +730,27 @@
 </section>
 
 <!-- ============================== MEMBERSHIP ============================== -->
-<section id="elite" class="section--tight shell" aria-labelledby="el-h">
+<section id="smart-purchase-plan" class="section--tight shell" aria-labelledby="el-h">
   <div class="dark-panel px-7 py-14 md:px-16 md:py-24" data-reveal>
     <div class="gold-glow -top-80 -right-64"></div>
     <div class="gold-glow -bottom-96 -left-72"></div>
 
     <div class="relative grid lg:grid-cols-12 gap-14 lg:gap-16 items-center">
       <div class="lg:col-span-5">
-        <p class="eyebrow">DDGrab Elite</p>
+        <p class="eyebrow">Loyalty program</p>
         <div class="rule mt-4 mb-8 w-[56px]"></div>
         <h2 id="el-h" class="font-display text-[clamp(34px,4.4vw,58px)] leading-[1.04] tracking-[-.02em]">
-          Membership that<br><em class="italic">pays you back</em>
+          Smart Purchase Plan<br><em class="italic font-normal">that pays you back</em>
         </h2>
         <p class="mt-7 text-[16px] leading-relaxed text-white/60 max-w-md">
-          One annual fee. Cashback on everything you buy, a delivery queue of your own, and a buyer on call when you need one.
+          Purchase one coupon a month and redeem its value against any order. The longer you stay in the plan, the more of it you can redeem.
         </p>
         <div class="mt-10 flex flex-wrap items-center gap-4">
           <a href="#" class="btn btn-gold">
-            Become Elite
+            View my coupons
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg>
           </a>
-          <span class="text-[12px] tracking-[.14em] uppercase text-white/70">&#8377;1,999 / year</span>
+          <span class="text-[12px] tracking-[.14em] uppercase text-white/70">Redeem up to 100% after 18 months</span>
         </div>
       </div>
 
@@ -752,36 +758,36 @@
         <div class="flex gap-5" data-reveal>
           <svg class="shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-wallet"/></svg>
           <div>
-            <h3 class="font-display text-[20px]">Cashback</h3>
-            <p class="text-[14px] text-white/55 mt-2 leading-relaxed">Up to 12% back on every order, credited the day it ships.</p>
+            <h3 class="font-display text-[20px]">Monthly coupon wallet</h3>
+            <p class="text-[14px] text-white/55 mt-2 leading-relaxed">Purchase, available, used and locked coupons, tracked in one wallet.</p>
           </div>
         </div>
         <div class="flex gap-5" data-reveal>
-          <svg class="shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-truck"/></svg>
+          <svg class="shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-percent"/></svg>
           <div>
-            <h3 class="font-display text-[20px]">Priority delivery</h3>
-            <p class="text-[14px] text-white/55 mt-2 leading-relaxed">Your orders leave the warehouse first, at no extra cost.</p>
+            <h3 class="font-display text-[20px]">Tiered redemption</h3>
+            <p class="text-[14px] text-white/55 mt-2 leading-relaxed">Redeem up to 20% in months 1&ndash;6, 30% in 7&ndash;11, 50% in 12&ndash;18, and 100% from month 19.</p>
           </div>
         </div>
         <div class="flex gap-5" data-reveal>
           <svg class="shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-gift"/></svg>
           <div>
-            <h3 class="font-display text-[20px]">Exclusive offers</h3>
-            <p class="text-[14px] text-white/55 mt-2 leading-relaxed">Member pricing and first access to every collection drop.</p>
+            <h3 class="font-display text-[20px]">Buy next coupon</h3>
+            <p class="text-[14px] text-white/55 mt-2 leading-relaxed">A reminder appears the moment your next monthly coupon is ready to purchase.</p>
           </div>
         </div>
         <div class="flex gap-5" data-reveal>
-          <svg class="shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-headset"/></svg>
+          <svg class="shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"/></svg>
           <div>
-            <h3 class="font-display text-[20px]">Concierge support</h3>
-            <p class="text-[14px] text-white/55 mt-2 leading-relaxed">A named buyer who answers in minutes, not business days.</p>
+            <h3 class="font-display text-[20px]">Payment tracker</h3>
+            <p class="text-[14px] text-white/55 mt-2 leading-relaxed">Payment month, status, due and upcoming instalments, all in one place.</p>
           </div>
         </div>
         <div class="flex gap-5 sm:col-span-2" data-reveal>
-          <svg class="shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.3" stroke-linejoin="round"><use href="#i-crown"/></svg>
+          <svg class="shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.3" stroke-linejoin="round"><use href="#i-card"/></svg>
           <div>
-            <h3 class="font-display text-[20px]">VIP shopping</h3>
-            <p class="text-[14px] text-white/55 mt-2 leading-relaxed">Private appointments, in-home styling visits, and unlimited returns on furniture.</p>
+            <h3 class="font-display text-[20px]">Redeem at checkout</h3>
+            <p class="text-[14px] text-white/55 mt-2 leading-relaxed">Your eligible coupon value is calculated automatically and applied to the order total.</p>
           </div>
         </div>
       </div>
@@ -1005,13 +1011,13 @@
     <div class="lg:col-span-6 grid sm:grid-cols-2 gap-6">
       <figure class="lux p-8 flex flex-col justify-between sm:col-span-2" data-reveal>
         <blockquote class="font-display text-[21px] md:text-[24px] leading-[1.4]">
-          The concierge found a replacement filter for a five-year-old appliance in under an hour. I have never had that from a marketplace.
+          Support found a replacement filter for a five-year-old appliance in under an hour, and my Smart Purchase Plan coupon covered a third of the bill.
         </blockquote>
         <figcaption class="mt-8 flex items-center gap-4">
           <img class="w-11 h-11 rounded-full object-cover" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=140&q=70&auto=format&fit=crop" alt="" loading="lazy" decoding="async" width="44" height="44">
           <div>
             <p class="text-[13px] font-semibold">Arjun D.</p>
-            <p class="text-[12px] text-ink-soft">Elite member, Mumbai</p>
+            <p class="text-[12px] text-ink-soft">Smart Purchase Plan member, Mumbai</p>
           </div>
         </figcaption>
       </figure>
@@ -1124,7 +1130,7 @@
 
     <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-12 gap-x-10 gap-y-14 mb-16">
       <div class="col-span-2 md:col-span-3 lg:col-span-4">
-        <span class="font-display text-[30px] leading-none">DDGrab</span>
+        <img src="resources/img/logo-ddgrab.png" alt="DDGrab &mdash; Powered by Dream Deal Group" width="240" height="64" class="h-11 w-auto object-contain">
         <p class="lede mt-6 max-w-xs text-[15px]">
           Curated technology, furniture and appliances for modern homes. Chosen by buyers, not by an algorithm.
         </p>
@@ -1151,21 +1157,25 @@
         <h2 id="f-shop" class="text-[11px] font-semibold tracking-[.2em] uppercase mb-7">Shop</h2>
         <ul class="space-y-4 text-[14px] text-ink-soft">
           <li><a class="navlink hover:text-ink" href="product-listing.html">Electronics</a></li>
-          <li><a class="navlink hover:text-ink" href="product-listing.html">Home appliances</a></li>
-          <li><a class="navlink hover:text-ink" href="product-listing.html">Kitchen</a></li>
           <li><a class="navlink hover:text-ink" href="product-listing.html">Furniture</a></li>
+          <li><a class="navlink hover:text-ink" href="product-listing.html">Home Appliances</a></li>
+          <li><a class="navlink hover:text-ink" href="product-listing.html">Kitchen Appliances</a></li>
           <li><a class="navlink hover:text-ink" href="product-listing.html">Beauty</a></li>
           <li><a class="navlink hover:text-ink" href="product-listing.html">Fashion</a></li>
+          <li><a class="navlink hover:text-ink" href="product-listing.html">Kids</a></li>
         </ul>
       </nav>
 
       <nav class="lg:col-span-2" aria-labelledby="f-help">
         <h2 id="f-help" class="text-[11px] font-semibold tracking-[.2em] uppercase mb-7">Help</h2>
         <ul class="space-y-4 text-[14px] text-ink-soft">
+          <li><a class="navlink hover:text-ink" href="#">FAQs</a></li>
           <li><a class="navlink hover:text-ink" href="#">Track an order</a></li>
           <li><a class="navlink hover:text-ink" href="#">Delivery</a></li>
-          <li><a class="navlink hover:text-ink" href="#">Returns</a></li>
+          <li><a class="navlink hover:text-ink" href="#">Returns &amp; Refunds</a></li>
           <li><a class="navlink hover:text-ink" href="#">Warranty</a></li>
+          <li><a class="navlink hover:text-ink" href="#">Help &amp; Support</a></li>
+          <li><a class="navlink hover:text-ink" href="#">Challenge Zone</a></li>
           <li><a class="navlink hover:text-ink" href="#">Contact us</a></li>
         </ul>
       </nav>
@@ -1174,10 +1184,10 @@
         <h2 id="f-about" class="text-[11px] font-semibold tracking-[.2em] uppercase mb-7">About</h2>
         <ul class="space-y-4 text-[14px] text-ink-soft">
           <li><a class="navlink hover:text-ink" href="#">Our story</a></li>
-          <li><a class="navlink hover:text-ink" href="#elite">DDGrab Elite</a></li>
+          <li><a class="navlink hover:text-ink" href="#smart-purchase-plan">Smart Purchase Plan</a></li>
           <li><a class="navlink hover:text-ink" href="#">Careers</a></li>
           <li><a class="navlink hover:text-ink" href="#">Privacy policy</a></li>
-          <li><a class="navlink hover:text-ink" href="#">Terms of use</a></li>
+          <li><a class="navlink hover:text-ink" href="#">Terms &amp; Conditions</a></li>
         </ul>
       </nav>
 
